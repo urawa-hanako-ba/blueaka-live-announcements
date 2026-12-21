@@ -1,0 +1,218 @@
+{
+ "generatedAt": "2026-12-22T08:48:16+09:00",
+ "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
+ "category": "extra-videos",
+ "source": {
+  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Catalog/MediaCatalog.bytes",
+  "catalogBytes": 707446,
+  "catalogLastModified": "Tue, 15 Dec 2026 02:15:26 GMT",
+  "diffAgainst": [
+   "distribution/still-album-metadata.json",
+   "voice/voice-metadata.json"
+  ]
+ },
+ "summary": {
+  "files": 19,
+  "totalBytes": 525159151,
+  "headFailures": 0,
+  "cafePv": 9,
+  "mainDigest": 9,
+  "prologuePv": 1,
+  "other": 0,
+  "withSound": 18,
+  "soundTotalBytes": 14960345,
+  "excludedBannerVideos": 38
+ },
+ "items": [
+  {
+   "file": "EV_Dessert_Video.mp4",
+   "path": "GameData/Cafe/PV/EV_Dessert_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/EV_Dessert_Video.mp4",
+   "bytes": 25960885,
+   "kind": "cafe-pv",
+   "soundFile": "EV_Dessert_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/EV_Dessert_Sound.ogg",
+   "soundBytes": 918429
+  },
+  {
+   "file": "PV_1_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_1_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_1_Video.mp4",
+   "bytes": 11251363,
+   "kind": "cafe-pv",
+   "soundFile": "PV_1_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_1_Sound.ogg",
+   "soundBytes": 589130
+  },
+  {
+   "file": "PV_2_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_2_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_2_Video.mp4",
+   "bytes": 11290248,
+   "kind": "cafe-pv",
+   "soundFile": "PV_2_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_2_Sound.ogg",
+   "soundBytes": 655594
+  },
+  {
+   "file": "PV_3_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_3_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_3_Video.mp4",
+   "bytes": 11787721,
+   "kind": "cafe-pv",
+   "soundFile": "PV_3_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_3_Sound.ogg",
+   "soundBytes": 674569
+  },
+  {
+   "file": "PV_4_Ep_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_4_Ep_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_4_Ep_Video.mp4",
+   "bytes": 7249615,
+   "kind": "cafe-pv",
+   "soundFile": "PV_4_Ep_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_4_Ep_Sound.ogg",
+   "soundBytes": 368571
+  },
+  {
+   "file": "PV_4_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_4_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_4_Video.mp4",
+   "bytes": 21364852,
+   "kind": "cafe-pv",
+   "soundFile": "PV_4_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_4_Sound.ogg",
+   "soundBytes": 1310736
+  },
+  {
+   "file": "PV_5_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_5_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_5_Video.mp4",
+   "bytes": 14593075,
+   "kind": "cafe-pv",
+   "soundFile": "PV_5_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_5_Sound.ogg",
+   "soundBytes": 774192
+  },
+  {
+   "file": "PV_6_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_6_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_6_Video.mp4",
+   "bytes": 23434959,
+   "kind": "cafe-pv",
+   "soundFile": "PV_6_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_6_Sound.ogg",
+   "soundBytes": 868318
+  },
+  {
+   "file": "PV_7_Video.mp4",
+   "path": "GameData/Cafe/PV/PV_7_Video.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_7_Video.mp4",
+   "bytes": 27048676,
+   "kind": "cafe-pv",
+   "soundFile": "PV_7_Sound.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Cafe/PV/PV_7_Sound.ogg",
+   "soundBytes": 825531
+  },
+  {
+   "file": "Main_Digest_1_1_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_1_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_1_260729.mp4",
+   "bytes": 21864633,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_1_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_1_Sound_260729.ogg",
+   "soundBytes": 488032
+  },
+  {
+   "file": "Main_Digest_1_2_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_2_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_2_260729.mp4",
+   "bytes": 32577799,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_2_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_2_Sound_260729.ogg",
+   "soundBytes": 672523
+  },
+  {
+   "file": "Main_Digest_1_3_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_3_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_3_260729.mp4",
+   "bytes": 41850728,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_3_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_3_Sound_260729.ogg",
+   "soundBytes": 936182
+  },
+  {
+   "file": "Main_Digest_1_4_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_4_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_4_260729.mp4",
+   "bytes": 48125724,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_4_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_4_Sound_260729.ogg",
+   "soundBytes": 1046773
+  },
+  {
+   "file": "Main_Digest_1_5_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_5_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_5_260729.mp4",
+   "bytes": 37906043,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_5_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_5_Sound_260729.ogg",
+   "soundBytes": 827626
+  },
+  {
+   "file": "Main_Digest_1_6_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_6_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_6_260729.mp4",
+   "bytes": 41637872,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_6_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_6_Sound_260729.ogg",
+   "soundBytes": 961497
+  },
+  {
+   "file": "Main_Digest_1_7_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_7_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_7_260729.mp4",
+   "bytes": 47302007,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_7_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_7_Sound_260729.ogg",
+   "soundBytes": 987305
+  },
+  {
+   "file": "Main_Digest_1_8_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_8_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_8_260729.mp4",
+   "bytes": 43423557,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_8_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_8_Sound_260729.ogg",
+   "soundBytes": 971590
+  },
+  {
+   "file": "Main_Digest_1_9_260729.mp4",
+   "path": "GameData/Video/Main_Digest_1_9_260729.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Video/Main_Digest_1_9_260729.mp4",
+   "bytes": 46898815,
+   "kind": "main-digest",
+   "soundFile": "Main_Digest_1_9_Sound_260729.ogg",
+   "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/Videos/Main_Digest_1_9_Sound_260729.ogg",
+   "soundBytes": 1083747
+  },
+  {
+   "file": "pv-v.mp4",
+   "path": "Prologue/Video/pv-v.mp4",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Video/pv-v.mp4",
+   "bytes": 9590579,
+   "kind": "prologue-pv",
+   "soundFile": null,
+   "soundUrl": null,
+   "soundBytes": null
+  }
+ ]
+}

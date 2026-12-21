@@ -1,0 +1,301 @@
+{
+ "generatedAt": "2026-12-22T08:48:16+09:00",
+ "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
+ "category": "npc-voice",
+ "source": {
+  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Catalog/MediaCatalog.bytes",
+  "catalogBytes": 707446,
+  "catalogLastModified": "Tue, 15 Dec 2026 02:15:26 GMT",
+  "diffAgainst": [
+   "distribution/still-album-metadata.json",
+   "voice/voice-metadata.json"
+  ]
+ },
+ "summary": {
+  "files": 31,
+  "totalBytes": 31598157,
+  "headFailures": 0,
+  "nameJpNull": 27
+ },
+ "items": [
+  {
+   "file": "JP_Arona.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Arona.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Arona.zip",
+   "bytes": 4304064,
+   "code": "Arona",
+   "prefix": "Arona",
+   "nameJp": "アロナ"
+  },
+  {
+   "file": "JP_CH0131.zip",
+   "path": "GameData/Audio/VOC_JP/JP_CH0131.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_CH0131.zip",
+   "bytes": 1063350,
+   "code": "CH0131",
+   "prefix": "CH",
+   "nameJp": null
+  },
+  {
+   "file": "JP_CH0329.zip",
+   "path": "GameData/Audio/VOC_JP/JP_CH0329.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_CH0329.zip",
+   "bytes": 76211,
+   "code": "CH0329",
+   "prefix": "CH",
+   "nameJp": null
+  },
+  {
+   "file": "JP_Main.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Main.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Main.zip",
+   "bytes": 2604397,
+   "code": "Main",
+   "prefix": "Main",
+   "nameJp": null
+  },
+  {
+   "file": "JP_Momoka.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Momoka.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Momoka.zip",
+   "bytes": 1352258,
+   "code": "Momoka",
+   "prefix": "Momoka",
+   "nameJp": "モモカ"
+  },
+  {
+   "file": "JP_NP0013.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0013.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0013.zip",
+   "bytes": 1665621,
+   "code": "NP0013",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0032.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0032.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0032.zip",
+   "bytes": 1086883,
+   "code": "NP0032",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0035.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0035.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0035.zip",
+   "bytes": 1891625,
+   "code": "NP0035",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0097.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0097.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0097.zip",
+   "bytes": 760119,
+   "code": "NP0097",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0098.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0098.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0098.zip",
+   "bytes": 420163,
+   "code": "NP0098",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0099.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0099.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0099.zip",
+   "bytes": 531953,
+   "code": "NP0099",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0267.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0267.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0267.zip",
+   "bytes": 771692,
+   "code": "NP0267",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_NP0268.zip",
+   "path": "GameData/Audio/VOC_JP/JP_NP0268.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0268.zip",
+   "bytes": 718946,
+   "code": "NP0268",
+   "prefix": "NP",
+   "nameJp": null
+  },
+  {
+   "file": "JP_Rin.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Rin.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Rin.zip",
+   "bytes": 1237946,
+   "code": "Rin",
+   "prefix": "Rin",
+   "nameJp": "リン"
+  },
+  {
+   "file": "JP_SM005801.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM005801.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM005801.zip",
+   "bytes": 29295,
+   "code": "SM005801",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM015601.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM015601.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM015601.zip",
+   "bytes": 192789,
+   "code": "SM015601",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM0164.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM0164.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM0164.zip",
+   "bytes": 15039,
+   "code": "SM0164",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM016501.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM016501.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM016501.zip",
+   "bytes": 68051,
+   "code": "SM016501",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM017601.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM017601.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM017601.zip",
+   "bytes": 12123,
+   "code": "SM017601",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM019601.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM019601.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM019601.zip",
+   "bytes": 19787,
+   "code": "SM019601",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM032201.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM032201.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM032201.zip",
+   "bytes": 12887,
+   "code": "SM032201",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM032601.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM032601.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM032601.zip",
+   "bytes": 180289,
+   "code": "SM032601",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM033201.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM033201.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM033201.zip",
+   "bytes": 15141,
+   "code": "SM033201",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_SM038001.zip",
+   "path": "GameData/Audio/VOC_JP/JP_SM038001.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_SM038001.zip",
+   "bytes": 45119,
+   "code": "SM038001",
+   "prefix": "SM",
+   "nameJp": null
+  },
+  {
+   "file": "JP_ST0001.zip",
+   "path": "GameData/Audio/VOC_JP/JP_ST0001.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_ST0001.zip",
+   "bytes": 266137,
+   "code": "ST0001",
+   "prefix": "ST",
+   "nameJp": null
+  },
+  {
+   "file": "JP_ST0002.zip",
+   "path": "GameData/Audio/VOC_JP/JP_ST0002.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_ST0002.zip",
+   "bytes": 322368,
+   "code": "ST0002",
+   "prefix": "ST",
+   "nameJp": null
+  },
+  {
+   "file": "JP_ST0003.zip",
+   "path": "GameData/Audio/VOC_JP/JP_ST0003.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_ST0003.zip",
+   "bytes": 312258,
+   "code": "ST0003",
+   "prefix": "ST",
+   "nameJp": null
+  },
+  {
+   "file": "JP_ST0004.zip",
+   "path": "GameData/Audio/VOC_JP/JP_ST0004.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_ST0004.zip",
+   "bytes": 323236,
+   "code": "ST0004",
+   "prefix": "ST",
+   "nameJp": null
+  },
+  {
+   "file": "JP_ST0005.zip",
+   "path": "GameData/Audio/VOC_JP/JP_ST0005.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_ST0005.zip",
+   "bytes": 272437,
+   "code": "ST0005",
+   "prefix": "ST",
+   "nameJp": null
+  },
+  {
+   "file": "JP_Sora.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Sora.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Sora.zip",
+   "bytes": 459677,
+   "code": "Sora",
+   "prefix": "Sora",
+   "nameJp": "ソラ"
+  },
+  {
+   "file": "JP_Tutorial.zip",
+   "path": "GameData/Audio/VOC_JP/JP_Tutorial.zip",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Tutorial.zip",
+   "bytes": 10566296,
+   "code": "Tutorial",
+   "prefix": "Tutorial",
+   "nameJp": null
+  }
+ ]
+}

@@ -1,0 +1,2109 @@
+{
+ "generatedAt": "2026-12-22T08:46:51+09:00",
+ "source": "iTunes Search/Lookup API (country=JP), artwork 1200x1200",
+ "summary": {
+  "albums": 9,
+  "albumTracks": 238,
+  "matchedThemeNos": 224,
+  "unmatched": 14,
+  "uniqueThemeNos": 223
+ },
+ "albums": [
+  {
+   "collectionId": 1613862586,
+   "title": "Blue Archive Original Soundtrack Vol.1  ~Longing for the memorable days~",
+   "artist": "ミツキヨ、KARUT、Nor",
+   "releaseDate": "2022-03-24",
+   "trackCount": 39,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/2e/c4/412ec479-0ba2-a48f-f28e-f2be54f98e66/PA00094941_1_147795_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 307705,
+   "themeNos": [
+    1,
+    9,
+    11,
+    12,
+    14,
+    16,
+    17,
+    22,
+    25,
+    26,
+    28,
+    39,
+    45,
+    46,
+    51,
+    52,
+    53,
+    54,
+    61,
+    65,
+    3,
+    18,
+    19,
+    20,
+    23,
+    24,
+    27,
+    29,
+    30,
+    41,
+    48,
+    49,
+    56,
+    58,
+    71,
+    72,
+    76,
+    78,
+    85
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Constant Moderato",
+     "artist": "ミツキヨ",
+     "themeNo": 1
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Midsummer cat",
+     "artist": "ミツキヨ",
+     "themeNo": 9
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Connected Sky",
+     "artist": "KARUT",
+     "themeNo": 11
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Shooting Stars",
+     "artist": "KARUT",
+     "themeNo": 12
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Step by Step",
+     "artist": "KARUT",
+     "themeNo": 14
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "MX Adventure",
+     "artist": "ミツキヨ",
+     "themeNo": 16
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Irasshaimase",
+     "artist": "ミツキヨ",
+     "themeNo": 17
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Daily Routine 247",
+     "artist": "Nor",
+     "themeNo": 22
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Future Bossa",
+     "artist": "ミツキヨ",
+     "themeNo": 25
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Lemonade Diary",
+     "artist": "ミツキヨ",
+     "themeNo": 26
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Plug and Play",
+     "artist": "KARUT",
+     "themeNo": 28
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Water Drop",
+     "artist": "KARUT",
+     "themeNo": 39
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Signal of Abydos",
+     "artist": "Nor",
+     "themeNo": 45
+    },
+    {
+     "disc": 1,
+     "no": 14,
+     "title": "Sugar story",
+     "artist": "Nor",
+     "themeNo": 46
+    },
+    {
+     "disc": 1,
+     "no": 15,
+     "title": "ARES",
+     "artist": "Nor",
+     "themeNo": 51
+    },
+    {
+     "disc": 1,
+     "no": 16,
+     "title": "Vibes",
+     "artist": "Nor",
+     "themeNo": 52
+    },
+    {
+     "disc": 1,
+     "no": 17,
+     "title": "Future Lab",
+     "artist": "Nor",
+     "themeNo": 53
+    },
+    {
+     "disc": 1,
+     "no": 18,
+     "title": "After the Beep",
+     "artist": "Nor",
+     "themeNo": 54
+    },
+    {
+     "disc": 1,
+     "no": 19,
+     "title": "Rolling beat",
+     "artist": "ミツキヨ",
+     "themeNo": 61
+    },
+    {
+     "disc": 1,
+     "no": 20,
+     "title": "Accelerator",
+     "artist": "KARUT",
+     "themeNo": 65
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Mischievous Step",
+     "artist": "ミツキヨ",
+     "themeNo": 3
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "Mechanical JUNGLE",
+     "artist": "KARUT",
+     "themeNo": 18
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "Virtual Storm",
+     "artist": "KARUT",
+     "themeNo": 19
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Tech N Tech",
+     "artist": "KARUT",
+     "themeNo": 20
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "Party time",
+     "artist": "ミツキヨ",
+     "themeNo": 23
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Endless Carnival",
+     "artist": "ミツキヨ",
+     "themeNo": 24
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Fade Out",
+     "artist": "KARUT",
+     "themeNo": 27
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Alert",
+     "artist": "KARUT",
+     "themeNo": 29
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "CrossFire",
+     "artist": "KARUT",
+     "themeNo": 30
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Interface",
+     "artist": "KARUT",
+     "themeNo": 41
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Out of Control",
+     "artist": "KARUT",
+     "themeNo": 48
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "Mechanical JUNGLE Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 49
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Fearful Utopia",
+     "artist": "Nor",
+     "themeNo": 56
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "SAKURA PUNCH",
+     "artist": "Nor",
+     "themeNo": 58
+    },
+    {
+     "disc": 2,
+     "no": 15,
+     "title": "Denshi Toujou!",
+     "artist": "KARUT",
+     "themeNo": 71
+    },
+    {
+     "disc": 2,
+     "no": 16,
+     "title": "Kaiten Screw!!!",
+     "artist": "KARUT",
+     "themeNo": 72
+    },
+    {
+     "disc": 2,
+     "no": 17,
+     "title": "CrossFire Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 76
+    },
+    {
+     "disc": 2,
+     "no": 18,
+     "title": "Fevertime",
+     "artist": "KARUT",
+     "themeNo": 78
+    },
+    {
+     "disc": 2,
+     "no": 19,
+     "title": "Library of Omen",
+     "artist": "KARUT",
+     "themeNo": 85
+    }
+   ]
+  },
+  {
+   "collectionId": 1633175206,
+   "title": "Blue Archive Original Soundtrack Vol.2 ～Searching for the unknown truth～",
+   "artist": "ミツキヨ、KARUT、Nor",
+   "releaseDate": "2022-07-17",
+   "trackCount": 21,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/e3/ff/d9e3ff3e-cf58-d52f-9755-11340439c86a/PA00102108_0_152177_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 411802,
+   "themeNos": [
+    40,
+    64,
+    50,
+    36,
+    2,
+    39,
+    95,
+    94,
+    96,
+    67,
+    5,
+    33,
+    69,
+    13,
+    70,
+    92,
+    93,
+    98,
+    100,
+    32,
+    31
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Neo City Dive",
+     "artist": "KARUT",
+     "themeNo": 40
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Pixel Time",
+     "artist": "ミツキヨ",
+     "themeNo": 64
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Hue",
+     "artist": "KARUT",
+     "themeNo": 50
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Koi is Love",
+     "artist": "ミツキヨ",
+     "themeNo": 36
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Luminous Memory",
+     "artist": "ミツキヨ",
+     "themeNo": 2
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Water Drop",
+     "artist": "KARUT",
+     "themeNo": 39
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "JACKPOT 777",
+     "artist": "KARUT",
+     "themeNo": 95
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Bunny Bunny Carrot Carrot",
+     "artist": "ミツキヨ",
+     "themeNo": 94
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "OperationD",
+     "artist": "Nor",
+     "themeNo": 96
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "someday, sometime",
+     "artist": "KARUT",
+     "themeNo": 67
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Colorful Mess",
+     "artist": "KARUT",
+     "themeNo": 5
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "Vivid Night",
+     "artist": "Nor",
+     "themeNo": 33
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "Snow Pantomime",
+     "artist": "ミツキヨ",
+     "themeNo": 69
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Barrier",
+     "artist": "KARUT",
+     "themeNo": 13
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "Black Suit",
+     "artist": "KARUT",
+     "themeNo": 70
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Crucial Issue",
+     "artist": "Nor",
+     "themeNo": 92
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Formless Dream",
+     "artist": "ミツキヨ",
+     "themeNo": 93
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Oxygen Destroyer",
+     "artist": "KARUT",
+     "themeNo": 98
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "Undefined Behavior",
+     "artist": "KARUT",
+     "themeNo": 100
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "GGF",
+     "artist": "Nor",
+     "themeNo": 32
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Hello to Halo",
+     "artist": "Nor",
+     "themeNo": 31
+    }
+   ]
+  },
+  {
+   "collectionId": 1665013930,
+   "title": "Blue Archive Original Soundtrack Vol.3 ～Reaching for the precious time～",
+   "artist": "ミツキヨ、KARUT、Nor",
+   "releaseDate": "2023-01-23",
+   "trackCount": 26,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cb/93/91/cb939172-80f6-ba5b-9070-ed400ee4ae30/PA00111577_0_160427_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 395247,
+   "themeNos": [
+    21,
+    10,
+    38,
+    82,
+    47,
+    4,
+    15,
+    109,
+    80,
+    128,
+    91,
+    44,
+    37,
+    34,
+    42,
+    101,
+    105,
+    136,
+    125,
+    35,
+    118,
+    119,
+    110,
+    59,
+    55,
+    87
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Midnight Trip",
+     "artist": "Nor",
+     "themeNo": 21
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Romantic Smile",
+     "artist": "ミツキヨ",
+     "themeNo": 10
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Guruguru Usagi",
+     "artist": "ミツキヨ",
+     "themeNo": 38
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Hifumi Daisuki",
+     "artist": "ミツキヨ",
+     "themeNo": 82
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Coffee Cats",
+     "artist": "ミツキヨ",
+     "themeNo": 47
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Lovely Picnic",
+     "artist": "ミツキヨ",
+     "themeNo": 4
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Honey Jam",
+     "artist": "ミツキヨ",
+     "themeNo": 15
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Dolce Biblioteca",
+     "artist": "ミツキヨ",
+     "themeNo": 109
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Colorful Beach",
+     "artist": "ミツキヨ",
+     "themeNo": 80
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "After School Dessert",
+     "artist": "KARUT",
+     "themeNo": 128
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "FEEEEVER TIME",
+     "artist": "Nor",
+     "themeNo": 91
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Walkthrough",
+     "artist": "Nor",
+     "themeNo": 44
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Aira",
+     "artist": "ミツキヨ",
+     "themeNo": 37
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Aoharu",
+     "artist": "Nor",
+     "themeNo": 34
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "Glitch Street",
+     "artist": "KARUT",
+     "themeNo": 42
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "NRG FielD",
+     "artist": "KARUT",
+     "themeNo": 101
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Alkaline Tears",
+     "artist": "ミツキヨ",
+     "themeNo": 105
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "Kyrie Eleison",
+     "artist": "ミツキヨ",
+     "themeNo": 136
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Kaphar",
+     "artist": "ミツキヨ",
+     "themeNo": 125
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Morose Dreamer",
+     "artist": "ミツキヨ",
+     "themeNo": 35
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Agnus Dei",
+     "artist": "KARUT",
+     "themeNo": 118
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "Blood Stained Faith",
+     "artist": "KARUT",
+     "themeNo": 119
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Codex of Omen",
+     "artist": "KARUT",
+     "themeNo": 110
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "RE Aoharu",
+     "artist": "Nor",
+     "themeNo": 59
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "Moment",
+     "artist": "Nor",
+     "themeNo": 55
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Constant Moderato Piano Arrange",
+     "artist": "ミツキヨ",
+     "themeNo": 87
+    }
+   ]
+  },
+  {
+   "collectionId": 1697258767,
+   "title": "Blue Archive Original Soundtrack Vol.4 ～Aiming for the ideal freedom～",
+   "artist": "ミツキヨ、KARUT、Nor",
+   "releaseDate": "2023-07-24",
+   "trackCount": 28,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/4e/fa/644efaa5-b009-aab8-e684-0966b06e27d6/PA00120144_0_167827_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 435585,
+   "themeNos": [
+    7,
+    6,
+    8,
+    129,
+    60,
+    130,
+    68,
+    75,
+    74,
+    81,
+    79,
+    86,
+    106,
+    141,
+    108,
+    107,
+    73,
+    142,
+    151,
+    148,
+    149,
+    150,
+    156,
+    157,
+    155,
+    162,
+    152,
+    154
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Unwelcome School",
+     "artist": "ミツキヨ",
+     "themeNo": 7
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Funky Road",
+     "artist": "KARUT",
+     "themeNo": 6
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Shady Girls",
+     "artist": "ミツキヨ",
+     "themeNo": 8
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Let me think about it",
+     "artist": "KARUT",
+     "themeNo": 129
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "SAKURA PUNCH Hard Arrange",
+     "artist": "Nor",
+     "themeNo": 60
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Foolish Days",
+     "artist": "KARUT",
+     "themeNo": 130
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Virtual Storm Hard Arrange",
+     "artist": "ミツキヨ",
+     "themeNo": 68
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Alert Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 75
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Tech N Tech Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 74
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Summer Bounce Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 81
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Summer Bounce",
+     "artist": "ミツキヨ",
+     "themeNo": 79
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Summertime Archive",
+     "artist": "ミツキヨ",
+     "themeNo": 86
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Blue New Battle",
+     "artist": "ミツキヨ",
+     "themeNo": 106
+    },
+    {
+     "disc": 1,
+     "no": 14,
+     "title": "Tasty New Year",
+     "artist": "Nor",
+     "themeNo": 141
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Starting Pistol",
+     "artist": "KARUT",
+     "themeNo": 108
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "NERINERI CHALLENGE",
+     "artist": "Nor",
+     "themeNo": 107
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "Interface Hard Arrange",
+     "artist": "ミツキヨ",
+     "themeNo": 73
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Encroached Sky",
+     "artist": "KARUT",
+     "themeNo": 142
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "Kaiten Hurricane!!!",
+     "artist": "KARUT",
+     "themeNo": 151
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Polyphonic",
+     "artist": "Nor",
+     "themeNo": 148
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Ark in the Blood Sky",
+     "artist": "KARUT",
+     "themeNo": 149
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "System All Green",
+     "artist": "KARUT",
+     "themeNo": 150
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "Final Destination of Ark",
+     "artist": "KARUT",
+     "themeNo": 156
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Step of Terror",
+     "artist": "KARUT",
+     "themeNo": 157
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Responsibility",
+     "artist": "Nor",
+     "themeNo": 155
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "Welcome School",
+     "artist": "ミツキヨ",
+     "themeNo": 162
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Aoharu Band Arrange",
+     "artist": "ミツキヨ",
+     "themeNo": 152
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "Our New Story",
+     "artist": "ミツキヨ",
+     "themeNo": 154
+    }
+   ]
+  },
+  {
+   "collectionId": 1726120424,
+   "title": "Blue Archive Original Soundtrack Vol.5～Striving for the bloomy festival～",
+   "artist": "ミツキヨ、KARUT、Nor",
+   "releaseDate": "2024-01-21",
+   "trackCount": 27,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/83/da/c183da2c-2a9f-0b96-95e7-3f07d329f94b/PA00134452_0_181507_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 474198,
+   "themeNos": [
+    57,
+    77,
+    124,
+    127,
+    123,
+    145,
+    176,
+    177,
+    195,
+    196,
+    190,
+    178,
+    43,
+    103,
+    116,
+    117,
+    104,
+    102,
+    121,
+    120,
+    132,
+    131,
+    133,
+    134,
+    143,
+    181,
+    135
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Han-nari",
+     "artist": "Nor",
+     "themeNo": 57
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Burning Love",
+     "artist": "ミツキヨ",
+     "themeNo": 77
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "TOMODACHI Summer",
+     "artist": "ミツキヨ",
+     "themeNo": 124
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Wave & Conquer",
+     "artist": "KARUT",
+     "themeNo": 127
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Luxury Cool",
+     "artist": "Nor",
+     "themeNo": 123
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Hinagesi",
+     "artist": "Nor",
+     "themeNo": 145
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Illuminated Night",
+     "artist": "KARUT",
+     "themeNo": 176
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Illuminated Night Hard Arrange",
+     "artist": "KARUT",
+     "themeNo": 177
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Nichirin",
+     "artist": "Nor",
+     "themeNo": 195
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Getsurin",
+     "artist": "Nor",
+     "themeNo": 196
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Dancing Falsehood",
+     "artist": "ミツキヨ",
+     "themeNo": 190
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Tsukikage",
+     "artist": "Nor",
+     "themeNo": 178
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "KIRISAME",
+     "artist": "Nor",
+     "themeNo": 43
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Poppin' Memories",
+     "artist": "KARUT",
+     "themeNo": 103
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "IROHANI HOP",
+     "artist": "Nor",
+     "themeNo": 116
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "KARAKURhythm",
+     "artist": "Nor",
+     "themeNo": 117
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Cotton Candy Island",
+     "artist": "ミツキヨ",
+     "themeNo": 104
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "GIVE ME CHOCO♡",
+     "artist": "Nor",
+     "themeNo": 102
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Na Na Natsu!",
+     "artist": "Nor",
+     "themeNo": 121
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Dive into Summer",
+     "artist": "ミツキヨ",
+     "themeNo": 120
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Raise the Huddle",
+     "artist": "Nor",
+     "themeNo": 132
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "Shooting Athletes",
+     "artist": "KARUT",
+     "themeNo": 131
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Goal Wo Nerae!",
+     "artist": "KARUT",
+     "themeNo": 133
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Gestalt Angst",
+     "artist": "ミツキヨ",
+     "themeNo": 134
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "! ⸮ WAS IT A CAT I SAW?!",
+     "artist": "KARUT",
+     "themeNo": 143
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Dark Shadows",
+     "artist": "KARUT",
+     "themeNo": 181
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "Fruitful Blossom",
+     "artist": "ミツキヨ",
+     "themeNo": 135
+    }
+   ]
+  },
+  {
+   "collectionId": 1757552513,
+   "title": "Blue Archive Original Soundtrack Vol.6～Keeping for the abiding belief～",
+   "artist": "ミツキヨ 、 KARUT 、 Nor、YUC'e、EmoCosine、Aiobahn +81、Synthion、7mai",
+   "releaseDate": "2024-07-22",
+   "trackCount": 28,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/be/c9/d5bec961-c59b-7c33-a750-1bac5e9f7998/PA00158937_0_197980_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 372056,
+   "themeNos": [
+    113,
+    114,
+    115,
+    159,
+    160,
+    163,
+    164,
+    165,
+    167,
+    168,
+    173,
+    174,
+    204,
+    205,
+    63,
+    138,
+    139,
+    170,
+    175,
+    183,
+    187,
+    188,
+    191,
+    192,
+    193,
+    194,
+    199,
+    201
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Usagi Flap",
+     "artist": "Nor",
+     "themeNo": 113
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Unwelcome Guest",
+     "artist": "ミツキヨ",
+     "themeNo": 114
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Fall into the rabbit hole",
+     "artist": "KARUT",
+     "themeNo": 115
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Operation☆DOTABATA!",
+     "artist": "ミツキヨ",
+     "themeNo": 159
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Noble Hallway",
+     "artist": "Nor",
+     "themeNo": 160
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Trigger For Ambition",
+     "artist": "KARUT",
+     "themeNo": 163
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Kitsunebi",
+     "artist": "KARUT",
+     "themeNo": 164
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Up to 21°C",
+     "artist": "Nor",
+     "themeNo": 165
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Hidden Treasure",
+     "artist": "ミツキヨ",
+     "themeNo": 167
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Hunter Bible",
+     "artist": "Nor",
+     "themeNo": 168
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Takaramonogatari",
+     "artist": "ミツキヨ",
+     "themeNo": 173
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Tok9 Train",
+     "artist": "Nor",
+     "themeNo": 174
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Ramune Lagoon",
+     "artist": "YUC'e",
+     "themeNo": 204
+    },
+    {
+     "disc": 1,
+     "no": 14,
+     "title": "Summer Attack!",
+     "artist": "EmoCosine",
+     "themeNo": 205
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Blooming moon",
+     "artist": "ミツキヨ",
+     "themeNo": 63
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "Utaha No Uta",
+     "artist": "KARUT",
+     "themeNo": 138
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "Cherry Berry Merry",
+     "artist": "ミツキヨ",
+     "themeNo": 139
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Container Corner",
+     "artist": "Nor",
+     "themeNo": 170
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "HIGH-VELOCITY",
+     "artist": "Aiobahn +81",
+     "themeNo": 175
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Indoor Outdoor",
+     "artist": "Nor",
+     "themeNo": 183
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Action 68",
+     "artist": "KARUT",
+     "themeNo": 187
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Dreaming Trip",
+     "artist": "EmoCosine",
+     "themeNo": 188
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "F1ghtback",
+     "artist": "KARUT",
+     "themeNo": 191
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Chilling Out",
+     "artist": "Nor",
+     "themeNo": 192
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Starry Confession",
+     "artist": "Synthion",
+     "themeNo": 193
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "Ridiculous",
+     "artist": "7mai",
+     "themeNo": 194
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Yumeji Party",
+     "artist": "ミツキヨ",
+     "themeNo": 199
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "Serene Scenario",
+     "artist": "ミツキヨ",
+     "themeNo": 201
+    }
+   ]
+  },
+  {
+   "collectionId": 1807216515,
+   "title": "Blue Archive Original Soundtrack Vol.7～Harmonizing for the Hearts of Each～",
+   "artist": "ミツキヨ/ KARUT / Nor/Synthion/7mai/EmoCosine",
+   "releaseDate": "2025-04-21",
+   "trackCount": 28,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/a1/8c/0aa18cdc-869f-ed4d-3395-cc16914aafda/PA00184144_0_219950_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 421613,
+   "themeNos": [
+    66,
+    88,
+    89,
+    161,
+    171,
+    172,
+    197,
+    189,
+    206,
+    224,
+    226,
+    236,
+    245,
+    158,
+    212,
+    228,
+    203,
+    207,
+    229,
+    218,
+    234,
+    217,
+    208,
+    221,
+    220,
+    216,
+    222
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Golden Shangri-la",
+     "artist": "KARUT",
+     "themeNo": 66
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Oriental Drop",
+     "artist": "KARUT",
+     "themeNo": 88
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "The Dragon Express",
+     "artist": "KARUT",
+     "themeNo": 89
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Oriental Bounce",
+     "artist": "KARUT",
+     "themeNo": 161
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Rendezvous",
+     "artist": "KARUT",
+     "themeNo": 171
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Rendezvous Recorder ver",
+     "artist": "KARUT",
+     "themeNo": 172
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "SHANHAIJING Tragicomedy",
+     "artist": "KARUT",
+     "themeNo": 197
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Bluemark Canvas",
+     "artist": "ミツキヨ",
+     "themeNo": 189
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Let me go Seaside",
+     "artist": "KARUT",
+     "themeNo": 206
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Flip Flap Festival!",
+     "artist": "Synthion",
+     "themeNo": 224
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Tremendous Celebration",
+     "artist": "7mai",
+     "themeNo": 226
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "P.A.J.A.M.A Sleep Over",
+     "artist": "KARUT",
+     "themeNo": 236
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Expo Festa",
+     "artist": "EmoCosine",
+     "themeNo": 245
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Gregorius I Symphony",
+     "artist": "ミツキヨ",
+     "themeNo": 158
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "Fury of Set",
+     "artist": "KARUT",
+     "themeNo": 212
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "0k@eri",
+     "artist": "ミツキヨ",
+     "themeNo": 228
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Realm Rumble",
+     "artist": "ミツキヨ",
+     "themeNo": 203
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "HIGH5LANDER",
+     "artist": "Nor",
+     "themeNo": 207
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Train Showdown",
+     "artist": "KARUT",
+     "themeNo": null
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Sudden Onset Disaster",
+     "artist": "KARUT",
+     "themeNo": 229
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Achromatic Prism",
+     "artist": "ミツキヨ",
+     "themeNo": 218
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "U-n.I",
+     "artist": "ミツキヨ",
+     "themeNo": 234
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "Shoujo Sorrow",
+     "artist": "ミツキヨ",
+     "themeNo": 217
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Shoujo Delight",
+     "artist": "ミツキヨ",
+     "themeNo": 208
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "U mak3 m3 smil3",
+     "artist": "KARUT",
+     "themeNo": 221
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "Dazzle Everyday",
+     "artist": "ミツキヨ",
+     "themeNo": 220
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "Miracle",
+     "artist": "Nor",
+     "themeNo": 216
+    },
+    {
+     "disc": 2,
+     "no": 15,
+     "title": "Candy Step",
+     "artist": "Nor",
+     "themeNo": 222
+    }
+   ]
+  },
+  {
+   "collectionId": 1864085280,
+   "title": "Blue Archive Original Soundtrack Vol.8 ～Dreaming for the Melody of Revolution～",
+   "artist": "ミツキヨ/ KARUT / Nor/EmoCosine/Airuei/Aiobahn +81",
+   "releaseDate": "2026-01-18",
+   "trackCount": 28,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/31/46/c13146f9-d3fb-63c2-7238-165713435f3b/PA00209490_0_236450_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1200,
+   "jacketHeight": 1200,
+   "jacketBytes": 425676,
+   "themeNos": [
+    83,
+    84,
+    62,
+    99,
+    169,
+    223,
+    235,
+    241,
+    247,
+    251,
+    250,
+    249,
+    253,
+    262,
+    186,
+    198,
+    202,
+    210,
+    214,
+    215,
+    219,
+    237,
+    239,
+    240,
+    252,
+    255,
+    256,
+    257
+   ],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "PRST Academy",
+     "artist": "ミツキヨ",
+     "themeNo": 83
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "PRST Marching",
+     "artist": "ミツキヨ",
+     "themeNo": 84
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Merry blue",
+     "artist": "ミツキヨ",
+     "themeNo": 62
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "nesno wons",
+     "artist": "ミツキヨ",
+     "themeNo": 99
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "OTKPARA!",
+     "artist": "KARUT",
+     "themeNo": 169
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Scarlet Chrysanthemum",
+     "artist": "Airuei",
+     "themeNo": 223
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Sugary Holiday",
+     "artist": "EmoCosine",
+     "themeNo": 235
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "DAN! DAN!! INVADER!!!",
+     "artist": "KARUT",
+     "themeNo": 241
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Mission Possible",
+     "artist": "EmoCosine",
+     "themeNo": 247
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "The Runaway Until You Die",
+     "artist": "KARUT",
+     "themeNo": 251
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Play Ball!",
+     "artist": "EmoCosine",
+     "themeNo": 250
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "Music for Your Soul",
+     "artist": "ミツキヨ",
+     "themeNo": 249
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "WE'RE CCC",
+     "artist": "EmoCosine",
+     "themeNo": 253
+    },
+    {
+     "disc": 1,
+     "no": 14,
+     "title": "Odekake",
+     "artist": "EmoCosine",
+     "themeNo": 262
+    },
+    {
+     "disc": 2,
+     "no": 1,
+     "title": "Starry Night",
+     "artist": "ミツキヨ",
+     "themeNo": 186
+    },
+    {
+     "disc": 2,
+     "no": 2,
+     "title": "It Takes Two To Tiramisu",
+     "artist": "Airuei",
+     "themeNo": 198
+    },
+    {
+     "disc": 2,
+     "no": 3,
+     "title": "Metal † Crisis",
+     "artist": "KARUT",
+     "themeNo": 202
+    },
+    {
+     "disc": 2,
+     "no": 4,
+     "title": "Bishoujo tachi no Cliché",
+     "artist": "KARUT",
+     "themeNo": 210
+    },
+    {
+     "disc": 2,
+     "no": 5,
+     "title": "OHAYOU Daily morning",
+     "artist": "KARUT",
+     "themeNo": 214
+    },
+    {
+     "disc": 2,
+     "no": 6,
+     "title": "Starry Sky",
+     "artist": "Nor",
+     "themeNo": 215
+    },
+    {
+     "disc": 2,
+     "no": 7,
+     "title": "Our Oath",
+     "artist": "KARUT",
+     "themeNo": 219
+    },
+    {
+     "disc": 2,
+     "no": 8,
+     "title": "Peaceful Day",
+     "artist": "EmoCosine",
+     "themeNo": 237
+    },
+    {
+     "disc": 2,
+     "no": 9,
+     "title": "NekoTime",
+     "artist": "ミツキヨ",
+     "themeNo": 239
+    },
+    {
+     "disc": 2,
+     "no": 10,
+     "title": "InuTime",
+     "artist": "ミツキヨ",
+     "themeNo": 240
+    },
+    {
+     "disc": 2,
+     "no": 11,
+     "title": "Playful Maniac",
+     "artist": "ミツキヨ",
+     "themeNo": 252
+    },
+    {
+     "disc": 2,
+     "no": 12,
+     "title": "Sweet Allegro",
+     "artist": "EmoCosine",
+     "themeNo": 255
+    },
+    {
+     "disc": 2,
+     "no": 13,
+     "title": "The Loop of Life",
+     "artist": "KARUT",
+     "themeNo": 256
+    },
+    {
+     "disc": 2,
+     "no": 14,
+     "title": "Funk 4 Dummies",
+     "artist": "Aiobahn +81",
+     "themeNo": 257
+    }
+   ]
+  },
+  {
+   "collectionId": 1665013916,
+   "title": "Blue Archive Extra Soundtrack",
+   "artist": "ミツキヨ",
+   "releaseDate": "2023-01-23",
+   "trackCount": 13,
+   "jacketUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f7/74/9c/f7749cd8-b3c0-d986-59ee-db9fda038313/PA00111576_0_160426_jacket.jpg/1200x1200bb.jpg",
+   "jacketWidth": 1196,
+   "jacketHeight": 1200,
+   "jacketBytes": 408483,
+   "themeNos": [],
+   "tracks": [
+    {
+     "disc": 1,
+     "no": 1,
+     "title": "Quintilis Abydos",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 2,
+     "title": "Fruity Vacation",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 3,
+     "title": "Complementary Contrast",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 4,
+     "title": "Spooky Spice",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 5,
+     "title": "Robogrex",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 6,
+     "title": "Dayscape",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 7,
+     "title": "Bluearchive Fanfare",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 8,
+     "title": "Fastest Spark",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 9,
+     "title": "Crisis Point",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 10,
+     "title": "Pixel Land",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 11,
+     "title": "Perorodzilla Requiem",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 12,
+     "title": "One. Two. Henshin!",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    },
+    {
+     "disc": 1,
+     "no": 13,
+     "title": "Nobis",
+     "artist": "ミツキヨ",
+     "themeNo": null
+    }
+   ]
+  }
+ ],
+ "unmatchedTracks": [
+  {
+   "album": "Blue Archive Original Soundtrack Vol.7～Harmonizing for the Hearts of Each～",
+   "track": "Train Showdown",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Quintilis Abydos",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Fruity Vacation",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Complementary Contrast",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Spooky Spice",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Robogrex",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Dayscape",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Bluearchive Fanfare",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Fastest Spark",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Crisis Point",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Pixel Land",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Perorodzilla Requiem",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "One. Two. Henshin!",
+   "candidates": []
+  },
+  {
+   "album": "Blue Archive Extra Soundtrack",
+   "track": "Nobis",
+   "candidates": []
+  }
+ ]
+}
