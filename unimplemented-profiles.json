@@ -1,0 +1,2565 @@
+{
+ "generatedAt": "2026-12-22T11:47:17.404558+00:00",
+ "category": "unimplemented-profiles",
+ "note": "未実装生徒50名のプロフィール+ボイス。出典に無い項目はnull。学年・趣味はwikiテンプレートに値が無く全員null。",
+ "source": {
+  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-22取得)",
+  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22、catalogHash r98_nzbtmfbfyrvgb29on4l9)",
+  "voiceClips": "bluearchive.wiki <Name>/audio ページ",
+  "roster": "standing-art-metadata.json unimplemented区分 (50名)"
+ },
+ "summary": {
+  "students": 50,
+  "profileCoverage": {
+   "nameJp": 46,
+   "familyNameJp": 39,
+   "personalNameJp": 44,
+   "familyNameEn": 40,
+   "schoolEn": 46,
+   "affiliationEn": 41,
+   "grade": 0,
+   "age": 2,
+   "birthday": 3,
+   "height": 1,
+   "hobbies": 0,
+   "voiceActorEn": 7,
+   "weaponType": 29,
+   "designer": 16,
+   "illustrator": 16,
+   "introJp": 3,
+   "introEn": 4
+  },
+  "voiceOfficialZip": [
+   "Ayumu",
+   "Momoka",
+   "Rin"
+  ],
+  "voiceWikiClipsOnly": [
+   "Shinon"
+  ],
+  "voiceNotFound": 46
+ },
+ "students": [
+  {
+   "nameEn": "Akemi",
+   "profile": {
+    "nameJp": "栗浜アケミ",
+    "familyNameJp": "栗浜",
+    "personalNameJp": "アケミ",
+    "familyNameEn": "Kurihama",
+    "schoolEn": null,
+    "affiliationEn": "Seven Prisoners",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "MG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Akemi",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Akira",
+   "profile": {
+    "nameJp": "清澄アキラ",
+    "familyNameJp": "清澄",
+    "personalNameJp": "アキラ",
+    "familyNameEn": "Kiyosumi",
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Seven Prisoners",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": "CHILD",
+    "illustrator": "CHILD",
+    "introJp": null,
+    "introEn": "One of the Seven Prisoners, Akira is known as Benevolent Thief for stealing anything and everything her heart desires."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Akira",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Ami",
+   "profile": {
+    "nameJp": "灯下アミ",
+    "familyNameJp": "灯下",
+    "personalNameJp": "アミ",
+    "familyNameEn": "Tomoshita",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Island",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Ami",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Aoi",
+   "profile": {
+    "nameJp": "扇喜アオイ",
+    "familyNameJp": "扇喜",
+    "personalNameJp": "アオイ",
+    "familyNameEn": "Oki",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Yuka Saito",
+    "weaponType": "HG",
+    "designer": "YutokaMizu",
+    "illustrator": "YutokaMizu",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Aoi",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Arata",
+   "profile": {
+    "nameJp": "アラタ",
+    "familyNameJp": null,
+    "personalNameJp": "アラタ",
+    "familyNameEn": null,
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Mouryo",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "AR",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Arata",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Asuka",
+   "profile": {
+    "nameJp": "初田アスカ",
+    "familyNameJp": "初田",
+    "personalNameJp": "アスカ",
+    "familyNameEn": "Hatta",
+    "schoolEn": "Highlander",
+    "affiliationEn": "Seven Prisoners",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SMG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Asuka",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Ayame",
+   "profile": {
+    "nameJp": "七稜アヤメ",
+    "familyNameJp": "七稜",
+    "personalNameJp": "アヤメ",
+    "familyNameEn": "Nanakado",
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Hyakkaryouran",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Ayame",
+   "profileNote": null,
+   "profileUnknownFields": [
+    "Age",
+    "Height",
+    "Voice"
+   ],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Ayumu",
+   "profile": {
+    "nameJp": "岩櫃アユム",
+    "familyNameJp": "岩櫃",
+    "personalNameJp": "アユム",
+    "familyNameEn": "Iwabitsu",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Yuka Ootsubo",
+    "weaponType": null,
+    "designer": "DoReMi",
+    "illustrator": "DoReMi",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Ayumu",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "official-zip",
+    "zipFile": "JP_NP0013.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0013.zip",
+    "zipBytes": 1665621,
+    "clipCount": 35,
+    "basis": "wiki audioページのファイル名接頭辞 NP0013 から特定(npc-voice-metadata.json収録済みzipと同一)",
+    "clips": [
+     {
+      "name": "Mission_1",
+      "file": "NP0013_Mission_1.ogg",
+      "textJp": "もっと先生みたいに…お仕事ができるようになりたいです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/NP0013_Mission_1.ogg",
+      "wikiBytes": 40963
+     },
+     {
+      "name": "Mission_2",
+      "file": "NP0013_Mission_2.ogg",
+      "textJp": "はぁ...私で大丈夫なのでしょうか。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/NP0013_Mission_2.ogg",
+      "wikiBytes": 40472
+     },
+     {
+      "name": "Mission_3",
+      "file": "NP0013_Mission_3.ogg",
+      "textJp": "も、もしかして何か情報の不備などありましたか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d7/NP0013_Mission_3.ogg",
+      "wikiBytes": 44132
+     },
+     {
+      "name": "Mission_4",
+      "file": "NP0013_Mission_4.ogg",
+      "textJp": "私には…荷が重いような気がします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/11/NP0013_Mission_4.ogg",
+      "wikiBytes": 34006
+     },
+     {
+      "name": "Mission_5",
+      "file": "NP0013_Mission_5.ogg",
+      "textJp": "凛先輩はすごいです。私と違って…弱気になることなく、いつもテキパキとされて。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/82/NP0013_Mission_5.ogg",
+      "wikiBytes": 72009
+     },
+     {
+      "name": "Mission_Daycomplete_1",
+      "file": "NP0013_Mission_Daycomplete_1.ogg",
+      "textJp": "今日のお仕事はこれでおしまいですね。お疲れ様でした。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/ce/NP0013_Mission_Daycomplete_1.ogg",
+      "wikiBytes": 46326
+     },
+     {
+      "name": "Mission_Daycomplete_2",
+      "file": "NP0013_Mission_Daycomplete_2.ogg",
+      "textJp": "これで急ぎの案件は一区切りですね。ありがとうございます。また明日…よろしくお願いいたします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/NP0013_Mission_Daycomplete_2.ogg",
+      "wikiBytes": 78749
+     },
+     {
+      "name": "Mission_Get_1",
+      "file": "NP0013_Mission_Get_1.ogg",
+      "textJp": "す、すごい。もう解決されたんですか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/06/NP0013_Mission_Get_1.ogg",
+      "wikiBytes": 38846
+     },
+     {
+      "name": "Mission_Get_2",
+      "file": "NP0013_Mission_Get_2.ogg",
+      "textJp": "さ、さすがですね。こんなにあっさりと。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c0/NP0013_Mission_Get_2.ogg",
+      "wikiBytes": 40177
+     },
+     {
+      "name": "Mission_Get_3",
+      "file": "NP0013_Mission_Get_3.ogg",
+      "textJp": "も、もう終わったのですか？す、すごいです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d7/NP0013_Mission_Get_3.ogg",
+      "wikiBytes": 45957
+     },
+     {
+      "name": "Mission_Get_4",
+      "file": "NP0013_Mission_Get_4.ogg",
+      "textJp": "あ、あっさりと終えられましたね。さ、さすがです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e3/NP0013_Mission_Get_4.ogg",
+      "wikiBytes": 50725
+     },
+     {
+      "name": "Mission_Login_1",
+      "file": "NP0013_Mission_Login_1.ogg",
+      "textJp": "その、ぜひこちらを先生に…解決していただければと。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5d/NP0013_Mission_Login_1.ogg",
+      "wikiBytes": 48530
+     },
+     {
+      "name": "Mission_Login_2",
+      "file": "NP0013_Mission_Login_2.ogg",
+      "textJp": "こちらの件、お願いしてもよろしいでしょうか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c3/NP0013_Mission_Login_2.ogg",
+      "wikiBytes": 36264
+     },
+     {
+      "name": "R52_1_EventLobby_1",
+      "file": "NP0013_R52_1_EventLobby_1.ogg",
+      "textJp": "先生、お疲れのようですが、お身体の方は大丈夫ですか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3f/NP0013_R52_1_EventLobby_1.ogg",
+      "wikiBytes": 45553
+     },
+     {
+      "name": "R52_1_EventLobby_2",
+      "file": "NP0013_R52_1_EventLobby_2.ogg",
+      "textJp": "睡眠はちゃんと取っていますか?どうもご無理をされているようなので。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/NP0013_R52_1_EventLobby_2.ogg",
+      "wikiBytes": 52269
+     },
+     {
+      "name": "R52_1_EventLobby_Login_1",
+      "file": "NP0013_R52_1_EventLobby_Login_1.ogg",
+      "textJp": "あ、お疲れ様です、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c1/NP0013_R52_1_EventLobby_Login_1.ogg",
+      "wikiBytes": 26899
+     },
+     {
+      "name": "R52_1_EventLobby_Login_2",
+      "file": "NP0013_R52_1_EventLobby_Login_2.ogg",
+      "textJp": "問題は山積みですが、わ、私も頑張ります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/55/NP0013_R52_1_EventLobby_Login_2.ogg",
+      "wikiBytes": 39928
+     },
+     {
+      "name": "R52_1_EventMission_Get_1",
+      "file": "NP0013_R52_1_EventMission_Get_1.ogg",
+      "textJp": "お疲れ様でした。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/ff/NP0013_R52_1_EventMission_Get_1.ogg",
+      "wikiBytes": 19490
+     },
+     {
+      "name": "R52_1_EventMission_Get_2",
+      "file": "NP0013_R52_1_EventMission_Get_2.ogg",
+      "textJp": "も、もう解決されたのですか?",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9f/NP0013_R52_1_EventMission_Get_2.ogg",
+      "wikiBytes": 26512
+     },
+     {
+      "name": "R52_1_WorldRaid_1",
+      "file": "NP0013_R52_1_WorldRaid_1.ogg",
+      "textJp": "先生、次が虚妄のサンクトまでの最後の戦いになります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9c/NP0013_R52_1_WorldRaid_1.ogg",
+      "wikiBytes": 44870
+     },
+     {
+      "name": "R52_1_WorldRaid_2",
+      "file": "NP0013_R52_1_WorldRaid_2.ogg",
+      "textJp": "すごいです、先生。これで巨貌のサンクトムの攻略が完了しました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ed/NP0013_R52_1_WorldRaid_2.ogg",
+      "wikiBytes": 53917
+     },
+     {
+      "name": "R52_1_WorldRaid_3",
+      "file": "NP0013_R52_1_WorldRaid_3.ogg",
+      "textJp": "また振り出しに戻ってしまいましたね。ですが、それでも力を合わせて頑張りましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/89/NP0013_R52_1_WorldRaid_3.ogg",
+      "wikiBytes": 69368
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
+   }
+  },
+  {
+   "nameEn": "Azami",
+   "profile": {
+    "nameJp": "土生アザミ",
+    "familyNameJp": "土生",
+    "personalNameJp": "アザミ",
+    "familyNameEn": "Habu",
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Nature's Beauty",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Azami",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Haine",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Haine",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Hiromi",
+   "profile": {
+    "nameJp": "ヒロミ",
+    "familyNameJp": null,
+    "personalNameJp": "ヒロミ",
+    "familyNameEn": null,
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Prefectural Council",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Hiromi",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kaguya",
+   "profile": {
+    "nameJp": "漆原カグヤ",
+    "familyNameJp": "漆原",
+    "personalNameJp": "カグヤ",
+    "familyNameEn": "Urushibara",
+    "schoolEn": "Shanhaijing",
+    "affiliationEn": "Peking Opera Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": "nemoga",
+    "illustrator": "nemoga",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kaguya",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kai",
+   "profile": {
+    "nameJp": "申谷カイ",
+    "familyNameJp": "申谷",
+    "personalNameJp": "カイ",
+    "familyNameEn": "Shintani",
+    "schoolEn": "Shanhaijing",
+    "affiliationEn": "Seven Prisoners",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": "「錬丹術研究会」の元会長で―「七囚人」の1人。",
+    "introEn": "The former president of the Eastern Alchemy Society, Kai got herself banned from Shanhaijing for spreading illegal drugs and elixirs. She is now one of the Seven Prisoners, known as Monkey of the Senses."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kai",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kanae",
+   "profile": {
+    "nameJp": "宮内カナエ",
+    "familyNameJp": "宮内",
+    "personalNameJp": "カナエ",
+    "familyNameEn": "Miyauchi",
+    "schoolEn": "Shanhaijing",
+    "affiliationEn": "Genryumon",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SR",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kanae",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kanon",
+   "profile": {
+    "nameJp": "久遠寺カノン",
+    "familyNameJp": "久遠寺",
+    "personalNameJp": "カノン",
+    "familyNameEn": "Kuonji",
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Assembly of Arts",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kanon",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Karen",
+   "profile": {
+    "nameJp": "明楽カレン",
+    "familyNameJp": "明楽",
+    "personalNameJp": "カレン",
+    "familyNameEn": "Myōraku",
+    "schoolEn": "Gehenna",
+    "affiliationEn": "Gehenna Heritage League",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SMG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Karen",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kaya",
+   "profile": {
+    "nameJp": "不知火カヤ",
+    "familyNameJp": "不知火",
+    "personalNameJp": "カヤ",
+    "familyNameEn": "Shiranui",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": "kokosando",
+    "illustrator": "kokosando",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kaya",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kokuriko",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Nature's Beauty",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kokuriko",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Kuzunoha",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Hyakkaryouran",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": "DoReMi",
+    "illustrator": "DoReMi",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Kuzunoha",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Mai",
+   "profile": {
+    "nameJp": "風巻マイ",
+    "familyNameJp": "風巻",
+    "personalNameJp": "マイ",
+    "familyNameEn": "Kazamaki",
+    "schoolEn": "Kronos",
+    "affiliationEn": "Kronos Press Bureau",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": "maruchi",
+    "illustrator": "maruchi",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Mai",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Maia",
+   "profile": {
+    "nameJp": "立木マイア",
+    "familyNameJp": "立木",
+    "personalNameJp": "マイア",
+    "familyNameEn": "Tachigi",
+    "schoolEn": "Arius",
+    "affiliationEn": "Nicomedia Troop",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Maia",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Makina",
+   "profile": {
+    "nameJp": "マキナ",
+    "familyNameJp": null,
+    "personalNameJp": "マキナ",
+    "familyNameEn": null,
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Diving Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Makina",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Mayumi",
+   "profile": {
+    "nameJp": "降旗マユミ",
+    "familyNameJp": "降旗",
+    "personalNameJp": "マユミ",
+    "familyNameEn": "Furihata",
+    "schoolEn": "Gehenna",
+    "affiliationEn": "Gehenna Heritage League",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Mayumi",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Minato",
+   "profile": {
+    "nameJp": "海路ミナト",
+    "familyNameJp": "海路",
+    "personalNameJp": "ミナト",
+    "familyNameEn": "Umiji",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Island",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Minato",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Mirai",
+   "profile": {
+    "nameJp": "吾妻ミライ",
+    "familyNameJp": "吾妻",
+    "personalNameJp": "ミライ",
+    "familyNameEn": "Azuma",
+    "schoolEn": "Millennium",
+    "affiliationEn": "Pseudoscience Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SMG",
+    "designer": "koo3473",
+    "illustrator": "koo3473",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Mirai",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Miria",
+   "profile": {
+    "nameJp": "ミリア",
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Nosferatu Union",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "wikiページは Akira へリダイレクトのためプロフィール未収録。standing-art-metadata.json の日本語名・学校・所属のみ保持。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Misuzu",
+   "profile": {
+    "nameJp": "監原ミスズ",
+    "familyNameJp": "監原",
+    "personalNameJp": "ミスズ",
+    "familyNameEn": "Kanbara",
+    "schoolEn": "Valkyrie",
+    "affiliationEn": "Corrections Bureau",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "GL",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Misuzu",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Mitsuki",
+   "profile": {
+    "nameJp": "千石ミツキ",
+    "familyNameJp": "千石",
+    "personalNameJp": "ミツキ",
+    "familyNameEn": "Sengoku",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Cruise Operations Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Mitsuki",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Momoka",
+   "profile": {
+    "nameJp": "由良木モモカ",
+    "familyNameJp": "由良木",
+    "personalNameJp": "モモカ",
+    "familyNameEn": "Yuraki",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": "September 3",
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Yuka Iguchi",
+    "weaponType": null,
+    "designer": "Hwansang",
+    "illustrator": "Hwansang",
+    "introJp": "モモカさん、またお菓子を食べてます。\n同じ生徒会でも、リンさんと正反対の怠け者さんですね。\nでも周囲の批判を気にしない所はそっくりです。",
+    "introEn": "Momoka is an officer of the General Student Council who always has tasks for Sensei to do!\nThe only thing she enjoys more is her snack time..."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Momoka",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "official-zip",
+    "zipFile": "JP_Momoka.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Momoka.zip",
+    "zipBytes": 1352258,
+    "clipCount": 30,
+    "basis": "JP_<NameEn>.zip HEAD 200",
+    "clips": [
+     {
+      "name": "R52_1_EventLobby_1",
+      "file": "Momoka_R52_1_EventLobby_1.ogg",
+      "textJp": "いやいや、私を連れてったところで役に立たないからね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e7/Momoka_R52_1_EventLobby_1.ogg",
+      "wikiBytes": 37083
+     },
+     {
+      "name": "R52_1_EventLobby_Login_1",
+      "file": "Momoka_R52_1_EventLobby_Login_1.ogg",
+      "textJp": "いやー、お疲れ先生。相変わらず忙しそうだね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/Momoka_R52_1_EventLobby_Login_1.ogg",
+      "wikiBytes": 44509
+     },
+     {
+      "name": "R52_1_EventShop_1",
+      "file": "Momoka_R52_1_EventShop_1.ogg",
+      "textJp": "だははー、残念だけど、私の持ち場はここだからさ。連れて行きたい気持ちは分かるけどねー、うふー。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4c/Momoka_R52_1_EventShop_1.ogg",
+      "wikiBytes": 74863
+     },
+     {
+      "name": "R52_1_EventShop_Buy_1",
+      "file": "Momoka_R52_1_EventShop_Buy_1.ogg",
+      "textJp": "それにする？いいよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8a/Momoka_R52_1_EventShop_Buy_1.ogg",
+      "wikiBytes": 17903
+     },
+     {
+      "name": "R52_1_EventShop_Buy_2",
+      "file": "Momoka_R52_1_EventShop_Buy_2.ogg",
+      "textJp": "はい、ちゃんと渡したからね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Momoka_R52_1_EventShop_Buy_2.ogg",
+      "wikiBytes": 21749
+     },
+     {
+      "name": "R52_1_EventShop_Buy_3",
+      "file": "Momoka_R52_1_EventShop_Buy_3.ogg",
+      "textJp": "お、いいねえ。先生、見る目あるじゃん。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Momoka_R52_1_EventShop_Buy_3.ogg",
+      "wikiBytes": 36655
+     },
+     {
+      "name": "R52_1_EventShop_Buy_4",
+      "file": "Momoka_R52_1_EventShop_Buy_4.ogg",
+      "textJp": "ほー、それにするんだ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Momoka_R52_1_EventShop_Buy_4.ogg",
+      "wikiBytes": 22102
+     },
+     {
+      "name": "R52_1_EventShop_Login_1",
+      "file": "Momoka_R52_1_EventShop_Login_1.ogg",
+      "textJp": "さすがの私もサボれなくてさー。ま、こんなときくらい頑張るよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/72/Momoka_R52_1_EventShop_Login_1.ogg",
+      "wikiBytes": 49213
+     },
+     {
+      "name": "R52_1_WorldRaid_1",
+      "file": "Momoka_R52_1_WorldRaid_1.ogg",
+      "textJp": "ここが虚妄のサンクトゥム最後の戦いだよ。ほら先生、頑張って。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dc/Momoka_R52_1_WorldRaid_1.ogg",
+      "wikiBytes": 47888
+     },
+     {
+      "name": "R52_1_WorldRaid_2",
+      "file": "Momoka_R52_1_WorldRaid_2.ogg",
+      "textJp": "ま、先生ならやってくれると思ってたよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Momoka_R52_1_WorldRaid_2.ogg",
+      "wikiBytes": 29195
+     },
+     {
+      "name": "R52_1_WorldRaid_3",
+      "file": "Momoka_R52_1_WorldRaid_3.ogg",
+      "textJp": "さすがに予想外だったなぁ。この戦い、避けられそうにないね。頑張れ、先生！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/Momoka_R52_1_WorldRaid_3.ogg",
+      "wikiBytes": 66893
+     },
+     {
+      "name": "WeekDungeon_In_1",
+      "file": "Momoka_WeekDungeon_In_1.ogg",
+      "textJp": "いらっしゃい、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/43/Momoka_WeekDungeon_In_1.ogg",
+      "wikiBytes": 19169
+     },
+     {
+      "name": "WeekDungeon_In_2",
+      "file": "Momoka_WeekDungeon_In_2.ogg",
+      "textJp": "ふふん、待ってたよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/da/Momoka_WeekDungeon_In_2.ogg",
+      "wikiBytes": 20793
+     },
+     {
+      "name": "WeekDungeon_Talk_1",
+      "file": "Momoka_WeekDungeon_Talk_1.ogg",
+      "textJp": "ん？どうしたの？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/82/Momoka_WeekDungeon_Talk_1.ogg",
+      "wikiBytes": 16011
+     },
+     {
+      "name": "WeekDungeon_Talk_2",
+      "file": "Momoka_WeekDungeon_Talk_2.ogg",
+      "textJp": "そんな目で見つめても、この明太子味のお菓子はあげないんだから。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c3/Momoka_WeekDungeon_Talk_2.ogg",
+      "wikiBytes": 38092
+     },
+     {
+      "name": "WeekDungeon_Talk_3",
+      "file": "Momoka_WeekDungeon_Talk_3.ogg",
+      "textJp": "つ…角は触らないで！敏感なところなんだから！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c1/Momoka_WeekDungeon_Talk_3.ogg",
+      "wikiBytes": 34885
+     },
+     {
+      "name": "WeekDungeon_Talk_4",
+      "file": "Momoka_WeekDungeon_Talk_4.ogg",
+      "textJp": "凛先輩とあなたは、とても忙しそうね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Momoka_WeekDungeon_Talk_4.ogg",
+      "wikiBytes": 34055
+     },
+     {
+      "name": "WeekDungeon_Talk_5",
+      "file": "Momoka_WeekDungeon_Talk_5.ogg",
+      "textJp": "何よ、今「チビのくせに」とか思ったでしょ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e6/Momoka_WeekDungeon_Talk_5.ogg",
+      "wikiBytes": 39649
+     },
+     {
+      "name": "WeekDungeon_Talk_6",
+      "file": "Momoka_WeekDungeon_Talk_6.ogg",
+      "textJp": "あなたは理解が早くて助かる。今回の任務もよろしくね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cd/Momoka_WeekDungeon_Talk_6.ogg",
+      "wikiBytes": 40741
+     },
+     {
+      "name": "WeekDungeon_Talk_7",
+      "file": "Momoka_WeekDungeon_Talk_7.ogg",
+      "textJp": "あはははははは！生徒のためなら何でもするなんて、あなたも相当バカみたいね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/db/Momoka_WeekDungeon_Talk_7.ogg",
+      "wikiBytes": 63569
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
+   }
+  },
+  {
+   "nameEn": "Nagomi",
+   "profile": {
+    "nameJp": "五百雀ナゴミ",
+    "familyNameJp": "五百雀",
+    "personalNameJp": "ナゴミ",
+    "familyNameEn": "Iojaku",
+    "schoolEn": null,
+    "affiliationEn": "Peep Syndicate",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "RL",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Nagomi",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Nanami",
+   "profile": {
+    "nameJp": "護守ナナミ",
+    "familyNameJp": "護守",
+    "personalNameJp": "ナナミ",
+    "familyNameEn": "Gonokami",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Seven Prisoners",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Nanami",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Nao",
+   "profile": {
+    "nameJp": "ナオ",
+    "familyNameJp": null,
+    "personalNameJp": "ナオ",
+    "familyNameEn": null,
+    "schoolEn": "Trinity",
+    "affiliationEn": "Go-Home Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": "日下雲 (''Kusaka Kumo'')",
+    "illustrator": "日下雲 (''Kusaka Kumo'')",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Nao",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Natsuki",
+   "profile": {
+    "nameJp": "浅草ナツキ",
+    "familyNameJp": "浅草",
+    "personalNameJp": "ナツキ",
+    "familyNameEn": "Asakusa",
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Natsuki",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Rin",
+   "profile": {
+    "nameJp": "七神リン",
+    "familyNameJp": "七神",
+    "personalNameJp": "リン",
+    "familyNameEn": "Nanagami",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": "November 1",
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Sayaka Ohara",
+    "weaponType": "HG",
+    "designer": "Hwansang",
+    "illustrator": "Hwansang",
+    "introJp": "首席行政官のリンさん!\n今は行方不明の生徒会長の代行で忙しそう...!\n冷徹な仕事ぶりで多くの生徒さんに怖がられてますが、ご本人はあまり気にしてないそうです。",
+    "introEn": "The Chief Administrative Officer Rin! Right now, she's busy taking over for the missing student council president...! Many students are scared of her because of her cold-hearted work style, but she doesn't seem to mind it too much."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Rin",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "official-zip",
+    "zipFile": "JP_Rin.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Rin.zip",
+    "zipBytes": 1237946,
+    "clipCount": 32,
+    "basis": "JP_<NameEn>.zip HEAD 200",
+    "clips": [
+     {
+      "name": "R52_1_EventLobby_1",
+      "file": "Rin_R52_1_EventLobby_1.ogg",
+      "textJp": "現在、虚妄のサンクトゥム攻略戦が進行中です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/03/Rin_R52_1_EventLobby_1.ogg",
+      "wikiBytes": 29111
+     },
+     {
+      "name": "R52_1_EventLobby_2",
+      "file": "Rin_R52_1_EventLobby_2.ogg",
+      "textJp": "虚妄のサンクチュムで収集した敵のデータは、引き続き分析を行っております。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7d/Rin_R52_1_EventLobby_2.ogg",
+      "wikiBytes": 43279
+     },
+     {
+      "name": "R52_1_EventLobby_3",
+      "file": "Rin_R52_1_EventLobby_3.ogg",
+      "textJp": "虚妄のサンクチュムの破壊を急がなければ、学園都市の未来は。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cb/Rin_R52_1_EventLobby_3.ogg",
+      "wikiBytes": 35680
+     },
+     {
+      "name": "R52_1_EventLobby_4",
+      "file": "Rin_R52_1_EventLobby_4.ogg",
+      "textJp": "これは、キヴォトス全域に降りかかった災禍。虚妄のサンクトゥム攻略戦には、シャーレの力が必要です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Rin_R52_1_EventLobby_4.ogg",
+      "wikiBytes": 63807
+     },
+     {
+      "name": "R52_1_EventLobby_5",
+      "file": "Rin_R52_1_EventLobby_5.ogg",
+      "textJp": "時間に余裕はありませんが、落ち着いて一つ一つ解決していきましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/be/Rin_R52_1_EventLobby_5.ogg",
+      "wikiBytes": 43898
+     },
+     {
+      "name": "R52_1_EventLogin_1",
+      "file": "Rin_R52_1_EventLogin_1.ogg",
+      "textJp": "虚妄のサンクトゥム攻略戦、開始いたします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/59/Rin_R52_1_EventLogin_1.ogg",
+      "wikiBytes": 26873
+     },
+     {
+      "name": "R52_1_EventLogin_2",
+      "file": "Rin_R52_1_EventLogin_2.ogg",
+      "textJp": "お待ちしておりました、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/db/Rin_R52_1_EventLogin_2.ogg",
+      "wikiBytes": 20312
+     },
+     {
+      "name": "R52_1_WorldRaid_1",
+      "file": "Rin_R52_1_WorldRaid_1.ogg",
+      "textJp": "こちらが現時点での虚妄のサンクトゥムの状況です。先生、攻略を開始する地点を決定してください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d9/Rin_R52_1_WorldRaid_1.ogg",
+      "wikiBytes": 63693
+     },
+     {
+      "name": "R52_1_WorldRaid_2",
+      "file": "Rin_R52_1_WorldRaid_2.ogg",
+      "textJp": "この虚妄のサンクトゥムでは、まだ最後の戦闘が残っています。くれぐれも油断は禁物です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/75/Rin_R52_1_WorldRaid_2.ogg",
+      "wikiBytes": 55238
+     },
+     {
+      "name": "R52_1_WorldRaid_3",
+      "file": "Rin_R52_1_WorldRaid_3.ogg",
+      "textJp": "これで一箇所、攻略が完了しました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c7/Rin_R52_1_WorldRaid_3.ogg",
+      "wikiBytes": 23148
+     },
+     {
+      "name": "R52_1_WorldRaid_4",
+      "file": "Rin_R52_1_WorldRaid_4.ogg",
+      "textJp": "全ての虚妄のサンクチュムを攻略しました。先生、お疲れ様でした。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/85/Rin_R52_1_WorldRaid_4.ogg",
+      "wikiBytes": 42392
+     },
+     {
+      "name": "R53_2_EventLobby_1",
+      "file": "Rin_R53_2_EventLobby_1.ogg",
+      "textJp": "お呼びですか、先生。それで、ご用件は？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/91/Rin_R53_2_EventLobby_1.ogg",
+      "wikiBytes": 31797
+     },
+     {
+      "name": "R53_2_EventLobby_2",
+      "file": "Rin_R53_2_EventLobby_2.ogg",
+      "textJp": "多くの生徒が協力してくれたおかげで、復興は順調です。シャーレにお願いして正解でした。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4d/Rin_R53_2_EventLobby_2.ogg",
+      "wikiBytes": 54157
+     },
+     {
+      "name": "R53_2_EventLobby_3_1",
+      "file": "Rin_R53_2_EventLobby_3_1.ogg",
+      "textJp": "そのご様子ですと、体調は問題なさそうですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a8/Rin_R53_2_EventLobby_3_1.ogg",
+      "wikiBytes": 31365
+     },
+     {
+      "name": "R53_2_EventLobby_3_2",
+      "file": "Rin_R53_2_EventLobby_3_2.ogg",
+      "textJp": "安心…しました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Rin_R53_2_EventLobby_3_2.ogg",
+      "wikiBytes": 15890
+     },
+     {
+      "name": "R53_2_EventLobby_4",
+      "file": "Rin_R53_2_EventLobby_4.ogg",
+      "textJp": "崩れた建物は立て直すことができますが、失った健康は取り戻せません。決してご無理はなさらずに。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cc/Rin_R53_2_EventLobby_4.ogg",
+      "wikiBytes": 63716
+     },
+     {
+      "name": "R53_2_EventLocation_Act_1",
+      "file": "Rin_R53_2_EventLocation_Act_1.ogg",
+      "textJp": "市民の安全を確保するためにも、居住区域の復旧を急ぎましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/99/Rin_R53_2_EventLocation_Act_1.ogg",
+      "wikiBytes": 36949
+     },
+     {
+      "name": "R53_2_EventLocation_Act_2",
+      "file": "Rin_R53_2_EventLocation_Act_2.ogg",
+      "textJp": "歩夢？いえ、調停室長。この地域の復旧状況を報告してください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8b/Rin_R53_2_EventLocation_Act_2.ogg",
+      "wikiBytes": 53087
+     },
+     {
+      "name": "R53_2_EventLocation_Act_3",
+      "file": "Rin_R53_2_EventLocation_Act_3.ogg",
+      "textJp": "桃か。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8f/Rin_R53_2_EventLocation_Act_3.ogg",
+      "wikiBytes": 9029
+     },
+     {
+      "name": "R53_2_EventLogin_1",
+      "file": "Rin_R53_2_EventLogin_1.ogg",
+      "textJp": "こんにちは、先生。こちらでDUシラトリクの復旧作業を行っております。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/ba/Rin_R53_2_EventLogin_1.ogg",
+      "wikiBytes": 42293
+     },
+     {
+      "name": "R53_2_EventLogin_2",
+      "file": "Rin_R53_2_EventLogin_2.ogg",
+      "textJp": "ここがDU白鳥区です。どこも状況は似たようなものですが、こちらの区も復旧を急がなければいけませんね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ea/Rin_R53_2_EventLogin_2.ogg",
+      "wikiBytes": 69539
+     },
+     {
+      "name": "R53_2_EventLogin_Season_1",
+      "file": "Rin_R53_2_EventLogin_Season_1.ogg",
+      "textJp": "復旧は順調に進んでいますね。この調子でしたら、じきに元の街並みを取り戻せるでしょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/86/Rin_R53_2_EventLogin_Season_1.ogg",
+      "wikiBytes": 56108
+     },
+     {
+      "name": "R53_2_EventLogin_Season_2",
+      "file": "Rin_R53_2_EventLogin_Season_2.ogg",
+      "textJp": "復旧作業も終わりが見えてきました。先生のご尽力に感謝いたします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/1d/Rin_R53_2_EventLogin_Season_2.ogg",
+      "wikiBytes": 45408
+     },
+     {
+      "name": "R53_2_EventLogin_Season_End",
+      "file": "Rin_R53_2_EventLogin_Season_End.ogg",
+      "textJp": "白鳥区の復旧作業は完了いたしました。よろしければご一緒に現場を確認しませんか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/af/Rin_R53_2_EventLogin_Season_End.ogg",
+      "wikiBytes": 52370
+     },
+     {
+      "name": "RaidLobby_In_1",
+      "file": "Rin_RaidLobby_In_1.ogg",
+      "textJp": "お待ちしておりました、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/Rin_RaidLobby_In_1.ogg",
+      "wikiBytes": 19061
+     },
+     {
+      "name": "RaidLobby_In_2",
+      "file": "Rin_RaidLobby_In_2.ogg",
+      "textJp": "キヴォトスで行われる様々な事件の数々をシャーレに担当してほしいのです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Rin_RaidLobby_In_2.ogg",
+      "wikiBytes": 45662
+     },
+     {
+      "name": "RaidLobby_Talk_1",
+      "file": "Rin_RaidLobby_Talk_1.ogg",
+      "textJp": "早速始めましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f8/Rin_RaidLobby_Talk_1.ogg",
+      "wikiBytes": 12698
+     },
+     {
+      "name": "RaidLobby_Talk_2",
+      "file": "Rin_RaidLobby_Talk_2.ogg",
+      "textJp": "このような事件が存在することが許せません。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dc/Rin_RaidLobby_Talk_2.ogg",
+      "wikiBytes": 27988
+     },
+     {
+      "name": "RaidLobby_Talk_3",
+      "file": "Rin_RaidLobby_Talk_3.ogg",
+      "textJp": "仕方ありません。今手が空いているのはシャーレだけですから。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c2/Rin_RaidLobby_Talk_3.ogg",
+      "wikiBytes": 36820
+     },
+     {
+      "name": "RaidLobby_Talk_4",
+      "file": "Rin_RaidLobby_Talk_4.ogg",
+      "textJp": "苦労させてしまっていることは承知しております、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/85/Rin_RaidLobby_Talk_4.ogg",
+      "wikiBytes": 34562
+     },
+     {
+      "name": "RaidLobby_Talk_5",
+      "file": "Rin_RaidLobby_Talk_5.ogg",
+      "textJp": "お疲れ様です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a6/Rin_RaidLobby_Talk_5.ogg",
+      "wikiBytes": 20564
+     },
+     {
+      "name": "RaidLobby_Talk_6",
+      "file": "Rin_RaidLobby_Talk_6.ogg",
+      "textJp": "先生のご活躍、勉強になります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3c/Rin_RaidLobby_Talk_6.ogg",
+      "wikiBytes": 26135
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
+   }
+  },
+  {
+   "nameEn": "Rone",
+   "profile": {
+    "nameJp": "ロネ",
+    "familyNameJp": null,
+    "personalNameJp": "ロネ",
+    "familyNameEn": null,
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Nosferatu Union",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": "Vinoker",
+    "illustrator": "Vinoker",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Rone",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Sanae",
+   "profile": {
+    "nameJp": "船守サナエ",
+    "familyNameJp": "船守",
+    "personalNameJp": "サナエ",
+    "familyNameEn": "Funamori",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Sick Bay",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sanae",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Sayo",
+   "profile": {
+    "nameJp": "小城サヨ",
+    "familyNameJp": "小城",
+    "personalNameJp": "サヨ",
+    "familyNameEn": "Koshiro",
+    "schoolEn": "Wildhunt",
+    "affiliationEn": "Prefectural Council",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sayo",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Sayuri",
+   "profile": {
+    "nameJp": "サユリ",
+    "familyNameJp": null,
+    "personalNameJp": "サユリ",
+    "familyNameEn": "Nishi",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Diving Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sayuri",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Shinon",
+   "profile": {
+    "nameJp": "川流シノン",
+    "familyNameJp": "川流",
+    "personalNameJp": "シノン",
+    "familyNameEn": "Kawaru",
+    "schoolEn": "Kronos",
+    "affiliationEn": "Kronos Press Bureau",
+    "grade": null,
+    "age": "15",
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Satsuki Hatori",
+    "weaponType": "HG",
+    "designer": "ポップキュン",
+    "illustrator": "ポップキュン",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Shinon",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "wiki-clips-only",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 35,
+    "basis": "公式CDNに JP_<NameEn>.zip 無し (HEAD 403)。wiki audioページ掲載oggのみ確認。",
+    "clips": [
+     {
+      "name": "UIBattlePassLobby_1",
+      "file": "Shinon_UIBattlePassLobby_1.ogg",
+      "textJp": "スペシャル生放送へようこそ！本番組は報道部のアイドルこと川流シノンがお送りしております！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5b/Shinon_UIBattlePassLobby_1.ogg",
+      "wikiBytes": 56712
+     },
+     {
+      "name": "UIBattlePassLobby_2",
+      "file": "Shinon_UIBattlePassLobby_2.ogg",
+      "textJp": "見逃さないよう、ご注意ください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Shinon_UIBattlePassLobby_2.ogg",
+      "wikiBytes": 21628
+     },
+     {
+      "name": "UIBattlePassLogin_1",
+      "file": "Shinon_UIBattlePassLogin_1.ogg",
+      "textJp": "テレビ限定の特別キャンペーン開催中ですよ～！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b2/Shinon_UIBattlePassLogin_1.ogg",
+      "wikiBytes": 30936
+     },
+     {
+      "name": "UIBattlePassLogin_2",
+      "file": "Shinon_UIBattlePassLogin_2.ogg",
+      "textJp": "赤字覚悟の大セールですよ～！見ていってください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/90/Shinon_UIBattlePassLogin_2.ogg",
+      "wikiBytes": 30628
+     },
+     {
+      "name": "UIBattlePassLogin_season_1",
+      "file": "Shinon_UIBattlePassLogin_season_1.ogg",
+      "textJp": "開店セールですよー！お買い得です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/67/Shinon_UIBattlePassLogin_season_1.ogg",
+      "wikiBytes": 23502
+     },
+     {
+      "name": "UIBattlePassLogin_season_2",
+      "file": "Shinon_UIBattlePassLogin_season_2.ogg",
+      "textJp": "毎度ご愛顧ありがとうございます！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Shinon_UIBattlePassLogin_season_2.ogg",
+      "wikiBytes": 34104
+     },
+     {
+      "name": "UIBattlePassLogin_season_3",
+      "file": "Shinon_UIBattlePassLogin_season_3.ogg",
+      "textJp": "完売しても番組は続くんですよね！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d6/Shinon_UIBattlePassLogin_season_3.ogg",
+      "wikiBytes": 42360
+     },
+     {
+      "name": "UIBattlePassLogin_season_4",
+      "file": "Shinon_UIBattlePassLogin_season_4.ogg",
+      "textJp": "ついにエンディングのお時間となってまいりました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9f/Shinon_UIBattlePassLogin_season_4.ogg",
+      "wikiBytes": 42259
+     },
+     {
+      "name": "UIBattlePassMission_1",
+      "file": "Shinon_UIBattlePassMission_1.ogg",
+      "textJp": "誠に残念ながら、お手伝いはできないんです！報道は中立ですので！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8d/Shinon_UIBattlePassMission_1.ogg",
+      "wikiBytes": 45122
+     },
+     {
+      "name": "UIBattlePassMission_2",
+      "file": "Shinon_UIBattlePassMission_2.ogg",
+      "textJp": "あーっ！「やったことにする」はズルですよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c5/Shinon_UIBattlePassMission_2.ogg",
+      "wikiBytes": 27267
+     },
+     {
+      "name": "UIBattlePassMission_get_1",
+      "file": "Shinon_UIBattlePassMission_get_1.ogg",
+      "textJp": "大活躍でしたね！視聴率更新間違いなしです！！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4a/Shinon_UIBattlePassMission_get_1.ogg",
+      "wikiBytes": 34040
+     },
+     {
+      "name": "UIBattlePassMission_levelup_1",
+      "file": "Shinon_UIBattlePassMission_levelup_1.ogg",
+      "textJp": "おめでとうございます！何か一言、お願いします！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/db/Shinon_UIBattlePassMission_levelup_1.ogg",
+      "wikiBytes": 31370
+     },
+     {
+      "name": "UIBattlePassMission_login_1",
+      "file": "Shinon_UIBattlePassMission_login_1.ogg",
+      "textJp": "この試練、果たして先生は乗り越えられるのか！？チャンネルはそのままでお願いしますよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f8/Shinon_UIBattlePassMission_login_1.ogg",
+      "wikiBytes": 49905
+     },
+     {
+      "name": "UIBattlePassMission_login_2",
+      "file": "Shinon_UIBattlePassMission_login_2.ogg",
+      "textJp": "あれ、どうしてこちらに？えっ……もう放送は終わりましたよ……？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ef/Shinon_UIBattlePassMission_login_2.ogg",
+      "wikiBytes": 40218
+     },
+     {
+      "name": "UIBattlePass_level_1",
+      "file": "Shinon_UIBattlePass_level_1.ogg",
+      "textJp": "完売間近！現品限りのこれっきりですよ～！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0c/Shinon_UIBattlePass_level_1.ogg",
+      "wikiBytes": 33031
+     },
+     {
+      "name": "UIBattlePass_level_2",
+      "file": "Shinon_UIBattlePass_level_2.ogg",
+      "textJp": "完売御礼です！再入荷をお待ちください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c3/Shinon_UIBattlePass_level_2.ogg",
+      "wikiBytes": 28853
+     },
+     {
+      "name": "UIBattlePass_purchase_1",
+      "file": "Shinon_UIBattlePass_purchase_1.ogg",
+      "textJp": "このスピード、カメラが追いつきません！！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ef/Shinon_UIBattlePass_purchase_1.ogg",
+      "wikiBytes": 25865
+     },
+     {
+      "name": "UIBattlePass_reward_1",
+      "file": "Shinon_UIBattlePass_reward_1.ogg",
+      "textJp": "それ、おいしいですよね！\n\n……あれっ？台本、なんか変じゃないですか！？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/12/Shinon_UIBattlePass_reward_1.ogg",
+      "wikiBytes": 47213
+     },
+     {
+      "name": "UIBattlePass_unlock_1",
+      "file": "Shinon_UIBattlePass_unlock_1.ogg",
+      "textJp": "これが大人の貫禄ってやつですね！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ef/Shinon_UIBattlePass_unlock_1.ogg",
+      "wikiBytes": 40791
+     },
+     {
+      "name": "ArenaCombatStart_01_01",
+      "file": "Shinon_ArenaCombatStart_01_01.ogg",
+      "textJp": "競技場全体が燃えるように盛り上がってきました！勝敗の行方はいかに！？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e7/Shinon_ArenaCombatStart_01_01.ogg",
+      "wikiBytes": 43811
+     },
+     {
+      "name": "ArenaCombatStart_01_02",
+      "file": "Shinon_ArenaCombatStart_01_02.ogg",
+      "textJp": "さあ！試合が始まりました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/29/Shinon_ArenaCombatStart_01_02.ogg",
+      "wikiBytes": 21226
+     },
+     {
+      "name": "ArenaCombatStart_01_03",
+      "file": "Shinon_ArenaCombatStart_01_03.ogg",
+      "textJp": "いざ尋常に！勝負！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/82/Shinon_ArenaCombatStart_01_03.ogg",
+      "wikiBytes": 20976
+     },
+     {
+      "name": "ArenaCombatStart_01_04",
+      "file": "Shinon_ArenaCombatStart_01_04.ogg",
+      "textJp": "選手、入場ー！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Shinon_ArenaCombatStart_01_04.ogg",
+      "wikiBytes": 21831
+     },
+     {
+      "name": "ArenaCombatStart_01_05",
+      "file": "Shinon_ArenaCombatStart_01_05.ogg",
+      "textJp": "試合を開始します！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/85/Shinon_ArenaCombatStart_01_05.ogg",
+      "wikiBytes": 15267
+     },
+     {
+      "name": "ArenaCombatStart_01_06",
+      "file": "Shinon_ArenaCombatStart_01_06.ogg",
+      "textJp": "勝利の栄光は果たして、どのチームが掴むのでしょうか！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8a/Shinon_ArenaCombatStart_01_06.ogg",
+      "wikiBytes": 34756
+     },
+     {
+      "name": "ArenaCombatVictory_01_01",
+      "file": "Shinon_ArenaCombatVictory_01_01.ogg",
+      "textJp": "おめでとうございます！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e2/Shinon_ArenaCombatVictory_01_01.ogg",
+      "wikiBytes": 14140
+     },
+     {
+      "name": "ArenaCombatVictory_01_02",
+      "file": "Shinon_ArenaCombatVictory_01_02.ogg",
+      "textJp": "勝利です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/27/Shinon_ArenaCombatVictory_01_02.ogg",
+      "wikiBytes": 10579
+     },
+     {
+      "name": "ArenaCombatVictory_02_01",
+      "file": "Shinon_ArenaCombatVictory_02_01.ogg",
+      "textJp": "誰もシャーレを止められません！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0f/Shinon_ArenaCombatVictory_02_01.ogg",
+      "wikiBytes": 20321
+     },
+     {
+      "name": "ArenaCombatVictory_02_02",
+      "file": "Shinon_ArenaCombatVictory_02_02.ogg",
+      "textJp": "勝利！！大勝利です、これはすごい！！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Shinon_ArenaCombatVictory_02_02.ogg",
+      "wikiBytes": 28969
+     },
+     {
+      "name": "ArenaCombatVictory_02_03",
+      "file": "Shinon_ArenaCombatVictory_02_03.ogg",
+      "textJp": "勝負、ありです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Shinon_ArenaCombatVictory_02_03.ogg",
+      "wikiBytes": 14414
+     },
+     {
+      "name": "ArenaCombatDefeat_01_01",
+      "file": "Shinon_ArenaCombatDefeat_01_01.ogg",
+      "textJp": "最後まで頑張った選手に拍手を！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/07/Shinon_ArenaCombatDefeat_01_01.ogg",
+      "wikiBytes": 23689
+     },
+     {
+      "name": "ArenaCombatDefeat_01_02",
+      "file": "Shinon_ArenaCombatDefeat_01_02.ogg",
+      "textJp": "くうっ！紙一重だったか！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/53/Shinon_ArenaCombatDefeat_01_02.ogg",
+      "wikiBytes": 21569
+     },
+     {
+      "name": "ArenaCombatDefeat_01_03",
+      "file": "Shinon_ArenaCombatDefeat_01_03.ogg",
+      "textJp": "ちょっと残念ですが、勝負は非情なもの……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b3/Shinon_ArenaCombatDefeat_01_03.ogg",
+      "wikiBytes": 29187
+     },
+     {
+      "name": "ArenaCombatDefeat_01_04",
+      "file": "Shinon_ArenaCombatDefeat_01_04.ogg",
+      "textJp": "勝負ありです！お疲れ様でした……！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/39/Shinon_ArenaCombatDefeat_01_04.ogg",
+      "wikiBytes": 25177
+     },
+     {
+      "name": "ArenaCombatDefeat_01_05",
+      "file": "Shinon_ArenaCombatDefeat_01_05.ogg",
+      "textJp": "残念です！あと一歩届かず！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d3/Shinon_ArenaCombatDefeat_01_05.ogg",
+      "wikiBytes": 25358
+     }
+    ],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Shouko",
+   "profile": {
+    "nameJp": "五十嵐ショウコ",
+    "familyNameJp": "五十嵐",
+    "personalNameJp": "ショウコ",
+    "familyNameEn": "Igarashi",
+    "schoolEn": "Gehenna",
+    "affiliationEn": "Gehenna  Heritage League",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Shouko",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Shuro",
+   "profile": {
+    "nameJp": "箭吹シュロ",
+    "familyNameJp": "箭吹",
+    "personalNameJp": "シュロ",
+    "familyNameEn": "Yabuki",
+    "schoolEn": "Hyakkiyako",
+    "affiliationEn": "Nature's Beauty",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Shuro",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Student Council President",
+   "profile": {
+    "nameJp": "連邦生徒会長",
+    "familyNameJp": "連邦生徒会長",
+    "personalNameJp": null,
+    "familyNameEn": "Student Council President",
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Konomi Kohara",
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Student%20Council%20President",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Suiko",
+   "profile": {
+    "nameJp": "鷹野主スイコ",
+    "familyNameJp": "鷹野主",
+    "personalNameJp": "スイコ",
+    "familyNameEn": "Takanosu",
+    "schoolEn": null,
+    "affiliationEn": "Peep Syndicate",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "MT",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Suiko",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Sumika",
+   "profile": {
+    "nameJp": "小森スミカ",
+    "familyNameJp": "小森",
+    "personalNameJp": "スミカ",
+    "familyNameEn": "Komori",
+    "schoolEn": "Odyssey",
+    "affiliationEn": "Trident",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sumika",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Sumomo",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "General Student Council",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sumomo",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Suou",
+   "profile": {
+    "nameJp": "朝霧スオウ",
+    "familyNameJp": "朝霧",
+    "personalNameJp": "スオウ",
+    "familyNameEn": "Asagiri",
+    "schoolEn": "Highlander",
+    "affiliationEn": "Highlander Supervisory Office",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "SG",
+    "designer": "CHILD",
+    "illustrator": "CHILD",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Suou",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Tsubasa",
+   "profile": {
+    "nameJp": "羽咋ツバサ",
+    "familyNameJp": "羽咋",
+    "personalNameJp": "ツバサ",
+    "familyNameEn": "Hanemoto",
+    "schoolEn": "Millennium",
+    "affiliationEn": "Pseudoscience Club",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Tsubasa",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Youko",
+   "profile": {
+    "nameJp": "烏頭尾ヨウコ",
+    "familyNameJp": "烏頭尾",
+    "personalNameJp": "ヨウコ",
+    "familyNameEn": "Utou",
+    "schoolEn": null,
+    "affiliationEn": "Peep Syndicate",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "GL",
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Youko",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Yukino",
+   "profile": {
+    "nameJp": "七度ユキノ",
+    "familyNameJp": "七度",
+    "personalNameJp": "ユキノ",
+    "familyNameEn": "Shichido",
+    "schoolEn": "SRT",
+    "affiliationEn": "FOX Squad",
+    "grade": null,
+    "age": "17",
+    "birthday": "September 17",
+    "height": "167cm",
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "AR",
+    "designer": "MISOM150",
+    "illustrator": "MISOM150",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Yukino",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  },
+  {
+   "nameEn": "Yume",
+   "profile": {
+    "nameJp": "梔子ユメ",
+    "familyNameJp": "梔子",
+    "personalNameJp": "ユメ",
+    "familyNameEn": "Kuchinashi",
+    "schoolEn": "Abydos",
+    "affiliationEn": "Abydos Student Council",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Mai Fuchigami (anime)",
+    "weaponType": "HG",
+    "designer": "Mx2J",
+    "illustrator": "Mx2J",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Yume",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   }
+  }
+ ]
+}
