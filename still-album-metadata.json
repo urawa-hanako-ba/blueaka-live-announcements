@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:05:22+09:00",
+ "generatedAt": "2026-12-22T20:42:34+09:00",
  "sources": {
   "structure": "https://ba-l10n.cnfast.top/data/common/index_scenario_manifest_main.json / index_scenario_manifest_event.json",
   "scripts": "https://ba-l10n.cnfast.top/data/story/normal/{episodeId}.json",
@@ -8,7 +8,7 @@
   "eventLogos": "https://schaledb.com/images/eventlogo/Event_{eventId}.png",
   "videos": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/{Prologue|GameData}/Scenario/{Event|Main}/{groupId}_{Title|ED|MV|PV|SC}_Video.mp4 (official JP CDN, HEAD verified 2026-12-19)"
  },
- "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864.",
+ "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864. 【2026-12-22分類整理】絆ストーリー1,190話を抽出対象に追加し、参照popup/スチルを bondStills（生徒別）へ。スクリプト未参照BG_CSは同系列近傍番号の収録章が特定できる分を各章 unusedStills（章末・未使用/差分）へ振り分け、特定できない分のみ unclassified / extra-stills に残した。fileName/url/bytes は不変で再取得不要。",
  "volumes": [
   {
    "id": "0",
@@ -349,7 +349,19 @@
       }
      ],
      "stillCount": 29,
-     "totalBytes": 9034336
+     "totalBytes": 9034336,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Gehenna_03.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Gehenna_03.jpg",
+       "bytes": 524808,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Gehenna_03_Letter.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 29,
@@ -2620,7 +2632,189 @@
       }
      ],
      "stillCount": 150,
-     "totalBytes": 36477387
+     "totalBytes": 36477387,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Abydos_100.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_100.jpg",
+       "bytes": 22342,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_99.jpg／BG_CS_Abydos_103.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_13.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_13.jpg",
+       "bytes": 113962,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_12.jpg／BG_CS_Abydos_14.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_28_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_28_2.jpg",
+       "bytes": 239500,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Abydos_28.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_78.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_78.jpg",
+       "bytes": 260910,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_79.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_79.jpg",
+       "bytes": 100461,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_80.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_80.jpg",
+       "bytes": 410269,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_81.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_81.jpg",
+       "bytes": 390290,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_82.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_82.jpg",
+       "bytes": 145340,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_83.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_83.jpg",
+       "bytes": 182807,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_84.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_84.jpg",
+       "bytes": 224062,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_85.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_85.jpg",
+       "bytes": 135982,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_86.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_86.jpg",
+       "bytes": 242608,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_87.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_87.jpg",
+       "bytes": 240087,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_77.jpg／BG_CS_Abydos_88.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_98.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_98.jpg",
+       "bytes": 213164,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_97.jpg／BG_CS_Abydos_99.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_98_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_98_2.jpg",
+       "bytes": 197435,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Abydos_97.jpg／BG_CS_Abydos_99.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV_20.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_20.jpg",
+       "bytes": 169717,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_PV_19.jpg／BG_CS_PV_21.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV_21_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_21_2.jpg",
+       "bytes": 216368,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV_21.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV_23_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_23_2.jpg",
+       "bytes": 191820,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV_23.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 168,
@@ -6413,7 +6607,49 @@
       }
      ],
      "stillCount": 33,
-     "totalBytes": 9506107
+     "totalBytes": 9506107,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV4_5_04.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_5_04.jpg",
+       "bytes": 449396,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列 PV4_5_03／05 が共に当該章（他編での再利用参照あり）",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV4_5_04_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_5_04_2.jpg",
+       "bytes": 373502,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列 PV4_5_03／05 が共に当該章（他編での再利用参照あり）",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Rabbit_11.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Rabbit_11.jpg",
+       "bytes": 123816,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Rabbit_10.jpg／BG_CS_Rabbit_12.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV4_5_03_2.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_5_03_2.jpg",
+       "bytes": 127309,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列 PV4_5_03／05 が共に当該章（他編での再利用参照あり）",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 48,
@@ -6853,7 +7089,19 @@
       }
      ],
      "stillCount": 25,
-     "totalBytes": 6683517
+     "totalBytes": 6683517,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Hyakkiyako_05.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Hyakkiyako_05.jpg",
+       "bytes": 351008,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Hyakkiyako_05_2.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     },
     {
      "id": "2",
@@ -7214,7 +7462,49 @@
       }
      ],
      "stillCount": 19,
-     "totalBytes": 6061661
+     "totalBytes": 6061661,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Hyakkiyako_11.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_11.jpg",
+       "bytes": 214661,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Hyakkiyako_12.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_12.jpg",
+       "bytes": 236473,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Hyakkiyako_12_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_12_2.jpg",
+       "bytes": 235305,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Hyakkiyako_13.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_13.jpg",
+       "bytes": 311993,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 44,
@@ -7829,7 +8119,29 @@
       }
      ],
      "stillCount": 24,
-     "totalBytes": 7189780
+     "totalBytes": 7189780,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Arius_20.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Arius_20.jpg",
+       "bytes": 178785,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_Arius_19_2.jpg／BG_CS_Arius_21.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Arius_22.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Arius_22.jpg",
+       "bytes": 1227356,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 41,
@@ -10756,7 +11068,29 @@
       }
      ],
      "stillCount": 145,
-     "totalBytes": 34851499
+     "totalBytes": 34851499,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV4_105.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_105.jpg",
+       "bytes": 157036,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_PV4_104.jpg／BG_CS_PV4_106.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV4_105_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_105_2.jpg",
+       "bytes": 168990,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_PV4_104.jpg／BG_CS_PV4_106.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     },
     {
      "id": "4",
@@ -11914,7 +12248,49 @@
       }
      ],
      "stillCount": 108,
-     "totalBytes": 24051146
+     "totalBytes": 24051146,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV4_161_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_161_2.jpg",
+       "bytes": 312539,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV4_161.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_S1Final_71.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_71.jpg",
+       "bytes": 102615,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_S1Final_70.jpg／BG_CS_S1Final_74.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_S1Final_72.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_72.jpg",
+       "bytes": 182396,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_S1Final_70.jpg／BG_CS_S1Final_74.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_S1Final_73.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_73.jpg",
+       "bytes": 109801,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_S1Final_70.jpg／BG_CS_S1Final_74.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 362,
@@ -14236,7 +14612,49 @@
       }
      ],
      "stillCount": 120,
-     "totalBytes": 25183204
+     "totalBytes": 25183204,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Decagrammaton_42_1.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Decagrammaton_42_1.jpg",
+       "bytes": 766223,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Decagrammaton_42.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV6_34.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV6_34.jpg",
+       "bytes": 121506,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_PV6_33.jpg／BG_CS_PV6_35_2.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV6_35.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV6_35.jpg",
+       "bytes": 136622,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV6_35_2.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV6_38_3.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV6_38_3.jpg",
+       "bytes": 162613,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV6_38_1.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 181,
@@ -14749,7 +15167,19 @@
       }
      ],
      "stillCount": 45,
-     "totalBytes": 17955979
+     "totalBytes": 17955979,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PR2_22.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PR2_22.jpg",
+       "bytes": 527393,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 PR2_22_1〜4 が当該章（オデュッセイア編での再利用参照あり）",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 45,
@@ -15393,7 +15823,39 @@
       }
      ],
      "stillCount": 12,
-     "totalBytes": 2320566
+     "totalBytes": 2320566,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Gehenna_04_2.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Gehenna_04_2.jpg",
+       "bytes": 243779,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Gehenna_04.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Gehenna_04_3.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Gehenna_04_3.jpg",
+       "bytes": 215004,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Gehenna_04.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Gehenna_04_4.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Gehenna_04_4.jpg",
+       "bytes": 282075,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_Gehenna_04.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 15,
@@ -15720,7 +16182,39 @@
       }
      ],
      "stillCount": 22,
-     "totalBytes": 5419592
+     "totalBytes": 5419592,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Odyssey_01_1.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Odyssey_01_1.jpg",
+       "bytes": 163088,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Odyssey_01_2.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Odyssey_01_2.jpg",
+       "bytes": 140254,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Odyssey_01_3.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Odyssey_01_3.jpg",
+       "bytes": 162339,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 22,
@@ -16072,7 +16566,29 @@
       }
      ],
      "stillCount": 12,
-     "totalBytes": 2919285
+     "totalBytes": 2919285,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Lore_05.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Lore_05.jpg",
+       "bytes": 248601,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Lore_05_01.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Lore_05_01.jpg",
+       "bytes": 241886,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 22,
@@ -22782,7 +23298,29 @@
       }
      ],
      "stillCount": 5,
-     "totalBytes": 1985940
+     "totalBytes": 1985940,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV5_73_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV5_73_2.jpg",
+       "bytes": 347770,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV5_73.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PV5_78.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_78.jpg",
+       "bytes": 282347,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 5,
@@ -24219,7 +24757,19 @@
       }
      ],
      "stillCount": 22,
-     "totalBytes": 7119167
+     "totalBytes": 7119167,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV_27.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_27.jpg",
+       "bytes": 152895,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV_27_1.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 22,
@@ -25168,7 +25718,19 @@
       }
      ],
      "stillCount": 21,
-     "totalBytes": 8374391
+     "totalBytes": 8374391,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV5_68_3.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_68_3.jpg",
+       "bytes": 149420,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "同系列・同番号 BG_CS_PV5_68_2.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 21,
@@ -27709,7 +28271,19 @@
       }
      ],
      "stillCount": 66,
-     "totalBytes": 14583588
+     "totalBytes": 14583588,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV6_61.jpg",
+       "type": "still",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV6_61.jpg",
+       "bytes": 218219,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "同系列の前後番号 BG_CS_PV6_60.jpg／BG_CS_PV6_62.jpg が共に当該章",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 66,
@@ -31362,115 +31936,10 @@
    "urlSource": "svdex"
   },
   {
-   "fileName": "BG_CS_Abydos_100.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_100.jpg",
-   "bytes": 22342,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_Abydos_11.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_11.jpg",
    "bytes": 163330,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_13.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_13.jpg",
-   "bytes": 113962,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_28_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_28_2.jpg",
-   "bytes": 239500,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_78.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_78.jpg",
-   "bytes": 260910,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_79.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_79.jpg",
-   "bytes": 100461,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_80.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_80.jpg",
-   "bytes": 410269,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_81.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_81.jpg",
-   "bytes": 390290,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_82.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_82.jpg",
-   "bytes": 145340,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_83.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_83.jpg",
-   "bytes": 182807,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_84.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_84.jpg",
-   "bytes": 224062,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_85.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_85.jpg",
-   "bytes": 135982,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_86.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_86.jpg",
-   "bytes": 242608,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_87.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_87.jpg",
-   "bytes": 240087,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_98.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_98.jpg",
-   "bytes": 213164,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_98_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_98_2.jpg",
-   "bytes": 197435,
    "urlSource": "svdex"
   },
   {
@@ -31502,55 +31971,6 @@
    "urlSource": "svdex"
   },
   {
-   "fileName": "BG_CS_Gehenna_03.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Gehenna_03.jpg",
-   "bytes": 524808,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Hyakkiyako_05.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Hyakkiyako_05.jpg",
-   "bytes": 351008,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Hyakkiyako_11.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_11.jpg",
-   "bytes": 214661,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Hyakkiyako_12.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_12.jpg",
-   "bytes": 236473,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Hyakkiyako_12_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_12_2.jpg",
-   "bytes": 235305,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Hyakkiyako_13.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Hyakkiyako_13.jpg",
-   "bytes": 311993,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PR_03.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_03.jpg",
-   "bytes": 347631,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_PR_04.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_04.jpg",
@@ -31565,66 +31985,10 @@
    "urlSource": "svdex"
   },
   {
-   "fileName": "BG_CS_PV3_05.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV3_05.jpg",
-   "bytes": 350667,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV3_76.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV3_76.jpg",
-   "bytes": 65528,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV4_105.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_105.jpg",
-   "bytes": 157036,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV4_105_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_105_2.jpg",
-   "bytes": 168990,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV4_161_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_161_2.jpg",
-   "bytes": 312539,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV4_5_04.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_5_04.jpg",
-   "bytes": 449396,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV4_5_04_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_5_04_2.jpg",
-   "bytes": 373502,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_PV5_35.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_35.jpg",
    "bytes": 299764,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV5_68_3.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_68_3.jpg",
-   "bytes": 149420,
    "urlSource": "svdex"
   },
   {
@@ -31635,52 +31999,10 @@
    "urlSource": "svdex"
   },
   {
-   "fileName": "BG_CS_PV5_73_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV5_73_2.jpg",
-   "bytes": 347770,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV5_78.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_78.jpg",
-   "bytes": 282347,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_PV_19_2.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_19_2.jpg",
    "bytes": 356899,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV_20.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_20.jpg",
-   "bytes": 169717,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV_21_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_21_2.jpg",
-   "bytes": 216368,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV_23_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_23_2.jpg",
-   "bytes": 191820,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV_27.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_27.jpg",
-   "bytes": 152895,
    "urlSource": "svdex"
   },
   {
@@ -31691,529 +32013,11 @@
    "urlSource": "svdex"
   },
   {
-   "fileName": "BG_CS_PV_39.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_39.jpg",
-   "bytes": 138405,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_PV_45.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_45.jpg",
    "bytes": 240477,
    "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Rabbit_11.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Rabbit_11.jpg",
-   "bytes": 123816,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_S1Final_71.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_71.jpg",
-   "bytes": 102615,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_S1Final_72.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_72.jpg",
-   "bytes": 182396,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_S1Final_73.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_73.jpg",
-   "bytes": 109801,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "Popup60.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup60.png",
-   "bytes": 395096,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup100.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup100.png",
-   "bytes": 349167,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup102.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup102.png",
-   "bytes": 340339,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup116.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup116.png",
-   "bytes": 298610,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup117.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup117.png",
-   "bytes": 207130,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup118.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup118.png",
-   "bytes": 359475,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup123.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup123.png",
-   "bytes": 556028,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup124.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup124.png",
-   "bytes": 582686,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup125.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup125.png",
-   "bytes": 1058650,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup126.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup126.png",
-   "bytes": 976596,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup129.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup129.png",
-   "bytes": 136830,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup130.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup130.png",
-   "bytes": 242216,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup131.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup131.png",
-   "bytes": 260135,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup132.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup132.png",
-   "bytes": 239343,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup133.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup133.png",
-   "bytes": 240189,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup140.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup140.png",
-   "bytes": 470076,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup141.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup141.png",
-   "bytes": 360317,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup142.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup142.png",
-   "bytes": 284140,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup143.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup143.png",
-   "bytes": 295039,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup144.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup144.png",
-   "bytes": 234835,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup145.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup145.png",
-   "bytes": 247902,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup146.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup146.png",
-   "bytes": 520366,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup147.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup147.png",
-   "bytes": 640894,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup148.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup148.png",
-   "bytes": 501168,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup150.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup150.png",
-   "bytes": 378936,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup151.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup151.png",
-   "bytes": 346486,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup161.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup161.png",
-   "bytes": 212567,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup162.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup162.png",
-   "bytes": 256464,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup163.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup163.png",
-   "bytes": 324426,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup164.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup164.png",
-   "bytes": 480459,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup165.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup165.png",
-   "bytes": 444914,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup17.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup17.png",
-   "bytes": 779451,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup170.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup170.png",
-   "bytes": 555903,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup172.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup172.png",
-   "bytes": 456459,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup173.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup173.png",
-   "bytes": 416090,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup175.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup175.png",
-   "bytes": 573665,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup176.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup176.png",
-   "bytes": 178362,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup179.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup179.png",
-   "bytes": 468506,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup18.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup18.png",
-   "bytes": 748730,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup184.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup184.png",
-   "bytes": 221756,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup185.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup185.png",
-   "bytes": 210438,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup189.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup189.png",
-   "bytes": 292239,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup19.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup19.png",
-   "bytes": 476356,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup190.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup190.png",
-   "bytes": 341188,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup191.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup191.png",
-   "bytes": 232530,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup192.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup192.png",
-   "bytes": 117317,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup197.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup197.png",
-   "bytes": 270747,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup208.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup208.png",
-   "bytes": 329325,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup209.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup209.png",
-   "bytes": 183584,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup21.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup21.png",
-   "bytes": 482675,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup210.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup210.png",
-   "bytes": 294982,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup211.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup211.png",
-   "bytes": 239548,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup216.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup216.png",
-   "bytes": 217572,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup217.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup217.png",
-   "bytes": 249086,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup218.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup218.png",
-   "bytes": 318353,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup219.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup219.png",
-   "bytes": 182007,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup225.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup225.png",
-   "bytes": 174031,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup226.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup226.png",
-   "bytes": 236543,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup227.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup227.png",
-   "bytes": 432383,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup232.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup232.png",
-   "bytes": 568574,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup233.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup233.png",
-   "bytes": 736161,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup234.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup234.png",
-   "bytes": 633250,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup237.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup237.png",
-   "bytes": 549127,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup238.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup238.png",
-   "bytes": 718383,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup239.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup239.png",
-   "bytes": 545640,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup240.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup240.png",
-   "bytes": 389987,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup241.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup241.png",
-   "bytes": 380602,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup242.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup242.png",
-   "bytes": 554633,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup243.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup243.png",
-   "bytes": 252689,
-   "urlSource": "balv-r2"
   },
   {
    "fileName": "popup252.png",
@@ -32237,220 +32041,10 @@
    "urlSource": "balv-r2"
   },
   {
-   "fileName": "popup258.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup258.png",
-   "bytes": 420911,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup259.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup259.png",
-   "bytes": 659268,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup26.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup26.png",
-   "bytes": 362657,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup260.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup260.png",
-   "bytes": 239403,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup261.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup261.png",
-   "bytes": 248395,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup262.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup262.png",
-   "bytes": 341338,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup263.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup263.png",
-   "bytes": 298615,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup266.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup266.png",
-   "bytes": 445913,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup27.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup27.png",
-   "bytes": 749642,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup270.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup270.png",
-   "bytes": 223556,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup35.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup35.png",
-   "bytes": 402301,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup36.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup36.png",
-   "bytes": 694989,
-   "urlSource": "balv-r2"
-  },
-  {
    "fileName": "popup43.png",
    "type": "popup",
    "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup43.png",
    "bytes": 1141516,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup44.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup44.png",
-   "bytes": 1143829,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup45.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup45.png",
-   "bytes": 1145399,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup47.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup47.png",
-   "bytes": 234586,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup52.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup52.png",
-   "bytes": 288514,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup53.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup53.png",
-   "bytes": 263514,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup54.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup54.png",
-   "bytes": 291766,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup55.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup55.png",
-   "bytes": 543646,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup56.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup56.png",
-   "bytes": 431825,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup64.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup64.png",
-   "bytes": 327458,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup73.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup73.png",
-   "bytes": 544202,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup74.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup74.png",
-   "bytes": 163533,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup75.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup75.png",
-   "bytes": 341507,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup76.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup76.png",
-   "bytes": 318083,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup83.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup83.png",
-   "bytes": 517710,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup84.PNG",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup84.png",
-   "bytes": 308464,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup89.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup89.png",
-   "bytes": 840992,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup98.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup98.png",
-   "bytes": 255109,
-   "urlSource": "balv-r2"
-  },
-  {
-   "fileName": "popup99.png",
-   "type": "popup",
-   "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup99.png",
-   "bytes": 257740,
    "urlSource": "balv-r2"
   }
  ],
@@ -33331,5 +32925,2832 @@
    "soundBytes": 897544
   }
  ],
- "videoGeneratedAt": "2026-12-19 (v8: 90002000_ED 2件追加)"
+ "videoGeneratedAt": "2026-12-19 (v8: 90002000_ED 2件追加)",
+ "bondStills": {
+  "students": [
+   {
+    "studentId": 10000,
+    "name": "アル",
+    "episodes": [
+     {
+      "episodeId": 1000020,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup84.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup84.png",
+        "bytes": 308464,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10001,
+    "name": "エイミ",
+    "episodes": [
+     {
+      "episodeId": 1000120,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup117.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup117.png",
+        "bytes": 207130,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10002,
+    "name": "ハルナ",
+    "episodes": [
+     {
+      "episodeId": 1000206,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup07.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup07.png",
+        "bytes": 199030,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10004,
+    "name": "ヒナ",
+    "episodes": [
+     {
+      "episodeId": 1000415,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup208.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup208.png",
+        "bytes": 329325,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10005,
+    "name": "ホシノ",
+    "episodes": [
+     {
+      "episodeId": 1000515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup209.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup209.png",
+        "bytes": 183584,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10007,
+    "name": "マキ",
+    "episodes": [
+     {
+      "episodeId": 1000703,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup17.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup17.png",
+        "bytes": 779451,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup18.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup18.png",
+        "bytes": 748730,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10009,
+    "name": "イズミ",
+    "episodes": [
+     {
+      "episodeId": 1000920,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup116.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup116.png",
+        "bytes": 298610,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10012,
+    "name": "スミレ",
+    "episodes": [
+     {
+      "episodeId": 1001220,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup144.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup144.png",
+        "bytes": 234835,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10013,
+    "name": "ツルギ",
+    "episodes": [
+     {
+      "episodeId": 1001320,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup83.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup83.png",
+        "bytes": 517710,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10015,
+    "name": "アリス",
+    "episodes": [
+     {
+      "episodeId": 1001515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup307.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup307.png",
+        "bytes": 354353,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10016,
+    "name": "ミドリ",
+    "episodes": [
+     {
+      "episodeId": 1001603,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup26.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup26.png",
+        "bytes": 362657,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup27.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup27.png",
+        "bytes": 749642,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1001615,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup261.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup261.png",
+        "bytes": 248395,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   },
+   {
+    "studentId": 10018,
+    "name": "ユズ",
+    "episodes": [
+     {
+      "episodeId": 1001815,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup308.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup308.png",
+        "bytes": 291335,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10023,
+    "name": "イオリ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1002306,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup36.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup36.png",
+        "bytes": 694989,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1002315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup219.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup219.png",
+        "bytes": 182007,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10026,
+    "name": "ネル（バニーガール）",
+    "episodes": [
+     {
+      "episodeId": 1002602,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup47.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup47.png",
+        "bytes": 234586,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10027,
+    "name": "カリン（バニーガール）",
+    "episodes": [
+     {
+      "episodeId": 1002715,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup315.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup315.png",
+        "bytes": 276903,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10032,
+    "name": "ムツキ（正月）",
+    "episodes": [
+     {
+      "episodeId": 1003202,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "Popup60.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup60.png",
+        "bytes": 395096,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10033,
+    "name": "ワカモ",
+    "episodes": [
+     {
+      "episodeId": 1003320,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup141.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup141.png",
+        "bytes": 360317,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10034,
+    "name": "ミモリ",
+    "episodes": [
+     {
+      "episodeId": 1003420,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup131.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup131.png",
+        "bytes": 260135,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10036,
+    "name": "ヒナタ",
+    "episodes": [
+     {
+      "episodeId": 1003620,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup100.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup100.png",
+        "bytes": 349167,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10037,
+    "name": "マリナ",
+    "episodes": [
+     {
+      "episodeId": 1003703,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup28.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup28.png",
+        "bytes": 544883,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10038,
+    "name": "ミヤコ",
+    "episodes": [
+     {
+      "episodeId": 1003820,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup145.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup145.png",
+        "bytes": 247902,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10039,
+    "name": "ミユ",
+    "episodes": [
+     {
+      "episodeId": 1003903,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup64.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup64.png",
+        "bytes": 327458,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1003915,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup189.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup189.png",
+        "bytes": 292239,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10041,
+    "name": "ミサキ",
+    "episodes": [
+     {
+      "episodeId": 1004115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup163.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup163.png",
+        "bytes": 324426,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10043,
+    "name": "ワカモ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1004315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup262.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup262.png",
+        "bytes": 341338,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10046,
+    "name": "イズナ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1004602,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup32.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup32.png",
+        "bytes": 423843,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1004603,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup73.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup73.png",
+        "bytes": 544202,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10047,
+    "name": "チセ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1004720,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup130.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup130.png",
+        "bytes": 242216,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10048,
+    "name": "サオリ",
+    "episodes": [
+     {
+      "episodeId": 1004815,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup241.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup241.png",
+        "bytes": 380602,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10053,
+    "name": "ユウカ（体操服）",
+    "episodes": [
+     {
+      "episodeId": 1005306,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup89.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup89.png",
+        "bytes": 840992,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10062,
+    "name": "トキ",
+    "episodes": [
+     {
+      "episodeId": 1006215,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup225.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup225.png",
+        "bytes": 174031,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10063,
+    "name": "コユキ",
+    "episodes": [
+     {
+      "episodeId": 1006315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup283.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup283.png",
+        "bytes": 292268,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10065,
+    "name": "カホ",
+    "episodes": [
+     {
+      "episodeId": 1006515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup190.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup190.png",
+        "bytes": 341188,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10066,
+    "name": "アリス（メイド）",
+    "episodes": [
+     {
+      "episodeId": 1006615,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "BG_CS_Millenium_18.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Millenium_18.jpg",
+        "bytes": 190098,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV2_16.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV2_16.jpg",
+        "bytes": 161765,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV3_05.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV3_05.jpg",
+        "bytes": 350667,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV3_76.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV3_76.jpg",
+        "bytes": 65528,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV4_086.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV4_086.jpg",
+        "bytes": 352656,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV_46.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_46.jpg",
+        "bytes": 92928,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_S1Final_32.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_S1Final_32.jpg",
+        "bytes": 207964,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "popup211.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup211.png",
+        "bytes": 239548,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 8
+   },
+   {
+    "studentId": 10069,
+    "name": "ルミ",
+    "episodes": [
+     {
+      "episodeId": 1006906,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup124.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup124.png",
+        "bytes": 582686,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10071,
+    "name": "ミヤコ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1007105,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup125.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup125.png",
+        "bytes": 1058650,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup126.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup126.png",
+        "bytes": 976596,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10072,
+    "name": "サキ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1007205,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup129.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup129.png",
+        "bytes": 136830,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10079,
+    "name": "御坂美琴",
+    "episodes": [
+     {
+      "episodeId": 1007905,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup49.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup49.png",
+        "bytes": 498704,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup50.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup50.png",
+        "bytes": 228600,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10081,
+    "name": "ユカリ",
+    "episodes": [
+     {
+      "episodeId": 1008102,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup147.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup147.png",
+        "bytes": 640894,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1008103,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup146.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup146.png",
+        "bytes": 520366,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10082,
+    "name": "レンゲ",
+    "episodes": [
+     {
+      "episodeId": 1008215,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup260.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup260.png",
+        "bytes": 239403,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10086,
+    "name": "ヒナ（ドレス）",
+    "episodes": [
+     {
+      "episodeId": 1008602,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup165.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup165.png",
+        "bytes": 444914,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup172.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup172.png",
+        "bytes": 456459,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup173.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup173.png",
+        "bytes": 416090,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   },
+   {
+    "studentId": 10089,
+    "name": "アル（ドレス）",
+    "episodes": [
+     {
+      "episodeId": 1008902,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup170.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup170.png",
+        "bytes": 555903,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1008905,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup170.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup170.png",
+        "bytes": 555903,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10090,
+    "name": "ウミカ",
+    "episodes": [
+     {
+      "episodeId": 1009015,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup282.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup282.png",
+        "bytes": 391297,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10091,
+    "name": "カズサ（バンド）",
+    "episodes": [
+     {
+      "episodeId": 1009115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup303.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup303.png",
+        "bytes": 321998,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10092,
+    "name": "ヨシミ（バンド）",
+    "episodes": [
+     {
+      "episodeId": 1009203,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup179.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup179.png",
+        "bytes": 468506,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10093,
+    "name": "キララ",
+    "episodes": [
+     {
+      "episodeId": 1009315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup304.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup304.png",
+        "bytes": 452120,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10096,
+    "name": "カンナ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1009602,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup184.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup184.png",
+        "bytes": 221756,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup185.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup185.png",
+        "bytes": 210438,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10097,
+    "name": "モエ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1009705,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "BG_CS_Millenium_02.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Millenium_02.jpg",
+        "bytes": 362417,
+        "urlSource": "svdex"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10103,
+    "name": "マリナ（チーパオ）",
+    "episodes": [
+     {
+      "episodeId": 1010302,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup175.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup175.png",
+        "bytes": 573665,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10104,
+    "name": "レイジョ",
+    "episodes": [
+     {
+      "episodeId": 1010406,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "BG_CS_PR_03.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_03.jpg",
+        "bytes": 347631,
+        "urlSource": "svdex"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10110,
+    "name": "セイア",
+    "episodes": [
+     {
+      "episodeId": 1011003,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup234.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup234.png",
+        "bytes": 633250,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10111,
+    "name": "ネル（制服）",
+    "episodes": [
+     {
+      "episodeId": 1011103,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup233.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup233.png",
+        "bytes": 736161,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10114,
+    "name": "ジュリ（アルバイト）",
+    "episodes": [
+     {
+      "episodeId": 1011405,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup221.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup221.png",
+        "bytes": 18314,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10115,
+    "name": "レイ",
+    "episodes": [
+     {
+      "episodeId": 1011503,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup237.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup237.png",
+        "bytes": 549127,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1011506,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup238.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup238.png",
+        "bytes": 718383,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10116,
+    "name": "サオリ（ドレス）",
+    "episodes": [
+     {
+      "episodeId": 1011605,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup239.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup239.png",
+        "bytes": 545640,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10118,
+    "name": "ノゾミ",
+    "episodes": [
+     {
+      "episodeId": 1011803,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup270.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup270.png",
+        "bytes": 223556,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10122,
+    "name": "ミカ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1012209,
+      "favorRank": 9,
+      "stills": [
+       {
+        "fileName": "popup266.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup266.png",
+        "bytes": 445913,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10125,
+    "name": "エリ",
+    "episodes": [
+     {
+      "episodeId": 1012502,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup273.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup273.png",
+        "bytes": 266512,
+        "urlSource": "official-cdn"
+       }
+      ]
+     },
+     {
+      "episodeId": 1012515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup358.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup358.png",
+        "bytes": 225179,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10129,
+    "name": "スズミ（マジカル）",
+    "episodes": [
+     {
+      "episodeId": 1012903,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup30.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup30.png",
+        "bytes": 27178,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 1012905,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup221.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup221.png",
+        "bytes": 18314,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10130,
+    "name": "スバル",
+    "episodes": [
+     {
+      "episodeId": 1013005,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup288.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup288.png",
+        "bytes": 484892,
+        "urlSource": "official-cdn"
+       }
+      ]
+     },
+     {
+      "episodeId": 1013006,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup272.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup272.png",
+        "bytes": 468161,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10133,
+    "name": "リオ（臨戦）",
+    "episodes": [
+     {
+      "episodeId": 1013302,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup92.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup92.png",
+        "bytes": 657674,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10134,
+    "name": "アリス（臨戦）",
+    "episodes": [
+     {
+      "episodeId": 1013403,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "BG_CS_Millenium_02.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Millenium_02.jpg",
+        "bytes": 362417,
+        "urlSource": "svdex"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10138,
+    "name": "レナ",
+    "episodes": [
+     {
+      "episodeId": 1013805,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup318.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup318.png",
+        "bytes": 260414,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10142,
+    "name": "ナグサ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1014203,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup32.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup32.png",
+        "bytes": 423843,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10143,
+    "name": "シュン（水着）",
+    "episodes": [
+     {
+      "episodeId": 1014302,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup329.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup329.png",
+        "bytes": 478977,
+        "urlSource": "official-cdn"
+       }
+      ]
+     },
+     {
+      "episodeId": 1014303,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup331.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup331.png",
+        "bytes": 257556,
+        "urlSource": "official-cdn"
+       }
+      ]
+     },
+     {
+      "episodeId": 1014305,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup331.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup331.png",
+        "bytes": 257556,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10145,
+    "name": "キサキ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1014503,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup199.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup199.png",
+        "bytes": 633272,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup200.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup200.png",
+        "bytes": 243121,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10146,
+    "name": "マコト（水着）",
+    "episodes": [
+     {
+      "episodeId": 1014602,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup30.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup30.png",
+        "bytes": 27178,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 10152,
+    "name": "ツムギ",
+    "episodes": [
+     {
+      "episodeId": 1015202,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup338.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup338.png",
+        "bytes": 848099,
+        "urlSource": "official-cdn"
+       }
+      ]
+     },
+     {
+      "episodeId": 1015206,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup21.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup21.png",
+        "bytes": 482675,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 10154,
+    "name": "マナミ",
+    "episodes": [
+     {
+      "episodeId": 1015405,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup49.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup49.png",
+        "bytes": 498704,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13001,
+    "name": "チセ",
+    "episodes": [
+     {
+      "episodeId": 1300115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup210.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup210.png",
+        "bytes": 294982,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13003,
+    "name": "ハスミ",
+    "episodes": [
+     {
+      "episodeId": 1300315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup263.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup263.png",
+        "bytes": 298615,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13004,
+    "name": "ノノミ",
+    "episodes": [
+     {
+      "episodeId": 1300415,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup161.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup161.png",
+        "bytes": 212567,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13008,
+    "name": "セリカ",
+    "episodes": [
+     {
+      "episodeId": 1300820,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup133.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup133.png",
+        "bytes": 240189,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13010,
+    "name": "ユウカ",
+    "episodes": [
+     {
+      "episodeId": 1301003,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup21.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup21.png",
+        "bytes": 482675,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13011,
+    "name": "モモイ",
+    "episodes": [
+     {
+      "episodeId": 1301115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup281.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup281.png",
+        "bytes": 392733,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13012,
+    "name": "キリノ",
+    "episodes": [
+     {
+      "episodeId": 1301205,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup44.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup44.png",
+        "bytes": 1143829,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup45.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup45.png",
+        "bytes": 1145399,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 13013,
+    "name": "モミジ",
+    "episodes": [
+     {
+      "episodeId": 1301315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup242.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup242.png",
+        "bytes": 554633,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 13014,
+    "name": "レンゲ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1301405,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup258.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup258.png",
+        "bytes": 420911,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup259.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup259.png",
+        "bytes": 659268,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 16001,
+    "name": "アスナ",
+    "episodes": [
+     {
+      "episodeId": 1600115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup306.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup306.png",
+        "bytes": 203386,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16002,
+    "name": "コトリ",
+    "episodes": [
+     {
+      "episodeId": 1600215,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup226.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup226.png",
+        "bytes": 236543,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16003,
+    "name": "スズミ",
+    "episodes": [
+     {
+      "episodeId": 1600320,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup102.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup102.png",
+        "bytes": 340339,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16006,
+    "name": "イズミ（水着）",
+    "episodes": [
+     {
+      "episodeId": 1600620,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup143.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup143.png",
+        "bytes": 295039,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16007,
+    "name": "トモエ",
+    "episodes": [
+     {
+      "episodeId": 1600703,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup55.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup55.png",
+        "bytes": 543646,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16009,
+    "name": "ミチル",
+    "episodes": [
+     {
+      "episodeId": 1600915,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup309.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup309.png",
+        "bytes": 330765,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 16020,
+    "name": "オトギ",
+    "episodes": [
+     {
+      "episodeId": 1602008,
+      "favorRank": 8,
+      "stills": [
+       {
+        "fileName": "popup325.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup325.png",
+        "bytes": 851787,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20000,
+    "name": "ヒビキ",
+    "episodes": [
+     {
+      "episodeId": 2000003,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup20.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup20.png",
+        "bytes": 171390,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2000015,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup218.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup218.png",
+        "bytes": 318353,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 20001,
+    "name": "カリン",
+    "episodes": [
+     {
+      "episodeId": 2000115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup357.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup357.png",
+        "bytes": 324664,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20002,
+    "name": "サヤ",
+    "episodes": [
+     {
+      "episodeId": 2000203,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup19.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup19.png",
+        "bytes": 476356,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2000209,
+      "favorRank": 9,
+      "stills": [
+       {
+        "fileName": "popup19.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup19.png",
+        "bytes": 476356,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20003,
+    "name": "マシロ",
+    "episodes": [
+     {
+      "episodeId": 2000315,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup227.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup227.png",
+        "bytes": 432383,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20005,
+    "name": "ヒフミ（水着）",
+    "episodes": [
+     {
+      "episodeId": 2000502,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup35.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup35.png",
+        "bytes": 402301,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2000520,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup118.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup118.png",
+        "bytes": 359475,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 20006,
+    "name": "サヤ（私服）",
+    "episodes": [
+     {
+      "episodeId": 2000620,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup132.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup132.png",
+        "bytes": 239343,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20007,
+    "name": "初音ミク",
+    "episodes": [
+     {
+      "episodeId": 2000706,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "BG_CS_PV_21.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_21.jpg",
+        "bytes": 138059,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV_39.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_39.jpg",
+        "bytes": 138405,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "BG_CS_PV_44.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_44.jpg",
+        "bytes": 139859,
+        "urlSource": "svdex"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   },
+   {
+    "studentId": 20009,
+    "name": "チェリノ（温泉）",
+    "episodes": [
+     {
+      "episodeId": 2000903,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup56.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup56.png",
+        "bytes": 431825,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2000920,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup98.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup98.png",
+        "bytes": 255109,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 20010,
+    "name": "ノドカ（温泉）",
+    "episodes": [
+     {
+      "episodeId": 2001005,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup52.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup52.png",
+        "bytes": 288514,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup53.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup53.png",
+        "bytes": 263514,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup54.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup54.png",
+        "bytes": 291766,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   },
+   {
+    "studentId": 20014,
+    "name": "サキ",
+    "episodes": [
+     {
+      "episodeId": 2001415,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup240.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup240.png",
+        "bytes": 389987,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20015,
+    "name": "カエデ",
+    "episodes": [
+     {
+      "episodeId": 2001515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup191.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup191.png",
+        "bytes": 232530,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20016,
+    "name": "イロハ",
+    "episodes": [
+     {
+      "episodeId": 2001615,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup316.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup316.png",
+        "bytes": 482568,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20018,
+    "name": "モエ",
+    "episodes": [
+     {
+      "episodeId": 2001815,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup305.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup305.png",
+        "bytes": 497507,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20021,
+    "name": "ハナエ（クリスマス）",
+    "episodes": [
+     {
+      "episodeId": 2002115,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup162.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup162.png",
+        "bytes": 256464,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20028,
+    "name": "ヒナタ（水着）",
+    "episodes": [
+     {
+      "episodeId": 2002802,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup123.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup123.png",
+        "bytes": 556028,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20030,
+    "name": "ハルナ（体操服）",
+    "episodes": [
+     {
+      "episodeId": 2003015,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup284.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup284.png",
+        "bytes": 378511,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20032,
+    "name": "エイミ（水着）",
+    "episodes": [
+     {
+      "episodeId": 2003202,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "popup150.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup150.png",
+        "bytes": 378936,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup151.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup151.png",
+        "bytes": 346486,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2003205,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup140.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup140.png",
+        "bytes": 470076,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   },
+   {
+    "studentId": 20033,
+    "name": "マコト",
+    "episodes": [
+     {
+      "episodeId": 2003305,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup164.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup164.png",
+        "bytes": 480459,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20034,
+    "name": "アカリ（正月）",
+    "episodes": [
+     {
+      "episodeId": 2003405,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup148.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup148.png",
+        "bytes": 501168,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20038,
+    "name": "トモエ（チーパオ）",
+    "episodes": [
+     {
+      "episodeId": 2003803,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup176.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup176.png",
+        "bytes": 178362,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20039,
+    "name": "キサキ",
+    "episodes": [
+     {
+      "episodeId": 2003903,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup199.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup199.png",
+        "bytes": 633272,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2003905,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "BG_CS_PR_16.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/Prologue/UIs/03_Scenario/01_Background/BG_CS_PR_16.jpg",
+        "bytes": 444756,
+        "urlSource": "svdex"
+       },
+       {
+        "fileName": "popup199.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup199.png",
+        "bytes": 633272,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2003906,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup197.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup197.png",
+        "bytes": 270747,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup199.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup199.png",
+        "bytes": 633272,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup200.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup200.png",
+        "bytes": 243121,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 4
+   },
+   {
+    "studentId": 20040,
+    "name": "サツキ",
+    "episodes": [
+     {
+      "episodeId": 2004005,
+      "favorRank": 5,
+      "stills": [
+       {
+        "fileName": "popup103.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup103.png",
+        "bytes": 476218,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20042,
+    "name": "マキ（キャンプ）",
+    "episodes": [
+     {
+      "episodeId": 2004203,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup30.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup30.png",
+        "bytes": 27178,
+        "urlSource": "balv-r2"
+       }
+      ]
+     },
+     {
+      "episodeId": 2004206,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup232.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup232.png",
+        "bytes": 568574,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 2
+   },
+   {
+    "studentId": 20051,
+    "name": "レイサ（マジカル）",
+    "episodes": [
+     {
+      "episodeId": 2005102,
+      "favorRank": 2,
+      "stills": [
+       {
+        "fileName": "BG_CS_PR_03.jpg",
+        "type": "still",
+        "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_03.jpg",
+        "bytes": 347631,
+        "urlSource": "svdex"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20053,
+    "name": "ミチル（ドレス）",
+    "episodes": [
+     {
+      "episodeId": 2005306,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup30.PNG",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup30.png",
+        "bytes": 27178,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 20063,
+    "name": "アズサ（レーシング）",
+    "episodes": [
+     {
+      "episodeId": 2006306,
+      "favorRank": 6,
+      "stills": [
+       {
+        "fileName": "popup221.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup221.png",
+        "bytes": 18314,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 23004,
+    "name": "ウタハ",
+    "episodes": [
+     {
+      "episodeId": 2300420,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup99.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup99.png",
+        "bytes": 257740,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 23005,
+    "name": "アヤネ",
+    "episodes": [
+     {
+      "episodeId": 2300515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup317.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup317.png",
+        "bytes": 180670,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 23006,
+    "name": "シズコ",
+    "episodes": [
+     {
+      "episodeId": 2300615,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup217.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup217.png",
+        "bytes": 249086,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 23007,
+    "name": "ハナコ",
+    "episodes": [
+     {
+      "episodeId": 2300720,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup142.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup142.png",
+        "bytes": 284140,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 23008,
+    "name": "マリー",
+    "episodes": [
+     {
+      "episodeId": 2300815,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup216.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup216.png",
+        "bytes": 217572,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 26000,
+    "name": "チナツ",
+    "episodes": [
+     {
+      "episodeId": 2600015,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup243.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup243.png",
+        "bytes": 252689,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 26004,
+    "name": "シミコ",
+    "episodes": [
+     {
+      "episodeId": 2600415,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup359.png",
+        "type": "popup",
+        "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup359.png",
+        "bytes": 171546,
+        "urlSource": "official-cdn"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 26005,
+    "name": "ヨシミ",
+    "episodes": [
+     {
+      "episodeId": 2600515,
+      "favorRank": 15,
+      "stills": [
+       {
+        "fileName": "popup192.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup192.png",
+        "bytes": 117317,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 1
+   },
+   {
+    "studentId": 26007,
+    "name": "アヤネ（水着）",
+    "episodes": [
+     {
+      "episodeId": 2600703,
+      "favorRank": 3,
+      "stills": [
+       {
+        "fileName": "popup74.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup74.png",
+        "bytes": 163533,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup75.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup75.png",
+        "bytes": 341507,
+        "urlSource": "balv-r2"
+       },
+       {
+        "fileName": "popup76.png",
+        "type": "popup",
+        "url": "https://ba-l10n-r2.cnfast.top/ba/04_04_ScenarioImage/popup76.png",
+        "bytes": 318083,
+        "urlSource": "balv-r2"
+       }
+      ]
+     }
+    ],
+    "stillCount": 3
+   }
+  ],
+  "note": "絆ストーリー（1,190話、BA L10Nスクリプト）で参照されるpopup/スチル。生徒プロフィール・絆ストーリー欄表示用。fileName単位で既存アルバムと重複排除すること"
+ }
 }
