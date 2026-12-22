@@ -17385,19 +17385,7 @@
    "stillCount": 0,
    "totalBytes": 0,
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_807.png",
-   "videos": [
-    {
-     "fileName": "10006_Title_Video.mp4",
-     "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Video.mp4",
-     "bytes": 1946210,
-     "urlSource": "official-cdn",
-     "eventId": "807",
-     "groupId": "10006",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Sound.ogg",
-     "soundBytes": 69174
-    }
-   ],
+   "videos": [],
    "videoCount": 1,
    "videoBytes": 1946210,
    "videoGroupId": "10006",
@@ -17491,15 +17479,16 @@
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_808.png",
    "videos": [
     {
-     "fileName": "10007_Title_Video.mp4",
+     "fileName": "10006_Title_Video.mp4",
      "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Video.mp4",
-     "bytes": 2056293,
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Video.mp4",
+     "bytes": 1946210,
      "urlSource": "official-cdn",
      "eventId": "808",
-     "groupId": "10007",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Sound.ogg",
-     "soundBytes": 62929
+     "groupId": "10006",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Sound.ogg",
+     "soundBytes": 69174,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
     }
    ],
    "videoCount": 1,
@@ -17647,15 +17636,16 @@
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_809.png",
    "videos": [
     {
-     "fileName": "10008_Title_Video.mp4",
+     "fileName": "10007_Title_Video.mp4",
      "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Video.mp4",
-     "bytes": 1527815,
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Video.mp4",
+     "bytes": 2056293,
      "urlSource": "official-cdn",
      "eventId": "809",
-     "groupId": "10008",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Sound.ogg",
-     "soundBytes": 69220
+     "groupId": "10007",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Sound.ogg",
+     "soundBytes": 62929,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
     }
    ],
    "videoCount": 1,
@@ -17718,15 +17708,16 @@
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_810.png",
    "videos": [
     {
-     "fileName": "10009_Title_Video.mp4",
+     "fileName": "10008_Title_Video.mp4",
      "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10009_Title_Video.mp4",
-     "bytes": 1538586,
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Video.mp4",
+     "bytes": 1527815,
      "urlSource": "official-cdn",
      "eventId": "810",
-     "groupId": "10009",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10009_Title_Sound.ogg",
-     "soundBytes": 63219
+     "groupId": "10008",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Sound.ogg",
+     "soundBytes": 69220,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
     }
    ],
    "videoCount": 1,
@@ -19827,8 +19818,12 @@
      "urlSource": "official-cdn",
      "eventId": "811",
      "groupId": "10009",
+     "alsoEventIds": [
+      "811"
+     ],
      "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10009_Title_Sound.ogg",
-     "soundBytes": 63219
+     "soundBytes": 63219,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
     }
    ],
    "videoCount": 1,
@@ -21413,19 +21408,7 @@
    "stillCount": 20,
    "totalBytes": 6310809,
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_821.png",
-   "videos": [
-    {
-     "fileName": "10019_Title_Video.mp4",
-     "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Video.mp4",
-     "bytes": 987913,
-     "urlSource": "official-cdn",
-     "eventId": "821",
-     "groupId": "10019",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Sound.ogg",
-     "soundBytes": 68201
-    }
-   ],
+   "videos": [],
    "videoCount": 1,
    "videoBytes": 987913,
    "videoGroupId": "10019",
@@ -22345,7 +22328,20 @@
    "stillCount": 4,
    "totalBytes": 1967303,
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_825.png",
-   "videos": [],
+   "videos": [
+    {
+     "fileName": "10019_Title_Video.mp4",
+     "kind": "title",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Video.mp4",
+     "bytes": 987913,
+     "urlSource": "official-cdn",
+     "eventId": "825",
+     "groupId": "10019",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Sound.ogg",
+     "soundBytes": 68201,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
+    }
+   ],
    "videoCount": 0,
    "videoBytes": 0,
    "videoGroupId": "10023",
@@ -28289,19 +28285,7 @@
    "stillCount": 66,
    "totalBytes": 14583588,
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_854.png",
-   "videos": [
-    {
-     "fileName": "10052_Title_Video.mp4",
-     "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Video.mp4",
-     "bytes": 2193812,
-     "urlSource": "official-cdn",
-     "eventId": "854",
-     "groupId": "10052",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Sound.ogg",
-     "soundBytes": 77516
-    }
-   ],
+   "videos": [],
    "videoCount": 1,
    "videoBytes": 2193812,
    "videoGroupId": "10052",
@@ -28427,15 +28411,16 @@
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_856.png",
    "videos": [
     {
-     "fileName": "10053_Title_Video.mp4",
+     "fileName": "10052_Title_Video.mp4",
      "kind": "title",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Video.mp4",
-     "bytes": 2260398,
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Video.mp4",
+     "bytes": 2193812,
      "urlSource": "official-cdn",
      "eventId": "856",
-     "groupId": "10053",
-     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Sound.ogg",
-     "soundBytes": 71122
+     "groupId": "10052",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Sound.ogg",
+     "soundBytes": 77516,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
     }
    ],
    "videoCount": 1,
@@ -28547,7 +28532,20 @@
    "stillCount": 3,
    "totalBytes": 1001070,
    "logoUrl": "https://schaledb.com/images/eventlogo/Event_859.png",
-   "videos": [],
+   "videos": [
+    {
+     "fileName": "10053_Title_Video.mp4",
+     "kind": "title",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Video.mp4",
+     "bytes": 2260398,
+     "urlSource": "official-cdn",
+     "eventId": "859",
+     "groupId": "10053",
+     "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Sound.ogg",
+     "soundBytes": 71122,
+     "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
+    }
+   ],
    "videoCount": 0,
    "videoBytes": 0,
    "videoGroupId": "10054",
@@ -32121,10 +32119,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Video.mp4",
    "bytes": 1946210,
    "urlSource": "official-cdn",
-   "eventId": "807",
+   "eventId": "808",
    "groupId": "10006",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10006_Title_Sound.ogg",
-   "soundBytes": 69174
+   "soundBytes": 69174,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10007_Title_Video.mp4",
@@ -32132,10 +32131,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Video.mp4",
    "bytes": 2056293,
    "urlSource": "official-cdn",
-   "eventId": "808",
+   "eventId": "809",
    "groupId": "10007",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10007_Title_Sound.ogg",
-   "soundBytes": 62929
+   "soundBytes": 62929,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10008_Title_Video.mp4",
@@ -32143,10 +32143,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Video.mp4",
    "bytes": 1527815,
    "urlSource": "official-cdn",
-   "eventId": "809",
+   "eventId": "810",
    "groupId": "10008",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10008_Title_Sound.ogg",
-   "soundBytes": 69220
+   "soundBytes": 69220,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10009_Title_Video.mp4",
@@ -32154,13 +32155,14 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10009_Title_Video.mp4",
    "bytes": 1538586,
    "urlSource": "official-cdn",
-   "eventId": "810",
+   "eventId": "811",
    "groupId": "10009",
    "alsoEventIds": [
     "811"
    ],
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10009_Title_Sound.ogg",
-   "soundBytes": 63219
+   "soundBytes": 63219,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10010_Title_Video.mp4",
@@ -32267,10 +32269,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Video.mp4",
    "bytes": 987913,
    "urlSource": "official-cdn",
-   "eventId": "821",
+   "eventId": "825",
    "groupId": "10019",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10019_Title_Sound.ogg",
-   "soundBytes": 68201
+   "soundBytes": 68201,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10024_Title_Video.mp4",
@@ -32674,10 +32677,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Video.mp4",
    "bytes": 2193812,
    "urlSource": "official-cdn",
-   "eventId": "854",
+   "eventId": "856",
    "groupId": "10052",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10052_Title_Sound.ogg",
-   "soundBytes": 77516
+   "soundBytes": 77516,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10053_Title_Video.mp4",
@@ -32685,10 +32689,11 @@
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Video.mp4",
    "bytes": 2260398,
    "urlSource": "official-cdn",
-   "eventId": "856",
+   "eventId": "859",
    "groupId": "10053",
    "soundUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Scenario/Event/10053_Title_Sound.ogg",
-   "soundBytes": 71122
+   "soundBytes": 71122,
+   "mappingNote": "タイトル動画のファイル番号は話グループ番号と一致しない場合がある。2026-12-22に実ファイル末尾フレームのタイトルロゴで実測し対応付けを修正"
   },
   {
    "fileName": "10055_Title_Video.mp4",
