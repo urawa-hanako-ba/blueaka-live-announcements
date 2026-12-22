@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:48:16+09:00",
+ "generatedAt": "2026-12-22T09:05:22+09:00",
  "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
  "category": "extra-stills",
  "source": {
@@ -12,12 +12,12 @@
   ]
  },
  "summary": {
-  "files": 56,
-  "totalBytes": 23478184,
+  "files": 44,
+  "totalBytes": 15972427,
   "headFailures": 0,
-  "bgCs": 23,
-  "popup": 33,
-  "groupNull": 33
+  "bgCs": 17,
+  "popup": 27,
+  "groupNull": 27
  },
  "items": [
   {
@@ -51,54 +51,6 @@
    "bytes": 766223,
    "kind": "BG_CS",
    "group": "Decagrammaton"
-  },
-  {
-   "file": "BG_CS_Event_48.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_48.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_48.jpg",
-   "bytes": 296574,
-   "kind": "BG_CS",
-   "group": "Event"
-  },
-  {
-   "file": "BG_CS_Event_49.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_49.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_49.jpg",
-   "bytes": 304136,
-   "kind": "BG_CS",
-   "group": "Event"
-  },
-  {
-   "file": "BG_CS_Event_51.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51.jpg",
-   "bytes": 566028,
-   "kind": "BG_CS",
-   "group": "Event"
-  },
-  {
-   "file": "BG_CS_Event_51_1.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_1.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_1.jpg",
-   "bytes": 467410,
-   "kind": "BG_CS",
-   "group": "Event"
-  },
-  {
-   "file": "BG_CS_Event_51_2.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_2.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_2.jpg",
-   "bytes": 530548,
-   "kind": "BG_CS",
-   "group": "Event"
-  },
-  {
-   "file": "BG_CS_Event_51_3.jpg",
-   "path": "GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_3.jpg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_51_3.jpg",
-   "bytes": 518352,
-   "kind": "BG_CS",
-   "group": "Event"
   },
   {
    "file": "BG_CS_Gehenna_04_2.jpg",
@@ -203,14 +155,6 @@
    "bytes": 218219,
    "kind": "BG_CS",
    "group": "PV"
-  },
-  {
-   "file": "popup271.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup271.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup271.png",
-   "bytes": 852833,
-   "kind": "popup",
-   "group": null
   },
   {
    "file": "popup273.png",
@@ -393,46 +337,6 @@
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
    "bytes": 910137,
-   "kind": "popup",
-   "group": null
-  },
-  {
-   "file": "popup341.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup341.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup341.png",
-   "bytes": 1049772,
-   "kind": "popup",
-   "group": null
-  },
-  {
-   "file": "popup343_1.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup343_1.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup343_1.png",
-   "bytes": 617012,
-   "kind": "popup",
-   "group": null
-  },
-  {
-   "file": "popup343_3.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup343_3.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup343_3.png",
-   "bytes": 636601,
-   "kind": "popup",
-   "group": null
-  },
-  {
-   "file": "popup356_02.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup356_02.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup356_02.png",
-   "bytes": 828888,
-   "kind": "popup",
-   "group": null
-  },
-  {
-   "file": "popup356_08.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup356_08.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup356_08.png",
-   "bytes": 837603,
    "kind": "popup",
    "group": null
   },
