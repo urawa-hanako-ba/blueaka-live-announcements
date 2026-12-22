@@ -1,0 +1,3282 @@
+{
+ "generatedAt": "2026-12-22T11:50:48.854569+00:00",
+ "category": "named-npc-profiles",
+ "note": "NPC141グループのうちネームド (固有名の個人・固有存在) のプロフィール+ボイス+立ち絵参照。モブ・その他はギャラリーのまま。出典に無い項目はnull、推測で名前を付けない。",
+ "classificationBasis": "bluearchive.wiki NPC一覧 / Fandom NPCナビゲーションに個別キャラクターとして掲載、またはスプライト名自体が固有名のもの。役職名のみでも個別掲載されているものは含む。無名の生徒・部員・市民・敵・ロボット・量産型はモブ・その他。",
+ "source": {
+  "roster": "standing-art-metadata.json npc区分 (141グループ)",
+  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-22取得)",
+  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22) + npc-voice-metadata.json照合",
+  "voiceClips": "bluearchive.wiki <Name>/audio ページ"
+ },
+ "summary": {
+  "npcGroups": 141,
+  "namedCharacters": 30,
+  "namedGroups": 42,
+  "mobGroups": 99,
+  "mobLabels": [
+   "AMAS A",
+   "Angel of Revelation",
+   "Angler",
+   "Arius Student GL",
+   "Arius Student GL (Unmasked)",
+   "Arius Student SMG",
+   "Black Market Organization Member",
+   "Black Tortoise Promenade Member SG",
+   "Blackstone Mercenary Automaton",
+   "Bunny Girl SR",
+   "Child (Kindergarten)",
+   "Child (Red dress)",
+   "Child (Sailor uniform)",
+   "Citizen Animal 1",
+   "Citizen Animal 2",
+   "Citizen Animal 3",
+   "Citizen Animal 5",
+   "Citizen Animal 5 (Eyepatch)",
+   "Citizen Animal 6",
+   "Citizen Animal 6 (Bandaged)",
+   "Citizen Animal 6 (Batter)",
+   "Citizen Animal 7",
+   "Citizen Borot 1",
+   "Citizen Borot 2",
+   "Cruise Operations Staff",
+   "Deca Labor",
+   "Decagrammaton Automaton",
+   "Fisherman",
+   "Gehenna Student",
+   "General Student Council Staffer A",
+   "General Student Council Staffer B",
+   "Genryumon Student",
+   "Haunted Lantern",
+   "Haunted Umbrella",
+   "Helmet Gangster Black",
+   "Helmet Gangster Red",
+   "Highlander Attendant HG",
+   "Highlander Attendant MG",
+   "Highlander Attendant SG",
+   "Highlander Rider",
+   "Highlander Rider Chief",
+   "Hot Springs Department Member RL",
+   "Hyakkiyako Battle Karuta Club Member",
+   "Hyakkiyako Chlorella Observation Club Member",
+   "Hyakkiyako Chlorella Observation Club Member (Swimsuit)",
+   "Hyakkiyako Mouryo MG",
+   "Hyakkiyako Mouryo RL",
+   "Hyakkiyako Rakugo Fitness Club Member",
+   "Justice Task Force Member",
+   "Justice Task Force Member (Sportswear)",
+   "Kaiser PMC",
+   "Kaiser PMC Automaton",
+   "Kaiten Black",
+   "Kaiten Green",
+   "Kaiten Pink",
+   "Kaiten Red",
+   "Kaiten Yellow",
+   "Kurokame Gang Automaton",
+   "Material Development Club Member",
+   "Medical Emergency Club Member",
+   "Millennium Student",
+   "Mobster",
+   "Nameless Priest",
+   "Odyssey Student HG",
+   "Odyssey Student SMG",
+   "Old Fisherman",
+   "Pandemonium Society Member",
+   "Part-Timer Student",
+   "Part-Timer Student (Red Winter)",
+   "Peking Opera Club Member A",
+   "Peking Opera Club Member B",
+   "Pirate",
+   "Prefect Team Member",
+   "Red Winter Clothing Store Clerk",
+   "Red Winter State Guard",
+   "Saint Justina Member AR (Swimsuit)",
+   "Saint Justina Member SR",
+   "Shanhaijing Martial Arts Club Member",
+   "Shanhaijing Student HG",
+   "Sisterhood Student",
+   "Small AMAS",
+   "Sukeban Thug HMG",
+   "Sukeban Thug MG (Swimsuit)",
+   "Sukeban Thug SMG",
+   "Sukeban Thug SMG (Swimsuit)",
+   "Sukeban Thug SR",
+   "Tea Party Admin",
+   "Tea Party Member",
+   "Track and Field Team Member",
+   "Trident Member SR",
+   "Trinity Student",
+   "Trumpeting Angel",
+   "Unicorn Lion",
+   "Unknown Guardian",
+   "Valkyrie Coast Guard",
+   "Valkyrie Student SG",
+   "Wildhunt Student AR",
+   "Wildhunt Student SMG",
+   "Worker"
+  ],
+  "profileCoverage": {
+   "nameJp": 10,
+   "familyNameJp": 2,
+   "personalNameJp": 6,
+   "familyNameEn": 5,
+   "schoolEn": 7,
+   "affiliationEn": 12,
+   "grade": 0,
+   "age": 0,
+   "birthday": 0,
+   "height": 0,
+   "hobbies": 0,
+   "voiceActorEn": 5,
+   "weaponType": 2,
+   "designer": 3,
+   "illustrator": 2,
+   "introJp": 3,
+   "introEn": 3
+  },
+  "voiceOfficialZip": [
+   "Arona",
+   "Sora"
+  ],
+  "voiceWikiClipsOnly": [
+   "Plana"
+  ],
+  "voiceNotFound": 27,
+  "namedStandingArtBytes": 34267069
+ },
+ "characters": [
+  {
+   "nameEn": "Arona",
+   "namedBasis": "wiki NPC一覧掲載 (Schale)",
+   "profile": {
+    "nameJp": "アロナ",
+    "familyNameJp": null,
+    "personalNameJp": "アロナ",
+    "familyNameEn": null,
+    "schoolEn": "Schale",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Kohara Konomi",
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": "「シッテムの箱」に常駐しているシステム管理者でありメインＯＳ。先生を手助けしてくれる、秘書のような存在でもある。",
+    "introEn": "The main OS and system administrator of \"Shittim Chest\" in which she resides. She also acts like a secretary to help Sensei."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Arona",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "official-zip",
+    "zipFile": "JP_Arona.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Arona.zip",
+    "zipBytes": 4304064,
+    "clipCount": 134,
+    "basis": "npc-voice-metadata.json収録済み (同一ファイル、二重取得禁止)",
+    "clips": [
+     {
+      "name": "Academy_In_1",
+      "file": "Arona_Academy_In_1.ogg",
+      "textJp": "ここでは先生がスケジュールを決められます！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a6/Arona_Academy_In_1.ogg",
+      "wikiBytes": 22037
+     },
+     {
+      "name": "Academy_In_2",
+      "file": "Arona_Academy_In_2.ogg",
+      "textJp": "[USERNAME]先生！様々な授業やイベントが準備されているので、ご希望のスケジュールを選んでください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/20/Arona_Academy_In_2.ogg",
+      "wikiBytes": 46052
+     },
+     {
+      "name": "Academy_Talk_1",
+      "file": "Arona_Academy_Talk_1.ogg",
+      "textJp": "今日は何の授業を始めますか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c5/Arona_Academy_Talk_1.ogg",
+      "wikiBytes": 20602
+     },
+     {
+      "name": "Academy_Talk_2",
+      "file": "Arona_Academy_Talk_2.ogg",
+      "textJp": "[USERNAME]先生、スケジュールを選んでください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8f/Arona_Academy_Talk_2.ogg",
+      "wikiBytes": 17493
+     },
+     {
+      "name": "Academy_Talk_3",
+      "file": "Arona_Academy_Talk_3.ogg",
+      "textJp": "通常授業！課外授業！自由時間！どれを選びますか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6f/Arona_Academy_Talk_3.ogg",
+      "wikiBytes": 42930
+     },
+     {
+      "name": "Academy_Talk_4",
+      "file": "Arona_Academy_Talk_4.ogg",
+      "textJp": "[USERNAME]先生！頑張ってください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/37/Arona_Academy_Talk_4.ogg",
+      "wikiBytes": 14082
+     },
+     {
+      "name": "Academy_Talk_5",
+      "file": "Arona_Academy_Talk_5.ogg",
+      "textJp": "先生のお仕事はこんなにハードなものなんですね…。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/db/Arona_Academy_Talk_5.ogg",
+      "wikiBytes": 29444
+     },
+     {
+      "name": "AttendanceEvent01_Enter_1",
+      "file": "Arona_AttendanceEvent01_Enter_1.ogg",
+      "textJp": "あ、こういうのも用意してありますよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/30/Arona_AttendanceEvent01_Enter_1.ogg",
+      "wikiBytes": 24214
+     },
+     {
+      "name": "AttendanceEvent01_Enter_2",
+      "file": "Arona_AttendanceEvent01_Enter_2.ogg",
+      "textJp": "あ、今はこんなのもありますよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2b/Arona_AttendanceEvent01_Enter_2.ogg",
+      "wikiBytes": 20605
+     },
+     {
+      "name": "AttendanceEvent02_Enter_1",
+      "file": "Arona_AttendanceEvent02_Enter_1.ogg",
+      "textJp": "補習授業部の発足に伴って特別ボーナスを実施中です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/91/Arona_AttendanceEvent02_Enter_1.ogg",
+      "wikiBytes": 34093
+     },
+     {
+      "name": "AttendanceEvent02_Enter_2",
+      "file": "Arona_AttendanceEvent02_Enter_2.ogg",
+      "textJp": "補習授業部の発足に際して、こちらをプレゼントします！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/ba/Arona_AttendanceEvent02_Enter_2.ogg",
+      "wikiBytes": 31713
+     },
+     {
+      "name": "AttendanceEvent03_Enter_1",
+      "file": "Arona_AttendanceEvent03_Enter_1.ogg",
+      "textJp": "本格的な夏がやってきました！夏季合宿トレーニングでお疲れの先生への、特別ボーナスです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/30/Arona_AttendanceEvent03_Enter_1.ogg",
+      "wikiBytes": 51447
+     },
+     {
+      "name": "AttendanceEvent03_Enter_2",
+      "file": "Arona_AttendanceEvent03_Enter_2.ogg",
+      "textJp": "風紀委員会の夏季合宿トレーニングへの差し入れとして特別ボーナスを支給中です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ee/Arona_AttendanceEvent03_Enter_2.ogg",
+      "wikiBytes": 44525
+     },
+     {
+      "name": "AttendanceEvent04_Enter_1",
+      "file": "Arona_AttendanceEvent04_Enter_1.ogg",
+      "textJp": "ハッピー・ハロウィーン！お、お菓子は無いのですが……先生のために、特別なプレゼントをご用意しましたよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f2/Arona_AttendanceEvent04_Enter_1.ogg",
+      "wikiBytes": 60108
+     },
+     {
+      "name": "AttendanceEvent04_Enter_2",
+      "file": "Arona_AttendanceEvent04_Enter_2.ogg",
+      "textJp": "トリック・オア・トリート！いたずらしちゃいますよ〜！あ、その前にこちら、先生へのプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6e/Arona_AttendanceEvent04_Enter_2.ogg",
+      "wikiBytes": 60358
+     },
+     {
+      "name": "AttendanceEvent05_Enter_1",
+      "file": "Arona_AttendanceEvent05_Enter_1.ogg",
+      "textJp": "メリークリスマス！プレゼントもちゃーんと用意しましたよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dd/Arona_AttendanceEvent05_Enter_1.ogg",
+      "wikiBytes": 31518
+     },
+     {
+      "name": "AttendanceEvent05_Enter_2",
+      "file": "Arona_AttendanceEvent05_Enter_2.ogg",
+      "textJp": "クリスマスですね、先生！これはアロナからの特別なプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f6/Arona_AttendanceEvent05_Enter_2.ogg",
+      "wikiBytes": 40697
+     },
+     {
+      "name": "AttendanceEvent06_Enter_1",
+      "file": "Arona_AttendanceEvent06_Enter_1.ogg",
+      "textJp": "1周年を記念してプレゼントを用意しちゃいました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d1/Arona_AttendanceEvent06_Enter_1.ogg",
+      "wikiBytes": 28330
+     },
+     {
+      "name": "AttendanceEvent06_Enter_2",
+      "file": "Arona_AttendanceEvent06_Enter_2.ogg",
+      "textJp": "先生、もう1周年ですよ！こちらはその記念のプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/74/Arona_AttendanceEvent06_Enter_2.ogg",
+      "wikiBytes": 37378
+     },
+     {
+      "name": "AttendanceEvent07_Enter_1",
+      "file": "Arona_AttendanceEvent07_Enter_1.ogg",
+      "textJp": "あ、それからこちら！先生をサポートするためにこんな支給品も用意してみました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/47/Arona_AttendanceEvent07_Enter_1.ogg",
+      "wikiBytes": 49783
+     },
+     {
+      "name": "AttendanceEvent07_Enter_2",
+      "file": "Arona_AttendanceEvent07_Enter_2.ogg",
+      "textJp": "あ、実はもう一つあるんです！はい、こちら先生のために用意した支給品ですよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ef/Arona_AttendanceEvent07_Enter_2.ogg",
+      "wikiBytes": 48115
+     },
+     {
+      "name": "AttendanceEvent08_Enter_1",
+      "file": "Arona_AttendanceEvent08_Enter_1.ogg",
+      "textJp": "先生、お疲れ様です。今日は特別なプレゼントをご用意しました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d6/Arona_AttendanceEvent08_Enter_1.ogg",
+      "wikiBytes": 39928
+     },
+     {
+      "name": "AttendanceEvent08_Enter_2",
+      "file": "Arona_AttendanceEvent08_Enter_2.ogg",
+      "textJp": "いつもお疲れ様です、先生。こちらは私からのプレゼントです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e8/Arona_AttendanceEvent08_Enter_2.ogg",
+      "wikiBytes": 40527
+     },
+     {
+      "name": "AttendanceEvent09_Enter_1",
+      "file": "Arona_AttendanceEvent09_Enter_1.ogg",
+      "textJp": "1.5周年おめでとうございます！！プレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/62/Arona_AttendanceEvent09_Enter_1.ogg",
+      "wikiBytes": 32662
+     },
+     {
+      "name": "AttendanceEvent09_Enter_2",
+      "file": "Arona_AttendanceEvent09_Enter_2.ogg",
+      "textJp": "1.5周年ですよ先生！こちら、記念のプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/Arona_AttendanceEvent09_Enter_2.ogg",
+      "wikiBytes": 36584
+     },
+     {
+      "name": "AttendanceEvent10_Enter_1",
+      "file": "Arona_AttendanceEvent10_Enter_1.ogg",
+      "textJp": "晄輪大祭の準備を頑張る先生のために準備しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dd/Arona_AttendanceEvent10_Enter_1.ogg",
+      "wikiBytes": 33297
+     },
+     {
+      "name": "AttendanceEvent10_Enter_2",
+      "file": "Arona_AttendanceEvent10_Enter_2.ogg",
+      "textJp": "晄輪大祭の開催を記念する特別イベントが進行中ですよ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4a/Arona_AttendanceEvent10_Enter_2.ogg",
+      "wikiBytes": 37262
+     },
+     {
+      "name": "AttendanceEvent11_Enter_1",
+      "file": "Arona_AttendanceEvent11_Enter_1.ogg",
+      "textJp": "フレー！フレー！晄輪大祭を頑張る選手の皆さんのために特別ボーナスを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/32/Arona_AttendanceEvent11_Enter_1.ogg",
+      "wikiBytes": 54122
+     },
+     {
+      "name": "AttendanceEvent11_Enter_2",
+      "file": "Arona_AttendanceEvent11_Enter_2.ogg",
+      "textJp": "応援合戦を頑張る生徒さんのためにアロナが特別なプレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a4/Arona_AttendanceEvent11_Enter_2.ogg",
+      "wikiBytes": 43527
+     },
+     {
+      "name": "AttendanceEvent12_Enter_1",
+      "file": "Arona_AttendanceEvent12_Enter_1.ogg",
+      "textJp": "メリークリスマス、先生！プレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0c/Arona_AttendanceEvent12_Enter_1.ogg",
+      "wikiBytes": 29363
+     },
+     {
+      "name": "AttendanceEvent12_Enter_2",
+      "file": "Arona_AttendanceEvent12_Enter_2.ogg",
+      "textJp": "先生のために準備しました！メリークリスマス！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f0/Arona_AttendanceEvent12_Enter_2.ogg",
+      "wikiBytes": 25989
+     },
+     {
+      "name": "AttendanceEvent13_Enter_1",
+      "file": "Arona_AttendanceEvent13_Enter_1.ogg",
+      "textJp": "2ndアニバーサリーを記念して特別なプレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/eb/Arona_AttendanceEvent13_Enter_1.ogg",
+      "wikiBytes": 35362
+     },
+     {
+      "name": "AttendanceEvent13_Enter_2",
+      "file": "Arona_AttendanceEvent13_Enter_2.ogg",
+      "textJp": "先生と出会ってもう2年も経ちましたね！こちら、アロナが用意したお祝いのプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/ff/Arona_AttendanceEvent13_Enter_2.ogg",
+      "wikiBytes": 51127
+     },
+     {
+      "name": "AttendanceEvent14_Enter_1",
+      "file": "Arona_AttendanceEvent14_Enter_1.ogg",
+      "textJp": "素敵なピクニックになるよう先生のために準備しました!",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/1a/Arona_AttendanceEvent14_Enter_1.ogg",
+      "wikiBytes": 32562
+     },
+     {
+      "name": "AttendanceEvent14_Enter_2",
+      "file": "Arona_AttendanceEvent14_Enter_2.ogg",
+      "textJp": "春を迎えてピクニック用にアロナが用意した特別プレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d1/Arona_AttendanceEvent14_Enter_2.ogg",
+      "wikiBytes": 40369
+     },
+     {
+      "name": "AttendanceEvent15_Enter_1",
+      "file": "Arona_AttendanceEvent15_Enter_1.ogg",
+      "textJp": "2.5周年おめでとうございます！！プレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c8/Arona_AttendanceEvent15_Enter_1.ogg",
+      "wikiBytes": 33984
+     },
+     {
+      "name": "AttendanceEvent15_Enter_2",
+      "file": "Arona_AttendanceEvent15_Enter_2.ogg",
+      "textJp": "2.5周年ですよ先生！こちら、記念のプレゼントです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0a/Arona_AttendanceEvent15_Enter_2.ogg",
+      "wikiBytes": 38003
+     },
+     {
+      "name": "AttendanceEvent16_Enter_1",
+      "file": "Arona_AttendanceEvent16_Enter_1.ogg",
+      "textJp": "特別な日を記念し、プレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c8/Arona_AttendanceEvent16_Enter_1.ogg",
+      "wikiBytes": 30352
+     },
+     {
+      "name": "AttendanceEvent16_Enter_2",
+      "file": "Arona_AttendanceEvent16_Enter_2.ogg",
+      "textJp": "気に入っていただけたら嬉しいです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/44/Arona_AttendanceEvent16_Enter_2.ogg",
+      "wikiBytes": 18747
+     },
+     {
+      "name": "AttendanceEvent17_Enter_1",
+      "file": "Arona_AttendanceEvent17_Enter_1.ogg",
+      "textJp": "3rdアニバーサリーを記念して特別なプレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/15/Arona_AttendanceEvent17_Enter_1.ogg",
+      "wikiBytes": 35019
+     },
+     {
+      "name": "AttendanceEvent17_Enter_2",
+      "file": "Arona_AttendanceEvent17_Enter_2.ogg",
+      "textJp": "こちらをどうぞ！これからもずっと一緒ですよ、先生！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/73/Arona_AttendanceEvent17_Enter_2.ogg",
+      "wikiBytes": 31404
+     },
+     {
+      "name": "AttendanceEvent18_Enter_1",
+      "file": "Arona_AttendanceEvent18_Enter_1.ogg",
+      "textJp": "3.5周年を記念して、特別なプレゼントを用意しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/Arona_AttendanceEvent18_Enter_1.ogg",
+      "wikiBytes": 40257
+     },
+     {
+      "name": "AttendanceEvent18_Enter_2",
+      "file": "Arona_AttendanceEvent18_Enter_2.ogg",
+      "textJp": "どうぞ、先生。これからも一緒にいてくださいね！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8f/Arona_AttendanceEvent18_Enter_2.ogg",
+      "wikiBytes": 30496
+     },
+     {
+      "name": "Attendance_Enter_1",
+      "file": "Arona_Attendance_Enter_1.ogg",
+      "textJp": "[USERNAME]先生、おかえりなさい。お待ちしておりました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Arona_Attendance_Enter_1.ogg",
+      "wikiBytes": 23998
+     },
+     {
+      "name": "Attendance_Enter_2",
+      "file": "Arona_Attendance_Enter_2.ogg",
+      "textJp": "[USERNAME]先生、今日もよろしくお願いしますね！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/84/Arona_Attendance_Enter_2.ogg",
+      "wikiBytes": 20087
+     },
+     {
+      "name": "Attendance_Enter_3",
+      "file": "Arona_Attendance_Enter_3.ogg",
+      "textJp": "[USERNAME]先生！おかえりなさい！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/16/Arona_Attendance_Enter_3.ogg",
+      "wikiBytes": 11359
+     },
+     {
+      "name": "Attendance_Enter_4",
+      "file": "Arona_Attendance_Enter_4.ogg",
+      "textJp": "[USERNAME]先生、今日もお疲れさまです♪",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/99/Arona_Attendance_Enter_4.ogg",
+      "wikiBytes": 16410
+     },
+     {
+      "name": "Default_TTS",
+      "file": "Arona_Default_TTS.ogg",
+      "textJp": "[USERNAME]先生！頑張ってください！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f8/Arona_Default_TTS.ogg",
+      "wikiBytes": 9313
+     },
+     {
+      "name": "Etc_Fue_Long",
+      "file": "Arona_Etc_Fue_Long.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/be/Arona_Etc_Fue_Long.ogg",
+      "wikiBytes": 12018
+     },
+     {
+      "name": "Etc_Fue_Normal",
+      "file": "Arona_Etc_Fue_Normal.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8b/Arona_Etc_Fue_Normal.ogg",
+      "wikiBytes": 12173
+     },
+     {
+      "name": "Etc_Fue_Short",
+      "file": "Arona_Etc_Fue_Short.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/06/Arona_Etc_Fue_Short.ogg",
+      "wikiBytes": 12626
+     },
+     {
+      "name": "EventArchive_Enter_1",
+      "file": "Arona_EventArchive_Enter_1.ogg",
+      "textJp": "こんにちは、先生。ここでは過去の思い出を振り返ることができます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Arona_EventArchive_Enter_1.ogg",
+      "wikiBytes": 41358
+     },
+     {
+      "name": "EventArchive_Enter_2",
+      "file": "Arona_EventArchive_Enter_2.ogg",
+      "textJp": "おかえりなさい、先生。一緒にこれまでの思い出を振り返ってみませんか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/37/Arona_EventArchive_Enter_2.ogg",
+      "wikiBytes": 43027
+     },
+     {
+      "name": "EventArchive_Idle_1",
+      "file": "Arona_EventArchive_Idle_1.ogg",
+      "textJp": "思い返すと色んな事がありましたね……",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/70/Arona_EventArchive_Idle_1.ogg",
+      "wikiBytes": 25404
+     },
+     {
+      "name": "EventArchive_Idle_2",
+      "file": "Arona_EventArchive_Idle_2.ogg",
+      "textJp": "先生はどの思い出が一番印象深いですか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/67/Arona_EventArchive_Idle_2.ogg",
+      "wikiBytes": 30444
+     },
+     {
+      "name": "EventArchive_Idle_3",
+      "file": "Arona_EventArchive_Idle_3.ogg",
+      "textJp": "ふふ。こうして振り返ってみると、楽しかったですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/93/Arona_EventArchive_Idle_3.ogg",
+      "wikiBytes": 33687
+     },
+     {
+      "name": "R53_2_Battle_in_1_2",
+      "file": "Arona_R53_2_Battle_in_1_2.ogg",
+      "textJp": "先生、相手のシステムの箱に注意してください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/71/Arona_R53_2_Battle_in_1_2.ogg",
+      "wikiBytes": 29399
+     },
+     {
+      "name": "R53_2_Battle_in_2_2",
+      "file": "Arona_R53_2_Battle_in_2_2.ogg",
+      "textJp": "私たちは負けません。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Arona_R53_2_Battle_in_2_2.ogg",
+      "wikiBytes": 15366
+     },
+     {
+      "name": "R53_2_Battle_Phase2_2",
+      "file": "Arona_R53_2_Battle_Phase2_2.ogg",
+      "textJp": "相手の雰囲気が変わりました。気をつけてください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/ce/Arona_R53_2_Battle_Phase2_2.ogg",
+      "wikiBytes": 28851
+     },
+     {
+      "name": "R53_2_Battle_Warning_1_1",
+      "file": "Arona_R53_2_Battle_Warning_1_1.ogg",
+      "textJp": "相手が何かをやってきそうです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9a/Arona_R53_2_Battle_Warning_1_1.ogg",
+      "wikiBytes": 17938
+     },
+     {
+      "name": "R53_2_Battle_Warning_1_2",
+      "file": "Arona_R53_2_Battle_Warning_1_2.ogg",
+      "textJp": "何か対策は？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/70/Arona_R53_2_Battle_Warning_1_2.ogg",
+      "wikiBytes": 16290
+     },
+     {
+      "name": "R53_2_Battle_Warning_1_3",
+      "file": "Arona_R53_2_Battle_Warning_1_3.ogg",
+      "textJp": "き…気をつけてください。何か来ます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/Arona_R53_2_Battle_Warning_1_3.ogg",
+      "wikiBytes": 22855
+     },
+     {
+      "name": "R53_2_Battle_Warning_2_1",
+      "file": "Arona_R53_2_Battle_Warning_2_1.ogg",
+      "textJp": "相手が何かしているみたいです。気をつけてください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/50/Arona_R53_2_Battle_Warning_2_1.ogg",
+      "wikiBytes": 27831
+     },
+     {
+      "name": "R53_2_Battle_Warning_2_2",
+      "file": "Arona_R53_2_Battle_Warning_2_2.ogg",
+      "textJp": "クレナパテスが地形を変えています。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9b/Arona_R53_2_Battle_Warning_2_2.ogg",
+      "wikiBytes": 18913
+     },
+     {
+      "name": "R53_2_Battle_Win_1",
+      "file": "Arona_R53_2_Battle_Win_1.ogg",
+      "textJp": "やりました、先生！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/83/Arona_R53_2_Battle_Win_1.ogg",
+      "wikiBytes": 17191
+     },
+     {
+      "name": "R53_2_Battle_Win_2",
+      "file": "Arona_R53_2_Battle_Win_2.ogg",
+      "textJp": "私たちの勝利です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/22/Arona_R53_2_Battle_Win_2.ogg",
+      "wikiBytes": 16332
+     },
+     {
+      "name": "R53_2_Defeat_1",
+      "file": "Arona_R53_2_Defeat_1.ogg",
+      "textJp": "一旦下がって、態勢を整えましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/Arona_R53_2_Defeat_1.ogg",
+      "wikiBytes": 23837
+     },
+     {
+      "name": "R53_2_Defeat_2",
+      "file": "Arona_R53_2_Defeat_2.ogg",
+      "textJp": "退却して立て直しましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/ab/Arona_R53_2_Defeat_2.ogg",
+      "wikiBytes": 16830
+     },
+     {
+      "name": "R53_2_EventLobby_1",
+      "file": "Arona_R53_2_EventLobby_1.ogg",
+      "textJp": "最後までサポートします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/da/Arona_R53_2_EventLobby_1.ogg",
+      "wikiBytes": 15855
+     },
+     {
+      "name": "R53_2_EventLobby_2",
+      "file": "Arona_R53_2_EventLobby_2.ogg",
+      "textJp": "はい。私も頑張ります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/90/Arona_R53_2_EventLobby_2.ogg",
+      "wikiBytes": 22280
+     },
+     {
+      "name": "R53_2_EventLogin_1",
+      "file": "Arona_R53_2_EventLogin_1.ogg",
+      "textJp": "これが最後の戦いですよ、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c5/Arona_R53_2_EventLogin_1.ogg",
+      "wikiBytes": 23680
+     },
+     {
+      "name": "R53_2_EventLogin_2",
+      "file": "Arona_R53_2_EventLogin_2.ogg",
+      "textJp": "ついにここまで来ました。アトラ・ハシースの箱舟での決戦です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/91/Arona_R53_2_EventLogin_2.ogg",
+      "wikiBytes": 36750
+     },
+     {
+      "name": "R53_2_EventShop_1",
+      "file": "Arona_R53_2_EventShop_1.ogg",
+      "textJp": "最後までサポートします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a9/Arona_R53_2_EventShop_1.ogg",
+      "wikiBytes": 15869
+     },
+     {
+      "name": "R53_2_EventShop_2",
+      "file": "Arona_R53_2_EventShop_2.ogg",
+      "textJp": "はい。私も頑張ります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/74/Arona_R53_2_EventShop_2.ogg",
+      "wikiBytes": 22439
+     },
+     {
+      "name": "R53_2_EventShop_Buy_1",
+      "file": "Arona_R53_2_EventShop_Buy_1.ogg",
+      "textJp": "こちらですね、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/45/Arona_R53_2_EventShop_Buy_1.ogg",
+      "wikiBytes": 15961
+     },
+     {
+      "name": "R53_2_EventShop_Buy_2",
+      "file": "Arona_R53_2_EventShop_Buy_2.ogg",
+      "textJp": "確認しました。どうぞ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/47/Arona_R53_2_EventShop_Buy_2.ogg",
+      "wikiBytes": 16530
+     },
+     {
+      "name": "R53_2_EventShop_Login_1",
+      "file": "Arona_R53_2_EventShop_Login_1.ogg",
+      "textJp": "こちらで物資を補給していってください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2a/Arona_R53_2_EventShop_Login_1.ogg",
+      "wikiBytes": 21074
+     },
+     {
+      "name": "R53_2_WorldRaidMap_in_1",
+      "file": "Arona_R53_2_WorldRaidMap_in_1.ogg",
+      "textJp": "ならぬ神の玉座に侵入しました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7a/Arona_R53_2_WorldRaidMap_in_1.ogg",
+      "wikiBytes": 20684
+     },
+     {
+      "name": "R53_2_WorldRaidMap_in_2",
+      "file": "Arona_R53_2_WorldRaidMap_in_2.ogg",
+      "textJp": "これが最後の決戦です。頑張りましょう、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Arona_R53_2_WorldRaidMap_in_2.ogg",
+      "wikiBytes": 29389
+     },
+     {
+      "name": "R53_2_WorldRaidMap_open_1",
+      "file": "Arona_R53_2_WorldRaidMap_open_1.ogg",
+      "textJp": "戦いを終わらせましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/30/Arona_R53_2_WorldRaidMap_open_1.ogg",
+      "wikiBytes": 14609
+     },
+     {
+      "name": "R53_2_WorldRaidMap_open_2",
+      "file": "Arona_R53_2_WorldRaidMap_open_2.ogg",
+      "textJp": "ついに…プレナパテスとの戦いです。行きましょう、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/95/Arona_R53_2_WorldRaidMap_open_2.ogg",
+      "wikiBytes": 40919
+     },
+     {
+      "name": "R53_MainScenario_Battle_1",
+      "file": "Arona_R53_MainScenario_Battle_1.ogg",
+      "textJp": "これが最後の戦いです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/df/Arona_R53_MainScenario_Battle_1.ogg",
+      "wikiBytes": 16436
+     },
+     {
+      "name": "R53_MainScenario_Battle_11",
+      "file": "Arona_R53_MainScenario_Battle_11.ogg",
+      "textJp": "脱出シーケンス、準備完了。先生、指示をお願いします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/Arona_R53_MainScenario_Battle_11.ogg",
+      "wikiBytes": 38284
+     },
+     {
+      "name": "R53_MainScenario_Battle_12",
+      "file": "Arona_R53_MainScenario_Battle_12.ogg",
+      "textJp": "残っている生徒さんはあと五人です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/26/Arona_R53_MainScenario_Battle_12.ogg",
+      "wikiBytes": 20761
+     },
+     {
+      "name": "R53_MainScenario_Battle_13",
+      "file": "Arona_R53_MainScenario_Battle_13.ogg",
+      "textJp": "全員、脱出完了です。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/56/Arona_R53_MainScenario_Battle_13.ogg",
+      "wikiBytes": 17919
+     },
+     {
+      "name": "R53_MainScenario_Battle_17",
+      "file": "Arona_R53_MainScenario_Battle_17.ogg",
+      "textJp": "先生、このシーケンスを使って早く脱出してください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Arona_R53_MainScenario_Battle_17.ogg",
+      "wikiBytes": 34199
+     },
+     {
+      "name": "R53_MainScenario_Battle_18",
+      "file": "Arona_R53_MainScenario_Battle_18.ogg",
+      "textJp": "せ、先生！？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4a/Arona_R53_MainScenario_Battle_18.ogg",
+      "wikiBytes": 14023
+     },
+     {
+      "name": "R53_MainScenario_Battle_5",
+      "file": "Arona_R53_MainScenario_Battle_5.ogg",
+      "textJp": "発射準備完了。先生、指示をお願いします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4d/Arona_R53_MainScenario_Battle_5.ogg",
+      "wikiBytes": 30506
+     },
+     {
+      "name": "R53_MainScenario_Battle_8",
+      "file": "Arona_R53_MainScenario_Battle_8.ogg",
+      "textJp": "プレナパテスに命中しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5b/Arona_R53_MainScenario_Battle_8.ogg",
+      "wikiBytes": 20620
+     },
+     {
+      "name": "R53_MainScenario_Battle_9",
+      "file": "Arona_R53_MainScenario_Battle_9.ogg",
+      "textJp": "アトラハシスの箱舟の崩壊が始まりました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0e/Arona_R53_MainScenario_Battle_9.ogg",
+      "wikiBytes": 28255
+     },
+     {
+      "name": "SchoolDungeon_Talk_1",
+      "file": "Arona_SchoolDungeon_Talk_1.ogg",
+      "textJp": "学園交流会では、様々な成長材料などを貰うことができます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c8/Arona_SchoolDungeon_Talk_1.ogg",
+      "wikiBytes": 37860
+     },
+     {
+      "name": "SchoolDungeon_Talk_2",
+      "file": "Arona_SchoolDungeon_Talk_2.ogg",
+      "textJp": "それぞれの学園との交流会を行って、アイテムをたくさん集めましょう！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8b/Arona_SchoolDungeon_Talk_2.ogg",
+      "wikiBytes": 39528
+     },
+     {
+      "name": "Work_In_1",
+      "file": "Arona_Work_In_1.ogg",
+      "textJp": "[USERNAME]先生！お待ちしておりました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3b/Arona_Work_In_1.ogg",
+      "wikiBytes": 14854
+     },
+     {
+      "name": "Work_In_2",
+      "file": "Arona_Work_In_2.ogg",
+      "textJp": "さあ、お仕事を始める時間です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d3/Arona_Work_In_2.ogg",
+      "wikiBytes": 23543
+     },
+     {
+      "name": "Work_In_3",
+      "file": "Arona_Work_In_3.ogg",
+      "textJp": "どのお仕事から始めますか、先生？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/96/Arona_Work_In_3.ogg",
+      "wikiBytes": 25464
+     },
+     {
+      "name": "Work_In_3_1",
+      "file": "Arona_Work_In_3_1.ogg",
+      "textJp": "どんなお仕事をされるんですか、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5b/Arona_Work_In_3_1.ogg",
+      "wikiBytes": 23808
+     },
+     {
+      "name": "Work_In_3_2",
+      "file": "Arona_Work_In_3_2.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/47/Arona_Work_In_3_2.ogg",
+      "wikiBytes": 5084
+     },
+     {
+      "name": "Work_In_4",
+      "file": "Arona_Work_In_4.ogg",
+      "textJp": "私が先生のお仕事を手伝います！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ed/Arona_Work_In_4.ogg",
+      "wikiBytes": 22813
+     },
+     {
+      "name": "Work_PlanaSitPeek_In_1_1",
+      "file": "Arona_Work_PlanaSitPeek_In_1_1.ogg",
+      "textJp": "じー",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0f/Arona_Work_PlanaSitPeek_In_1_1.ogg",
+      "wikiBytes": 9832
+     },
+     {
+      "name": "Work_PlanaWatchSky_In_1_1",
+      "file": "Arona_Work_PlanaWatchSky_In_1_1.ogg",
+      "textJp": "あれ、見えますか？プラナちゃん？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Arona_Work_PlanaWatchSky_In_1_1.ogg",
+      "wikiBytes": 24056
+     },
+     {
+      "name": "Work_PlanaWatchSky_In_1_3",
+      "file": "Arona_Work_PlanaWatchSky_In_1_3.ogg",
+      "textJp": "はい！あれです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/26/Arona_Work_PlanaWatchSky_In_1_3.ogg",
+      "wikiBytes": 13815
+     },
+     {
+      "name": "Work_PlanaWatchSky_Talk_1_1",
+      "file": "Arona_Work_PlanaWatchSky_Talk_1_1.ogg",
+      "textJp": "あっちはどうですか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b8/Arona_Work_PlanaWatchSky_Talk_1_1.ogg",
+      "wikiBytes": 15280
+     },
+     {
+      "name": "Work_Sit_Exit_1",
+      "file": "Arona_Work_Sit_Exit_1.ogg",
+      "textJp": "あっ？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f9/Arona_Work_Sit_Exit_1.ogg",
+      "wikiBytes": 7447
+     },
+     {
+      "name": "Work_Sit_Exit_2",
+      "file": "Arona_Work_Sit_Exit_2.ogg",
+      "textJp": "あれ？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d4/Arona_Work_Sit_Exit_2.ogg",
+      "wikiBytes": 6116
+     },
+     {
+      "name": "Work_Sit_Exit_3",
+      "file": "Arona_Work_Sit_Exit_3.ogg",
+      "textJp": "あっ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/87/Arona_Work_Sit_Exit_3.ogg",
+      "wikiBytes": 6080
+     },
+     {
+      "name": "Work_Sit_In_1",
+      "file": "Arona_Work_Sit_In_1.ogg",
+      "textJp": "ルンルン～♬",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/33/Arona_Work_Sit_In_1.ogg",
+      "wikiBytes": 13320
+     },
+     {
+      "name": "Work_Sit_Talk_1",
+      "file": "Arona_Work_Sit_Talk_1.ogg",
+      "textJp": "ランララン、ララ～ン♪",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/51/Arona_Work_Sit_Talk_1.ogg",
+      "wikiBytes": 16514
+     },
+     {
+      "name": "Work_Sit_Talk_2",
+      "file": "Arona_Work_Sit_Talk_2.ogg",
+      "textJp": "ふんふんふん～♩",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/bf/Arona_Work_Sit_Talk_2.ogg",
+      "wikiBytes": 16893
+     },
+     {
+      "name": "Work_Sit_Talk_3",
+      "file": "Arona_Work_Sit_Talk_3.ogg",
+      "textJp": "今日はまたっ、どんなことがっ♬待ってるのかな～♪",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/72/Arona_Work_Sit_Talk_3.ogg",
+      "wikiBytes": 31423
+     },
+     {
+      "name": "Work_Sleep_Exit_1",
+      "file": "Arona_Work_Sleep_Exit_1.ogg",
+      "textJp": "んっ、うひゃっ？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f0/Arona_Work_Sleep_Exit_1.ogg",
+      "wikiBytes": 11302
+     },
+     {
+      "name": "Work_Sleep_Exit_2",
+      "file": "Arona_Work_Sleep_Exit_2.ogg",
+      "textJp": "あひゃっ！？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a2/Arona_Work_Sleep_Exit_2.ogg",
+      "wikiBytes": 8145
+     },
+     {
+      "name": "Work_Sleep_Exit_3",
+      "file": "Arona_Work_Sleep_Exit_3.ogg",
+      "textJp": "…んぃ？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/70/Arona_Work_Sleep_Exit_3.ogg",
+      "wikiBytes": 7766
+     },
+     {
+      "name": "Work_Sleep_In_1",
+      "file": "Arona_Work_Sleep_In_1.ogg",
+      "textJp": "むにゃ、イチゴミルクは…うひひ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/38/Arona_Work_Sleep_In_1.ogg",
+      "wikiBytes": 45255
+     },
+     {
+      "name": "Work_Sleep_In_2",
+      "file": "Arona_Work_Sleep_In_2.ogg",
+      "textJp": "そんなに食べられません……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6c/Arona_Work_Sleep_In_2.ogg",
+      "wikiBytes": 21663
+     },
+     {
+      "name": "Work_Sleep_Talk_1",
+      "file": "Arona_Work_Sleep_Talk_1.ogg",
+      "textJp": "先生ったら…。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c0/Arona_Work_Sleep_Talk_1.ogg",
+      "wikiBytes": 21037
+     },
+     {
+      "name": "Work_Sleep_Talk_2",
+      "file": "Arona_Work_Sleep_Talk_2.ogg",
+      "textJp": "…うひひひひ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/89/Arona_Work_Sleep_Talk_2.ogg",
+      "wikiBytes": 14453
+     },
+     {
+      "name": "Work_Sleep_Talk_3",
+      "file": "Arona_Work_Sleep_Talk_3.ogg",
+      "textJp": "むにゃ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f6/Arona_Work_Sleep_Talk_3.ogg",
+      "wikiBytes": 10016
+     },
+     {
+      "name": "Work_Sleep_Talk_4",
+      "file": "Arona_Work_Sleep_Talk_4.ogg",
+      "textJp": "居眠りしているわけではないですよぉ…むにゃ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/94/Arona_Work_Sleep_Talk_4.ogg",
+      "wikiBytes": 39010
+     },
+     {
+      "name": "Work_Sleep_Talk_5",
+      "file": "Arona_Work_Sleep_Talk_5.ogg",
+      "textJp": "うひっ、にゃあ…。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e6/Arona_Work_Sleep_Talk_5.ogg",
+      "wikiBytes": 16628
+     },
+     {
+      "name": "Work_Sleep_Talk_6",
+      "file": "Arona_Work_Sleep_Talk_6.ogg",
+      "textJp": "先生、ちゃんとしてください…。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/75/Arona_Work_Sleep_Talk_6.ogg",
+      "wikiBytes": 31511
+     },
+     {
+      "name": "Work_Talk_1",
+      "file": "Arona_Work_Talk_1.ogg",
+      "textJp": "ここで先生の、様々なお仕事を始めることができます！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e7/Arona_Work_Talk_1.ogg",
+      "wikiBytes": 33849
+     },
+     {
+      "name": "Work_Talk_2",
+      "file": "Arona_Work_Talk_2.ogg",
+      "textJp": "[USERNAME] 先生！ご希望のお仕事を選んでください。私が隣で手伝います！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6d/Arona_Work_Talk_2.ogg",
+      "wikiBytes": 37508
+     },
+     {
+      "name": "Work_Talk_3",
+      "file": "Arona_Work_Talk_3.ogg",
+      "textJp": "解決していただかねばならないお仕事がたくさんです。大人って大変ですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/17/Arona_Work_Talk_3.ogg",
+      "wikiBytes": 44787
+     },
+     {
+      "name": "Work_Talk_4",
+      "file": "Arona_Work_Talk_4.ogg",
+      "textJp": "解決するべきことがいっぱいですね！頑張りましょう！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d3/Arona_Work_Talk_4.ogg",
+      "wikiBytes": 29104
+     },
+     {
+      "name": "Work_Talk_5",
+      "file": "Arona_Work_Talk_5.ogg",
+      "textJp": "たまには身体のことも考えないと、先生の健康が心配です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/75/Arona_Work_Talk_5.ogg",
+      "wikiBytes": 39252
+     },
+     {
+      "name": "Work_Talk_6",
+      "file": "Arona_Work_Talk_6.ogg",
+      "textJp": "うわぁ…。ものすごい量の仕事ですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Arona_Work_Talk_6.ogg",
+      "wikiBytes": 25898
+     },
+     {
+      "name": "Work_Talk_7_1",
+      "file": "Arona_Work_Talk_7_1.ogg",
+      "textJp": "さあ、頑張りましょう！先生！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9b/Arona_Work_Talk_7_1.ogg",
+      "wikiBytes": 23608
+     },
+     {
+      "name": "Work_Talk_7_2",
+      "file": "Arona_Work_Talk_7_2.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/Arona_Work_Talk_7_2.ogg",
+      "wikiBytes": 5000
+     },
+     {
+      "name": "Work_Watch_Exit_1",
+      "file": "Arona_Work_Watch_Exit_1.ogg",
+      "textJp": "あっ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f2/Arona_Work_Watch_Exit_1.ogg",
+      "wikiBytes": 6491
+     },
+     {
+      "name": "Work_Watch_Exit_2",
+      "file": "Arona_Work_Watch_Exit_2.ogg",
+      "textJp": "あれ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/Arona_Work_Watch_Exit_2.ogg",
+      "wikiBytes": 7836
+     },
+     {
+      "name": "Work_Watch_In_1",
+      "file": "Arona_Work_Watch_In_1.ogg",
+      "textJp": "うん、よし！今日も良い天気ですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cd/Arona_Work_Watch_In_1.ogg",
+      "wikiBytes": 29165
+     },
+     {
+      "name": "Work_Watch_In_2",
+      "file": "Arona_Work_Watch_In_2.ogg",
+      "textJp": "うーん…雨、降るのかな。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/fe/Arona_Work_Watch_In_2.ogg",
+      "wikiBytes": 25344
+     },
+     {
+      "name": "Work_Watch_Talk_1",
+      "file": "Arona_Work_Watch_Talk_1.ogg",
+      "textJp": "遥か空の向こうには、何があるんだろう…。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Arona_Work_Watch_Talk_1.ogg",
+      "wikiBytes": 27580
+     },
+     {
+      "name": "Work_Watch_Talk_3",
+      "file": "Arona_Work_Watch_Talk_3.ogg",
+      "textJp": "…うーん。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a5/Arona_Work_Watch_Talk_3.ogg",
+      "wikiBytes": 12359
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Arona",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Arona_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/9/9e/Arona_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/9/9e/Arona_00.png/320px-Arona_00.png",
+      "width": 913,
+      "height": 1920,
+      "bytes": 515525
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Barbara",
+   "namedBasis": "Fandom NPCナビ掲載 (Justina Council of Saints)",
+   "profile": {
+    "nameJp": "バルバラ",
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Barbara.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Barbara",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Barbara_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/4/4d/Barbara_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/4/4d/Barbara_00.png/320px-Barbara_00.png",
+      "width": 2560,
+      "height": 2205,
+      "bytes": 2068599
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Beatrice",
+   "namedBasis": "wiki NPC一覧掲載 (Gematria)",
+   "profile": {
+    "nameJp": "ベアトリーチェ",
+    "familyNameJp": null,
+    "personalNameJp": "ベアトリーチェ",
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Beatrice",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Beatrice.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Beatrice",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Beatrice_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/c/c3/Beatrice_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/c/c3/Beatrice_00.png/320px-Beatrice_00.png",
+      "width": 2560,
+      "height": 2058,
+      "bytes": 1897189
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Black Suit",
+   "namedBasis": "wiki NPC一覧掲載 (Gematria、役職名)",
+   "profile": {
+    "nameJp": "黒服",
+    "familyNameJp": "黒服",
+    "personalNameJp": null,
+    "familyNameEn": "Black Suit",
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Manabu Sakamaki (anime)",
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Black%20Suit",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_BlackSuit.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Black Suit",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Black_Suit_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/9/9c/Black_Suit_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/9/9c/Black_Suit_00.png/320px-Black_Suit_00.png",
+      "width": 535,
+      "height": 1920,
+      "bytes": 417259
+     }
+    },
+    {
+     "wikiLabel": "Black Suit (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Black_Suit_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/8/8a/Black_Suit_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/8/8a/Black_Suit_%28Damaged%29_00.png/320px-Black_Suit_%28Damaged%29_00.png",
+      "width": 459,
+      "height": 1920,
+      "bytes": 315931
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "DJ BoB",
+   "namedBasis": "固有名スプライト",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_DJBoB.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "DJ BoB",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "DJ_BoB_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/53/DJ_BoB_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/53/DJ_BoB_00.png/320px-DJ_BoB_00.png",
+      "width": 684,
+      "height": 1280,
+      "bytes": 512768
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Decalcomania",
+   "namedBasis": "Fandom NPCナビ掲載 (Gematria。wiki表記 Decalcomanie)",
+   "profile": {
+    "nameJp": "デカルコマニー",
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "wikiではGolcondeと同一ページのため、プロフィールは未収録 (別人の情報を付けない)。",
+   "profileUnknownFields": [
+    "Age",
+    "Height"
+   ],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Decalcomania.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Decalcomania",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Decalcomania_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/52/Decalcomania_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/52/Decalcomania_00.png/320px-Decalcomania_00.png",
+      "width": 751,
+      "height": 1920,
+      "bytes": 353897
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Descartes",
+   "namedBasis": "Fandom NPCナビ掲載",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Descartes.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Descartes",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Descartes_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/2/27/Descartes_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/27/Descartes_00.png/320px-Descartes_00.png",
+      "width": 932,
+      "height": 1920,
+      "bytes": 995838
+     }
+    },
+    {
+     "wikiLabel": "Descartes (Kaiser Security)",
+     "variantEn": "Kaiser Security",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Descartes_(Kaiser_Security)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/0/02/Descartes_%28Kaiser_Security%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/0/02/Descartes_%28Kaiser_Security%29_00.png/320px-Descartes_%28Kaiser_Security%29_00.png",
+      "width": 561,
+      "height": 1920,
+      "bytes": 522088
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Don Arancino",
+   "namedBasis": "Fandom NPCナビ掲載 (Don Aranchino)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_DonArancino.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Don Arancino",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Don_Arancino_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/3/35/Don_Arancino_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/3/35/Don_Arancino_00.png/320px-Don_Arancino_00.png",
+      "width": 709,
+      "height": 2560,
+      "bytes": 595188
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Ein",
+   "namedBasis": "wiki NPC一覧掲載 (Decagrammaton)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "None",
+    "affiliationEn": "Decagrammaton",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Ein",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Ein.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Ein",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Ein_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/0/09/Ein_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/0/09/Ein_00.png/320px-Ein_00.png",
+      "width": 441,
+      "height": 1280,
+      "bytes": 348753
+     }
+    },
+    {
+     "wikiLabel": "Ein (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Ein_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/2/25/Ein_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/25/Ein_%28Damaged%29_00.png/320px-Ein_%28Damaged%29_00.png",
+      "width": 423,
+      "height": 1280,
+      "bytes": 414942
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Francis",
+   "namedBasis": "Fandom NPCナビ掲載 (Gematria)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "wikiではGolcondeと同一ページのため、プロフィールは未収録 (別人の情報を付けない)。",
+   "profileUnknownFields": [
+    "Age",
+    "Height"
+   ],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Francis.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Francis",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Francis_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/4/46/Francis_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/4/46/Francis_00.png/320px-Francis_00.png",
+      "width": 891,
+      "height": 2560,
+      "bytes": 1196559
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Golconde",
+   "namedBasis": "wiki NPC一覧掲載 (Gematria)",
+   "profile": {
+    "nameJp": "ゴルコンダ",
+    "familyNameJp": null,
+    "personalNameJp": "ゴルコンダ",
+    "familyNameEn": "Golconde",
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "None",
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Golconde",
+   "profileNote": null,
+   "profileUnknownFields": [
+    "Age",
+    "Height"
+   ],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Golconde.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Golconde",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Golconde_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/4/4c/Golconde_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/4/4c/Golconde_00.png/320px-Golconde_00.png",
+      "width": 746,
+      "height": 1920,
+      "bytes": 358910
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Kaiser Corporation President",
+   "namedBasis": "Fandom NPCナビ掲載 (役職名)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_KaiserCorporationPresident.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Kaiser Corporation President",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Kaiser_Corporation_President_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/5b/Kaiser_Corporation_President_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/5b/Kaiser_Corporation_President_00.png/320px-Kaiser_Corporation_President_00.png",
+      "width": 858,
+      "height": 1920,
+      "bytes": 575553
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Kaiser PMC Director",
+   "namedBasis": "Fandom NPCナビ掲載 (役職名)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_KaiserPMCDirector.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Kaiser PMC Director",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Kaiser_PMC_Director_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/b/bf/Kaiser_PMC_Director_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/b/bf/Kaiser_PMC_Director_00.png/320px-Kaiser_PMC_Director_00.png",
+      "width": 1033,
+      "height": 1920,
+      "bytes": 764325
+     }
+    },
+    {
+     "wikiLabel": "Kaiser PMC Director (Hawaiian shirt)",
+     "variantEn": "Hawaiian shirt",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Kaiser_PMC_Director_(Hawaiian_shirt)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/a/a1/Kaiser_PMC_Director_%28Hawaiian_shirt%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/a/a1/Kaiser_PMC_Director_%28Hawaiian_shirt%29_00.png/320px-Kaiser_PMC_Director_%28Hawaiian_shirt%29_00.png",
+      "width": 1152,
+      "height": 1920,
+      "bytes": 1041899
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Kaiser PMC General",
+   "namedBasis": "Fandom NPCナビ掲載 (役職名)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_KaiserPMCGeneral.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Kaiser PMC General",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Kaiser_PMC_General_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/4/44/Kaiser_PMC_General_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/4/44/Kaiser_PMC_General_00.png/320px-Kaiser_PMC_General_00.png",
+      "width": 672,
+      "height": 1920,
+      "bytes": 444589
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Kunekune",
+   "namedBasis": "固有名の怪異 (Lore)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Kunekune.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Kunekune",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Kunekune_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/7/72/Kunekune_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/7/72/Kunekune_00.png/320px-Kunekune_00.png",
+      "width": 1685,
+      "height": 1920,
+      "bytes": 2140839
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Maestro",
+   "namedBasis": "wiki NPC一覧掲載 (Gematria)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": "Maestro",
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Maestro",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Maestro.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Maestro",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Maestro_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/d/da/Maestro_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/d/da/Maestro_00.png/320px-Maestro_00.png",
+      "width": 805,
+      "height": 1920,
+      "bytes": 455273
+     }
+    },
+    {
+     "wikiLabel": "Maestro (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Maestro_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/6/65/Maestro_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/65/Maestro_%28Damaged%29_00.png/320px-Maestro_%28Damaged%29_00.png",
+      "width": 1123,
+      "height": 1920,
+      "bytes": 512618
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Malkuth",
+   "namedBasis": "wiki NPC一覧掲載 (Decagrammaton)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": "Decagrammaton",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Malkuth",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Malkuth.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Malkuth",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Malkuth_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/7/7b/Malkuth_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/7/7b/Malkuth_00.png/320px-Malkuth_00.png",
+      "width": 1351,
+      "height": 1920,
+      "bytes": 989356
+     }
+    },
+    {
+     "wikiLabel": "Malkuth (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Malkuth_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/c/c2/Malkuth_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/c/c2/Malkuth_%28Damaged%29_00.png/320px-Malkuth_%28Damaged%29_00.png",
+      "width": 1810,
+      "height": 2560,
+      "bytes": 1765723
+     }
+    },
+    {
+     "wikiLabel": "Malkuth (Decagrammaton)",
+     "variantEn": "Decagrammaton",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Malkuth_(Decagrammaton)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/c/cf/Malkuth_%28Decagrammaton%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/c/cf/Malkuth_%28Decagrammaton%29_00.png/320px-Malkuth_%28Decagrammaton%29_00.png",
+      "width": 1291,
+      "height": 1920,
+      "bytes": 1028130
+     }
+    },
+    {
+     "wikiLabel": "Malkuth (Decagrammaton, Damaged)",
+     "variantEn": "Decagrammaton, Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Malkuth_(Decagrammaton,_Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/51/Malkuth_%28Decagrammaton%2C_Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/51/Malkuth_%28Decagrammaton%2C_Damaged%29_00.png/320px-Malkuth_%28Decagrammaton%2C_Damaged%29_00.png",
+      "width": 1722,
+      "height": 2560,
+      "bytes": 1843597
+     }
+    },
+    {
+     "wikiLabel": "Malkuth (Hatless)",
+     "variantEn": "Hatless",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Malkuth_(Hatless)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/6/61/Malkuth_%28Hatless%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/61/Malkuth_%28Hatless%29_00.png/320px-Malkuth_%28Hatless%29_00.png",
+      "width": 1351,
+      "height": 1920,
+      "bytes": 950530
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Ohr",
+   "namedBasis": "wiki NPC一覧掲載 (Decagrammaton)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "None",
+    "affiliationEn": "Decagrammaton",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Ohr",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Ohr.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Ohr",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Ohr_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/d/d5/Ohr_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/d/d5/Ohr_00.png/320px-Ohr_00.png",
+      "width": 690,
+      "height": 1280,
+      "bytes": 385950
+     }
+    },
+    {
+     "wikiLabel": "Ohr (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Ohr_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/53/Ohr_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/53/Ohr_%28Damaged%29_00.png/320px-Ohr_%28Damaged%29_00.png",
+      "width": 1255,
+      "height": 1920,
+      "bytes": 1051833
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Orwell",
+   "namedBasis": "固有名 (Decalcomaniaの新人格)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Orwell.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Orwell",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Orwell_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/6/6f/Orwell_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/6f/Orwell_00.png/320px-Orwell_00.png",
+      "width": 808,
+      "height": 1920,
+      "bytes": 542703
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Pei",
+   "namedBasis": "wiki NPC一覧掲載",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "Shanhaijing",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Pei",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Pei.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Pei",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Pei_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/9/93/Pei_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/9/93/Pei_00.png/320px-Pei_00.png",
+      "width": 687,
+      "height": 1280,
+      "bytes": 654551
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Peroro",
+   "namedBasis": "固有名マスコット",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Peroro.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Peroro",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Peroro_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/7/75/Peroro_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/7/75/Peroro_00.png/320px-Peroro_00.png",
+      "width": 1865,
+      "height": 1920,
+      "bytes": 582699
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Phrenapates",
+   "namedBasis": "Fandom NPCナビ掲載",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Phrenapates",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Phrenapates.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Phrenapates",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Phrenapates_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/b/b0/Phrenapates_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/b/b0/Phrenapates_00.png/320px-Phrenapates_00.png",
+      "width": 1920,
+      "height": 1634,
+      "bytes": 1808597
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Plana",
+   "namedBasis": "wiki NPC一覧掲載 (Schale)",
+   "profile": {
+    "nameJp": "プラナ",
+    "familyNameJp": null,
+    "personalNameJp": "プラナ",
+    "familyNameEn": null,
+    "schoolEn": "Schale",
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Kohara Konomi",
+    "weaponType": null,
+    "designer": "DoReMi",
+    "illustrator": null,
+    "introJp": "プラナは、色彩の嚮導者であるプレナパテスが所持していたシッテムの箱のOSだ。アロナと同じような存在ではあるが、色彩の影響のためか見た目は大きく変わっている。ただし色彩に触れた結果では無く、元々この見た目という可能性もある。",
+    "introEn": "The main OS of the Shittim Chest and Arona from another timeline. She is the manifestation of the damaged Shittim Chest from alternate timeline shot by Shiroko Terror, before reactivating when Phrenapates appeared."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Plana",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "wiki-clips-only",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 48,
+    "basis": "公式CDNに JP_Plana.zip 無し (HEAD 403)。wiki audioページ掲載oggのみ確認。",
+    "clips": [
+     {
+      "name": "Default_TTS",
+      "file": "NP0035_Default_TTS.ogg",
+      "textJp": "ようこそ、[USERNAME]先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/1a/NP0035_Default_TTS.ogg",
+      "wikiBytes": 10342
+     },
+     {
+      "name": "MultiFloorRaid_Enter_1_1",
+      "file": "NP0035_MultiFloorRaid_Enter_1_1.ogg",
+      "textJp": "認証完了。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/bd/NP0035_MultiFloorRaid_Enter_1_1.ogg",
+      "wikiBytes": 13432
+     },
+     {
+      "name": "MultiFloorRaid_Enter_1_2",
+      "file": "NP0035_MultiFloorRaid_Enter_1_2.ogg",
+      "textJp": "ようこそ、[USERNAME]先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2a/NP0035_MultiFloorRaid_Enter_1_2.ogg",
+      "wikiBytes": 9605
+     },
+     {
+      "name": "MultiFloorRaid_Enter_2",
+      "file": "NP0035_MultiFloorRaid_Enter_2.ogg",
+      "textJp": "先生の接続プロセスを確認。よろしくお願いします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/78/NP0035_MultiFloorRaid_Enter_2.ogg",
+      "wikiBytes": 39082
+     },
+     {
+      "name": "MultiFloorRaid_Idle_1",
+      "file": "NP0035_MultiFloorRaid_Idle_1.ogg",
+      "textJp": "シッテムの箱、制約解除。プロセス「ペレツ･ウザ」限定稼働中。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ed/NP0035_MultiFloorRaid_Idle_1.ogg",
+      "wikiBytes": 43023
+     },
+     {
+      "name": "MultiFloorRaid_Idle_2",
+      "file": "NP0035_MultiFloorRaid_Idle_2.ogg",
+      "textJp": "待機中。先生、ご命令を。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/NP0035_MultiFloorRaid_Idle_2.ogg",
+      "wikiBytes": 22573
+     },
+     {
+      "name": "MultiFloorRaid_Idle_3",
+      "file": "NP0035_MultiFloorRaid_Idle_3.ogg",
+      "textJp": "今の私は無敵です、普段の2倍は強いです。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/38/NP0035_MultiFloorRaid_Idle_3.ogg",
+      "wikiBytes": 34281
+     },
+     {
+      "name": "MultiFloorRaid_Idle_4",
+      "file": "NP0035_MultiFloorRaid_Idle_4.ogg",
+      "textJp": "アロナ先輩と力を合わせて、先生をサポートします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c4/NP0035_MultiFloorRaid_Idle_4.ogg",
+      "wikiBytes": 38194
+     },
+     {
+      "name": "R53_2_Battle_in_1_1",
+      "file": "NP0035_R53_2_Battle_in_1_1.ogg",
+      "textJp": "目標を識別。システムの箱を確認。対応レベルを最大に設定します。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3a/NP0035_R53_2_Battle_in_1_1.ogg",
+      "wikiBytes": 58934
+     },
+     {
+      "name": "R53_2_Battle_in_2_1",
+      "file": "NP0035_R53_2_Battle_in_2_1.ogg",
+      "textJp": "目標を識別。メインオペレートシステム、アロナを確認。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c9/NP0035_R53_2_Battle_in_2_1.ogg",
+      "wikiBytes": 43709
+     },
+     {
+      "name": "R53_2_Battle_Phase2_1",
+      "file": "NP0035_R53_2_Battle_Phase2_1.ogg",
+      "textJp": "戦況を確認。対応タイプを変更。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/eb/NP0035_R53_2_Battle_Phase2_1.ogg",
+      "wikiBytes": 33306
+     },
+     {
+      "name": "R53_MainScenario_Battle_2",
+      "file": "NP0035_R53_MainScenario_Battle_2.ogg",
+      "textJp": "目標の識別を完了。最終局面。緊急対応が必要。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5c/NP0035_R53_MainScenario_Battle_2.ogg",
+      "wikiBytes": 53624
+     },
+     {
+      "name": "R53_MainScenario_Battle_7",
+      "file": "NP0035_R53_MainScenario_Battle_7.ogg",
+      "textJp": "ウトナピシュティムよりエネルギーを探知。回避を。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/df/NP0035_R53_MainScenario_Battle_7.ogg",
+      "wikiBytes": 29849
+     },
+     {
+      "name": "Work_AronaSleepPeek_In_1_2",
+      "file": "NP0035_Work_AronaSleepPeek_In_1_2.ogg",
+      "textJp": "寝ているのでしょうか……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/bc/NP0035_Work_AronaSleepPeek_In_1_2.ogg",
+      "wikiBytes": 18601
+     },
+     {
+      "name": "Work_AronaSleepPeek_In_2_2",
+      "file": "NP0035_Work_AronaSleepPeek_In_2_2.ogg",
+      "textJp": "やはり、寝てますね……",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/27/NP0035_Work_AronaSleepPeek_In_2_2.ogg",
+      "wikiBytes": 23636
+     },
+     {
+      "name": "Work_AronaSleepSit_In_1_2",
+      "file": "NP0035_Work_AronaSleepSit_In_1_2.ogg",
+      "textJp": "イチゴミルク……？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/77/NP0035_Work_AronaSleepSit_In_1_2.ogg",
+      "wikiBytes": 13245
+     },
+     {
+      "name": "Work_AronaSleepSit_In_2_2",
+      "file": "NP0035_Work_AronaSleepSit_In_2_2.ogg",
+      "textJp": "先輩、そろそろ起きないと……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a5/NP0035_Work_AronaSleepSit_In_2_2.ogg",
+      "wikiBytes": 24783
+     },
+     {
+      "name": "Work_AronaSleepSit_Talk_4_2",
+      "file": "NP0035_Work_AronaSleepSit_Talk_4_2.ogg",
+      "textJp": "本当ですか……？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dd/NP0035_Work_AronaSleepSit_Talk_4_2.ogg",
+      "wikiBytes": 13635
+     },
+     {
+      "name": "Work_Cabinet_Exit_1",
+      "file": "NP0035_Work_Cabinet_Exit_1.ogg",
+      "textJp": "……あ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/67/NP0035_Work_Cabinet_Exit_1.ogg",
+      "wikiBytes": 7043
+     },
+     {
+      "name": "Work_Cabinet_In_1",
+      "file": "NP0035_Work_Cabinet_In_1.ogg",
+      "textJp": "ここは……そういうことなのですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/be/NP0035_Work_Cabinet_In_1.ogg",
+      "wikiBytes": 29974
+     },
+     {
+      "name": "Work_Cabinet_In_2",
+      "file": "NP0035_Work_Cabinet_In_2.ogg",
+      "textJp": "……そういうことですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/88/NP0035_Work_Cabinet_In_2.ogg",
+      "wikiBytes": 18723
+     },
+     {
+      "name": "Work_Cabinet_Talk_1",
+      "file": "NP0035_Work_Cabinet_Talk_1.ogg",
+      "textJp": "ふむ……なるほど。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8a/NP0035_Work_Cabinet_Talk_1.ogg",
+      "wikiBytes": 22947
+     },
+     {
+      "name": "Work_Cabinet_Talk_2",
+      "file": "NP0035_Work_Cabinet_Talk_2.ogg",
+      "textJp": "ふむ……そういう構造なんですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/73/NP0035_Work_Cabinet_Talk_2.ogg",
+      "wikiBytes": 30901
+     },
+     {
+      "name": "Work_In_1_1",
+      "file": "NP0035_Work_In_1_1.ogg",
+      "textJp": "接続確認。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/63/NP0035_Work_In_1_1.ogg",
+      "wikiBytes": 14670
+     },
+     {
+      "name": "Work_In_1_2",
+      "file": "NP0035_Work_In_1_2.ogg",
+      "textJp": "[USERNAME]先生。お待ちしておりました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8c/NP0035_Work_In_1_2.ogg",
+      "wikiBytes": 18348
+     },
+     {
+      "name": "Work_In_2",
+      "file": "NP0035_Work_In_2.ogg",
+      "textJp": "お仕事を始める時間です。[USERNAME]先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/79/NP0035_Work_In_2.ogg",
+      "wikiBytes": 21223
+     },
+     {
+      "name": "Work_In_3",
+      "file": "NP0035_Work_In_3.ogg",
+      "textJp": "どのお仕事から始めますか。先生？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/49/NP0035_Work_In_3.ogg",
+      "wikiBytes": 30041
+     },
+     {
+      "name": "Work_In_4",
+      "file": "NP0035_Work_In_4.ogg",
+      "textJp": "待機中。解決しなければならない作業が多数存在しています。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/NP0035_Work_In_4.ogg",
+      "wikiBytes": 47142
+     },
+     {
+      "name": "Work_PlanaSitPeek_Exit_1",
+      "file": "NP0035_Work_PlanaSitPeek_Exit_1.ogg",
+      "textJp": "あ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/73/NP0035_Work_PlanaSitPeek_Exit_1.ogg",
+      "wikiBytes": 6495
+     },
+     {
+      "name": "Work_PlanaSitPeek_In_1_2",
+      "file": "NP0035_Work_PlanaSitPeek_In_1_2.ogg",
+      "textJp": "うーん……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/76/NP0035_Work_PlanaSitPeek_In_1_2.ogg",
+      "wikiBytes": 9379
+     },
+     {
+      "name": "Work_PlanaSitPeek_Talk_1",
+      "file": "NP0035_Work_PlanaSitPeek_Talk_1.ogg",
+      "textJp": "……視線を感じます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/42/NP0035_Work_PlanaSitPeek_Talk_1.ogg",
+      "wikiBytes": 17303
+     },
+     {
+      "name": "Work_PlanaSitPeek_Talk_2",
+      "file": "NP0035_Work_PlanaSitPeek_Talk_2.ogg",
+      "textJp": "……困ります。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0e/NP0035_Work_PlanaSitPeek_Talk_2.ogg",
+      "wikiBytes": 14390
+     },
+     {
+      "name": "Work_PlanaWatchSky_Exit_1",
+      "file": "NP0035_Work_PlanaWatchSky_Exit_1.ogg",
+      "textJp": "……あっ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b0/NP0035_Work_PlanaWatchSky_Exit_1.ogg",
+      "wikiBytes": 6265
+     },
+     {
+      "name": "Work_PlanaWatchSky_In_1_2",
+      "file": "NP0035_Work_PlanaWatchSky_In_1_2.ogg",
+      "textJp": "あれのことですか、先輩？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0a/NP0035_Work_PlanaWatchSky_In_1_2.ogg",
+      "wikiBytes": 25068
+     },
+     {
+      "name": "Work_PlanaWatchSky_Talk_1_2",
+      "file": "NP0035_Work_PlanaWatchSky_Talk_1_2.ogg",
+      "textJp": "うーん……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a2/NP0035_Work_PlanaWatchSky_Talk_1_2.ogg",
+      "wikiBytes": 8858
+     },
+     {
+      "name": "Work_Sit_Exit_1",
+      "file": "NP0035_Work_Sit_Exit_1.ogg",
+      "textJp": "あ……！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/27/NP0035_Work_Sit_Exit_1.ogg",
+      "wikiBytes": 6532
+     },
+     {
+      "name": "Work_Sit_In_1",
+      "file": "NP0035_Work_Sit_In_1.ogg",
+      "textJp": "うーん……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6d/NP0035_Work_Sit_In_1.ogg",
+      "wikiBytes": 9573
+     },
+     {
+      "name": "Work_Sit_In_2",
+      "file": "NP0035_Work_Sit_In_2.ogg",
+      "textJp": "うーん……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/31/NP0035_Work_Sit_In_2.ogg",
+      "wikiBytes": 12487
+     },
+     {
+      "name": "Work_Sit_Talk_1",
+      "file": "NP0035_Work_Sit_Talk_1.ogg",
+      "textJp": "……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8b/NP0035_Work_Sit_Talk_1.ogg",
+      "wikiBytes": 4680
+     },
+     {
+      "name": "Work_Talk_1",
+      "file": "NP0035_Work_Talk_1.ogg",
+      "textJp": "ここで先生の様々なお仕事を進行できます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3b/NP0035_Work_Talk_1.ogg",
+      "wikiBytes": 37668
+     },
+     {
+      "name": "Work_Talk_2",
+      "file": "NP0035_Work_Talk_2.ogg",
+      "textJp": "[USERNAME]先生。ご希望のお仕事を選んでください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b2/NP0035_Work_Talk_2.ogg",
+      "wikiBytes": 24021
+     },
+     {
+      "name": "Work_Talk_3",
+      "file": "NP0035_Work_Talk_3.ogg",
+      "textJp": "解決していただかねばならないお仕事がたくさんあります。では、お願いします。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ef/NP0035_Work_Talk_3.ogg",
+      "wikiBytes": 52562
+     },
+     {
+      "name": "Work_Talk_4",
+      "file": "NP0035_Work_Talk_4.ogg",
+      "textJp": "混乱。理解できない行動です。つつかないでください。故障します。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e3/NP0035_Work_Talk_4.ogg",
+      "wikiBytes": 57339
+     },
+     {
+      "name": "Work_Talk_5",
+      "file": "NP0035_Work_Talk_5.ogg",
+      "textJp": "理解しました。先生は今特にやるべきことがないのですね。暇なのですね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5e/NP0035_Work_Talk_5.ogg",
+      "wikiBytes": 62092
+     },
+     {
+      "name": "Work_Umbrella_Exit_1",
+      "file": "NP0035_Work_Umbrella_Exit_1.ogg",
+      "textJp": "あ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/23/NP0035_Work_Umbrella_Exit_1.ogg",
+      "wikiBytes": 6126
+     },
+     {
+      "name": "Work_Umbrella_In_1",
+      "file": "NP0035_Work_Umbrella_In_1.ogg",
+      "textJp": "雨が降ったらこれで……",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cd/NP0035_Work_Umbrella_In_1.ogg",
+      "wikiBytes": 17211
+     },
+     {
+      "name": "Work_Umbrella_Talk_1",
+      "file": "NP0035_Work_Umbrella_Talk_1.ogg",
+      "textJp": "役に立つのでしょうか……？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ed/NP0035_Work_Umbrella_Talk_1.ogg",
+      "wikiBytes": 21014
+     },
+     {
+      "name": "Work_Umbrella_Talk_2",
+      "file": "NP0035_Work_Umbrella_Talk_2.ogg",
+      "textJp": "私も……一緒に……",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/NP0035_Work_Umbrella_Talk_2.ogg",
+      "wikiBytes": 22386
+     }
+    ],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Plana",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Plana_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/a/a3/Plana_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/a/a3/Plana_00.png/320px-Plana_00.png",
+      "width": 1000,
+      "height": 1920,
+      "bytes": 583164
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Professor Smug",
+   "namedBasis": "wiki NPC一覧掲載 (ニヤニヤ教授、役職名)",
+   "profile": {
+    "nameJp": "ニヤニヤ教授",
+    "familyNameJp": "ニヤニヤ教授",
+    "personalNameJp": null,
+    "familyNameEn": "Professor Smug",
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": "HG",
+    "designer": "GULIM",
+    "illustrator": "GULIM",
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Professor%20Smug",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_ProfessorSmug.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Professor Smug",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Professor_Smug_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/f/fa/Professor_Smug_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/f/fa/Professor_Smug_00.png/320px-Professor_Smug_00.png",
+      "width": 933,
+      "height": 1920,
+      "bytes": 696444
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Rai-chan",
+   "namedBasis": "固有名スプライト",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Rai-chan.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Rai-chan",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Rai-chan_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/7/71/Rai-chan_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/7/71/Rai-chan_00.png/320px-Rai-chan_00.png",
+      "width": 1206,
+      "height": 1280,
+      "bytes": 749240
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Shiba Seki Ramen Master",
+   "namedBasis": "Fandom NPCナビ掲載 (Master Shiba、役職名)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_ShibaSekiRamenMaster.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Shiba Seki Ramen Master",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Shiba_Seki_Ramen_Master_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/1/18/Shiba_Seki_Ramen_Master_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/1/18/Shiba_Seki_Ramen_Master_00.png/320px-Shiba_Seki_Ramen_Master_00.png",
+      "width": 811,
+      "height": 1280,
+      "bytes": 565118
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Sof",
+   "namedBasis": "wiki NPC一覧掲載 (Decagrammaton)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": "None",
+    "affiliationEn": "Decagrammaton",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sof",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_Sof.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Sof",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Sof_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/2/24/Sof_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/24/Sof_00.png/320px-Sof_00.png",
+      "width": 546,
+      "height": 1280,
+      "bytes": 338907
+     }
+    },
+    {
+     "wikiLabel": "Sof (Damaged)",
+     "variantEn": "Damaged",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Sof_(Damaged)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/c/cf/Sof_%28Damaged%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/c/cf/Sof_%28Damaged%29_00.png/320px-Sof_%28Damaged%29_00.png",
+      "width": 902,
+      "height": 1920,
+      "bytes": 758197
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Sora",
+   "namedBasis": "wiki NPC一覧掲載 (Schale / Angel 24)",
+   "profile": {
+    "nameJp": "ソラ",
+    "familyNameJp": null,
+    "personalNameJp": "ソラ",
+    "familyNameEn": null,
+    "schoolEn": "Schale",
+    "affiliationEn": "Angel 24",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": "Koko Hayashi",
+    "weaponType": "GL",
+    "designer": "Hwansang",
+    "illustrator": "Hwansang",
+    "introJp": "コンビニ「エンジェル２４」でアルバイトしている女子中学生。愛想良いものの、いつも少し緊張気味な様子。",
+    "introEn": "A middle school girl who works part-time at the convenience store \"Angel 24\", Sora is polite, but always seems a little nervous."
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Sora",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "official-zip",
+    "zipFile": "JP_Sora.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Sora.zip",
+    "zipBytes": 459677,
+    "clipCount": 11,
+    "basis": "npc-voice-metadata.json収録済み (同一ファイル、二重取得禁止)",
+    "clips": [
+     {
+      "name": "Shop_In_1",
+      "file": "Sora_Shop_In_1.ogg",
+      "textJp": "い、い、いらっしゃいませ、先生!",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/69/Sora_Shop_In_1.ogg",
+      "wikiBytes": 32968
+     },
+     {
+      "name": "Shop_In_2",
+      "file": "Sora_Shop_In_2.ogg",
+      "textJp": "暇だなぁ…あ、あぁ!いつから来てました?",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f8/Sora_Shop_In_2.ogg",
+      "wikiBytes": 44883
+     },
+     {
+      "name": "Shop_Out_1",
+      "file": "Sora_Shop_Out_1.ogg",
+      "textJp": "ありがとうございました。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/1a/Sora_Shop_Out_1.ogg",
+      "wikiBytes": 16854
+     },
+     {
+      "name": "Shop_Out_2",
+      "file": "Sora_Shop_Out_2.ogg",
+      "textJp": "また来てくださいね、先生。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2e/Sora_Shop_Out_2.ogg",
+      "wikiBytes": 21401
+     },
+     {
+      "name": "Shop_Talk_1",
+      "file": "Sora_Shop_Talk_1.ogg",
+      "textJp": "はっ!お、おでこは触らないでください。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/Sora_Shop_Talk_1.ogg",
+      "wikiBytes": 35165
+     },
+     {
+      "name": "Shop_Talk_2",
+      "file": "Sora_Shop_Talk_2.ogg",
+      "textJp": "任務には、その、じゅ、十分な準備が必要だと思います。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/96/Sora_Shop_Talk_2.ogg",
+      "wikiBytes": 49784
+     },
+     {
+      "name": "Shop_Talk_3",
+      "file": "Sora_Shop_Talk_3.ogg",
+      "textJp": "ですから、いっぱい買った方がいいですよ。うちのお店のものは買った方が絶対にお得ですって。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/83/Sora_Shop_Talk_3.ogg",
+      "wikiBytes": 64901
+     },
+     {
+      "name": "Shop_Talk_4",
+      "file": "Sora_Shop_Talk_4.ogg",
+      "textJp": "あ、あの、そんなにじっと見つめられると困ってしまうのですが。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Sora_Shop_Talk_4.ogg",
+      "wikiBytes": 52520
+     },
+     {
+      "name": "Shop_Talk_5",
+      "file": "Sora_Shop_Talk_5.ogg",
+      "textJp": "大人のカード…見せていただいてもよろしいでしょうか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4c/Sora_Shop_Talk_5.ogg",
+      "wikiBytes": 45967
+     },
+     {
+      "name": "Shop_Talk_6",
+      "file": "Sora_Shop_Talk_6.ogg",
+      "textJp": "で、ですが、うちのお店はすごく良心的なお値段ですから。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8c/Sora_Shop_Talk_6.ogg",
+      "wikiBytes": 47941
+     },
+     {
+      "name": "Shop_Talk_7",
+      "file": "Sora_Shop_Talk_7.ogg",
+      "textJp": "二十四時間いつでも訪問してください。コンビニみたいなものですから。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Sora_Shop_Talk_7.ogg",
+      "wikiBytes": 45599
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Sora",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Sora_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/e/e7/Sora_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/e/e7/Sora_00.png/320px-Sora_00.png",
+      "width": 715,
+      "height": 1920,
+      "bytes": 756477
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Sparrow Restaurateur",
+   "namedBasis": "Fandom NPCナビ掲載 (Owner of Suzume、役職名)",
+   "profile": {
+    "nameJp": null,
+    "familyNameJp": null,
+    "personalNameJp": null,
+    "familyNameEn": null,
+    "schoolEn": null,
+    "affiliationEn": null,
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": null,
+   "profileNote": "bluearchive.wikiに個別ページを確認できず未収録。",
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_SparrowRestaurateur.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Sparrow Restaurateur (Apron)",
+     "variantEn": "Apron",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Sparrow_Restaurateur_(Apron)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/5/5e/Sparrow_Restaurateur_%28Apron%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/5e/Sparrow_Restaurateur_%28Apron%29_00.png/320px-Sparrow_Restaurateur_%28Apron%29_00.png",
+      "width": 1004,
+      "height": 1280,
+      "bytes": 728177
+     }
+    },
+    {
+     "wikiLabel": "Sparrow Restaurateur (Kimono)",
+     "variantEn": "Kimono",
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Sparrow_Restaurateur_(Kimono)_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/e/e2/Sparrow_Restaurateur_%28Kimono%29_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/e/e2/Sparrow_Restaurateur_%28Kimono%29_00.png/320px-Sparrow_Restaurateur_%28Kimono%29_00.png",
+      "width": 1041,
+      "height": 1280,
+      "bytes": 678594
+     }
+    }
+   ]
+  },
+  {
+   "nameEn": "Underground Dweller",
+   "namedBasis": "wiki NPC一覧掲載 (Gematria、役職名)",
+   "profile": {
+    "nameJp": "地下生活者",
+    "familyNameJp": null,
+    "personalNameJp": "地下生活者",
+    "familyNameEn": "Underground Dweller",
+    "schoolEn": null,
+    "affiliationEn": "Gematria",
+    "grade": null,
+    "age": null,
+    "birthday": null,
+    "height": null,
+    "hobbies": null,
+    "voiceActorEn": null,
+    "weaponType": null,
+    "designer": null,
+    "illustrator": null,
+    "introJp": null,
+    "introEn": null
+   },
+   "profileSourceUrl": "https://bluearchive.wiki/wiki/Underground%20Dweller",
+   "profileNote": null,
+   "profileUnknownFields": [],
+   "voice": {
+    "status": "not-found",
+    "zipFile": null,
+    "zipUrl": null,
+    "zipBytes": null,
+    "clipCount": 0,
+    "basis": "公式CDNに JP_UndergroundDweller.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
+    "clips": [],
+    "clipsNote": null
+   },
+   "costumes": [
+    {
+     "wikiLabel": "Underground Dweller",
+     "variantEn": null,
+     "isS2": false,
+     "isDiorama": false,
+     "image": {
+      "index": 0,
+      "file": "Underground_Dweller_00.png",
+      "url": "https://static.wikitide.net/bluearchivewiki/e/e0/Underground_Dweller_00.png",
+      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/e/e0/Underground_Dweller_00.png/320px-Underground_Dweller_00.png",
+      "width": 1115,
+      "height": 1920,
+      "bytes": 360540
+     }
+    }
+   ]
+  }
+ ]
+}
