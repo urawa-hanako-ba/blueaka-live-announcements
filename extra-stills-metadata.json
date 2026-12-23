@@ -13,12 +13,12 @@
  },
  "summary": {
   "files": 6,
-  "totalBytes": 41990370,
+  "totalBytes": 2432440,
   "headFailures": 0,
   "bgCs": 0,
   "popup": 6,
   "groupNull": 6,
-  "note": "2026-12-22整理後＋2026-12-23夜: 章・絆・イベント866（popup365/366/367）へ振り分け済み分を除いた残り。popup372/373/374は新規だがイベント脚本未参照（絆等由来か未確認）のため未分類のまま収録"
+  "note": "2026-12-22整理後＋2026-12-23夜: 章・絆・イベント866（popup365/366/367）へ振り分け済み分を除いた残り。popup372/373/374は新規だがイベント脚本未参照（絆等由来か未確認）のため未分類のまま収録 2026-12-24: popup372.pngはXMP(iTXt)メタデータ除去版164,277 bytesを配布リポジトリassets/へ置きurl差し替え（画像同一、週次再生成でも維持）。"
  },
  "items": [
   {
@@ -48,10 +48,13 @@
   {
    "file": "popup372.png",
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup372.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup372.png",
-   "bytes": 39722207,
+   "url": "https://raw.githubusercontent.com/urawa-hanako-ba/blueaka-live-announcements/main/assets/popup372.png",
+   "bytes": 164277,
    "kind": "popup",
-   "group": null
+   "group": null,
+   "note": "公式CDN版は850×850なのに39,722,207 bytesで、PNG iTXt (XML:com.adobe.xmp) チャンクが約39.5MBを占め、アプリの取得上限を超えて失敗するため、iTXtメタデータチャンクだけを除去した軽量版（164,277 bytes）を配布リポジトリ assets/popup372.png に置き、urlをそちらへ差し替え。IDAT・IHDRは公式版とバイト同一、デコード後のピクセルハッシュも一致（画像自体は同一）。週次再生成でもこの例外を維持し、公式CDN URLへ戻さないこと。",
+   "originalUrl": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup372.png",
+   "urlSource": "github-distribution-xmp-stripped"
   },
   {
    "file": "popup373.png",
