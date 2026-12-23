@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T11:47:17.404558+00:00",
+ "generatedAt": "2026-12-23T12:57:29.752153+00:00",
  "category": "unimplemented-profiles",
  "note": "未実装生徒50名のプロフィール+ボイス。出典に無い項目はnull。学年・趣味はwikiテンプレートに値が無く全員null。",
  "source": {
-  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-22取得)",
-  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22、catalogHash r98_nzbtmfbfyrvgb29on4l9)",
+  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-23再取得)",
+  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22/23、catalogHash r98_nzbtmfbfyrvgb29on4l9)",
   "voiceClips": "bluearchive.wiki <Name>/audio ページ",
   "roster": "standing-art-metadata.json unimplemented区分 (50名)"
  },
@@ -30,6 +30,7 @@
    "introEn": 4
   },
   "voiceOfficialZip": [
+   "Aoi",
    "Ayumu",
    "Momoka",
    "Rin"
@@ -37,7 +38,7 @@
   "voiceWikiClipsOnly": [
    "Shinon"
   ],
-  "voiceNotFound": 46
+  "voiceNotFound": 45
  },
  "students": [
   {
@@ -170,14 +171,232 @@
    "profileNote": null,
    "profileUnknownFields": [],
    "voice": {
-    "status": "not-found",
-    "zipFile": null,
-    "zipUrl": null,
-    "zipBytes": null,
-    "clipCount": 0,
-    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
-    "clips": [],
-    "clipsNote": null
+    "status": "official-zip",
+    "zipFile": "JP_NP0032.zip",
+    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_NP0032.zip",
+    "zipBytes": 1086883,
+    "clipCount": 31,
+    "basis": "wiki audioページのファイル名接頭辞 NP0032 から特定 (HEAD 200、2026-12-23実測)",
+    "clips": [
+     {
+      "name": "MiniEvent_FindTreasure_1",
+      "file": "np0032_minievent_findtreasure_1.ogg",
+      "textJp": "いい傾向ね、悪くないわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEvent_FindTreasure_2",
+      "file": "np0032_minievent_findtreasure_2.ogg",
+      "textJp": "順調ね、続けましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEvent_GetTreasure_1",
+      "file": "np0032_minievent_gettreasure_1.ogg",
+      "textJp": "これは…予想外だわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEvent_GetTreasure_2",
+      "file": "np0032_minievent_gettreasure_2.ogg",
+      "textJp": "…ここにこんなものが隠されていたのね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEvent_RoundRenewal",
+      "file": "np0032_minievent_roundrenewal.ogg",
+      "textJp": "さあ、次の任務を始めましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventBoxShop_Buy_300",
+      "file": "np0032_minieventboxshop_buy_300.ogg",
+      "textJp": "もう終わったの？次のリストを持ってくるわね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventBoxShop_SPBuy_1",
+      "file": "np0032_minieventboxshop_spbuy_1.ogg",
+      "textJp": "なるほど。良いものを当てたわね。おめでとう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventBoxShop_SPBuy_2",
+      "file": "np0032_minieventboxshop_spbuy_2.ogg",
+      "textJp": "ああ、これは良い商品よ。私が保証するわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventBoxShop_SPBuy_3",
+      "file": "np0032_minieventboxshop_spbuy_3.ogg",
+      "textJp": "おめでとう。やはり先生は幸運の持ち主なのね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventCardPickup_1",
+      "file": "np0032_minieventcardpickup_1.ogg",
+      "textJp": "まさか当てるだなんて......すごいわね、先生！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventCardPickup_2",
+      "file": "np0032_minieventcardpickup_2.ogg",
+      "textJp": "悪くないわね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventCardPickup_3",
+      "file": "np0032_minieventcardpickup_3.ogg",
+      "textJp": "良いと思うわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventCardPickup_4",
+      "file": "np0032_minieventcardpickup_4.ogg",
+      "textJp": "まだまだあるもの。続けていきましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLobby_1",
+      "file": "np0032_minieventlobby_1.ogg",
+      "textJp": "あら、何かあったのかしら？ 困っている事があるのなら、なんでも相談してちょうだい。私は、先生の補佐としてここにいるのだから。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLobby_2",
+      "file": "np0032_minieventlobby_2.ogg",
+      "textJp": "そう警戒しないでちょうだい。 …私も傷つくのよ？",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLobby_3",
+      "file": "np0032_minieventlobby_3.ogg",
+      "textJp": "あの…私の事はいいから、 あっちを確認してちょうだい。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLobby_4",
+      "file": "np0032_minieventlobby_4.ogg",
+      "textJp": "だから、私の事はいいから…",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLobby_5",
+      "file": "np0032_minieventlobby_5.ogg",
+      "textJp": "少し集中してもらえるかしら？ いえ、私ではなく、仕事に…。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLogin_1",
+      "file": "np0032_minieventlogin_1.ogg",
+      "textJp": "待っていたわ、先生。時間を無駄にはできないの。 さあ、早速はじめましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLogin_2",
+      "file": "np0032_minieventlogin_2.ogg",
+      "textJp": "これが本日の業務内容。先生の活躍、期待しているわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLogin_Season_1",
+      "file": "np0032_minieventlogin_season_1.ogg",
+      "textJp": "まだ事態は終わっていないわ。 気を引き締めていきましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLogin_Season_2",
+      "file": "np0032_minieventlogin_season_2.ogg",
+      "textJp": "終わりが見えてきたわね。 最後まで、向上心を忘れないように。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventLogin_Season_End",
+      "file": "np0032_minieventlogin_season_end.ogg",
+      "textJp": "無事終了したわね。 やり残しがないか、今のうちに確認してちょうだい。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventMission_Day_End",
+      "file": "np0032_minieventmission_day_end.ogg",
+      "textJp": "本日の業務はこれですべてね。お疲れ様、先生。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventMission_Get_1",
+      "file": "np0032_minieventmission_get_1.ogg",
+      "textJp": "はい、お疲れ様、先生。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventMission_Get_2",
+      "file": "np0032_minieventmission_get_2.ogg",
+      "textJp": "これで解決ね。ありがとう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventShop_Buy_1",
+      "file": "np0032_minieventshop_buy_1.ogg",
+      "textJp": "それを選んだの。なるほど。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventShop_Buy_2",
+      "file": "np0032_minieventshop_buy_2.ogg",
+      "textJp": "ふむ…私も異論はないわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventShop_Buy_3",
+      "file": "np0032_minieventshop_buy_3.ogg",
+      "textJp": "そう、良い判断だと思うわ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventShop_Buy_4",
+      "file": "np0032_minieventshop_buy_4.ogg",
+      "textJp": "先生にとって、それが必要なのね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "MiniEventShop_End",
+      "file": "np0032_minieventshop_end.ogg",
+      "textJp": "おかげで助かったわ、先生。 次回もまた、お願いしてもいいかしら？",
+      "wikiUrl": null,
+      "wikiBytes": null
+     }
+    ],
+    "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
    }
   },
   {
@@ -324,84 +543,84 @@
      {
       "name": "Mission_1",
       "file": "NP0013_Mission_1.ogg",
-      "textJp": "もっと先生みたいに…お仕事ができるようになりたいです。",
+      "textJp": "もっと先生みたいに、お仕事ができるようになりたいです……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/NP0013_Mission_1.ogg",
       "wikiBytes": 40963
      },
      {
       "name": "Mission_2",
       "file": "NP0013_Mission_2.ogg",
-      "textJp": "はぁ...私で大丈夫なのでしょうか。",
+      "textJp": "はぁ……私で大丈夫なのでしょう……？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/NP0013_Mission_2.ogg",
       "wikiBytes": 40472
      },
      {
       "name": "Mission_3",
       "file": "NP0013_Mission_3.ogg",
-      "textJp": "も、もしかして何か情報の不備などありましたか？",
+      "textJp": "も、もしかして何か、情報の不備などありましたか……？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d7/NP0013_Mission_3.ogg",
       "wikiBytes": 44132
      },
      {
       "name": "Mission_4",
       "file": "NP0013_Mission_4.ogg",
-      "textJp": "私には…荷が重いような気がします。",
+      "textJp": "私には、荷が重いような気がします……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/11/NP0013_Mission_4.ogg",
       "wikiBytes": 34006
      },
      {
       "name": "Mission_5",
       "file": "NP0013_Mission_5.ogg",
-      "textJp": "凛先輩はすごいです。私と違って…弱気になることなく、いつもテキパキとされて。",
+      "textJp": "リン先輩はすごいです。私と違って弱気になることなく、いつもテキパキとされて……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/82/NP0013_Mission_5.ogg",
       "wikiBytes": 72009
      },
      {
       "name": "Mission_Daycomplete_1",
       "file": "NP0013_Mission_Daycomplete_1.ogg",
-      "textJp": "今日のお仕事はこれでおしまいですね。お疲れ様でした。",
+      "textJp": "今日のお仕事はこれでお終いですね、お疲れ様でした！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/ce/NP0013_Mission_Daycomplete_1.ogg",
       "wikiBytes": 46326
      },
      {
       "name": "Mission_Daycomplete_2",
       "file": "NP0013_Mission_Daycomplete_2.ogg",
-      "textJp": "これで急ぎの案件は一区切りですね。ありがとうございます。また明日…よろしくお願いいたします。",
+      "textJp": "これで急ぎの案件は一区切りですね、ありがとうございます！ また明日、よろしくお願いいたします……！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/NP0013_Mission_Daycomplete_2.ogg",
       "wikiBytes": 78749
      },
      {
       "name": "Mission_Get_1",
       "file": "NP0013_Mission_Get_1.ogg",
-      "textJp": "す、すごい。もう解決されたんですか？",
+      "textJp": "す、すごい……もう解決されたんですか？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/06/NP0013_Mission_Get_1.ogg",
       "wikiBytes": 38846
      },
      {
       "name": "Mission_Get_2",
       "file": "NP0013_Mission_Get_2.ogg",
-      "textJp": "さ、さすがですね。こんなにあっさりと。",
+      "textJp": "さ、流石ですね……！こんなにあっさりと……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c0/NP0013_Mission_Get_2.ogg",
       "wikiBytes": 40177
      },
      {
       "name": "Mission_Get_3",
       "file": "NP0013_Mission_Get_3.ogg",
-      "textJp": "も、もう終わったのですか？す、すごいです。",
+      "textJp": "も、もう終わったのですか！？す、すごいです……！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d7/NP0013_Mission_Get_3.ogg",
       "wikiBytes": 45957
      },
      {
       "name": "Mission_Get_4",
       "file": "NP0013_Mission_Get_4.ogg",
-      "textJp": "あ、あっさりと終えられましたね。さ、さすがです。",
+      "textJp": "あ、あっさりと終えられましたね……！？さ、さすがです。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e3/NP0013_Mission_Get_4.ogg",
       "wikiBytes": 50725
      },
      {
       "name": "Mission_Login_1",
       "file": "NP0013_Mission_Login_1.ogg",
-      "textJp": "その、ぜひこちらを先生に…解決していただければと。",
+      "textJp": "その、ぜひこちらを先生に、解決していただければと……。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5d/NP0013_Mission_Login_1.ogg",
       "wikiBytes": 48530
      },
@@ -415,65 +634,247 @@
      {
       "name": "R52_1_EventLobby_1",
       "file": "NP0013_R52_1_EventLobby_1.ogg",
-      "textJp": "先生、お疲れのようですが、お身体の方は大丈夫ですか？",
+      "textJp": "先生……お疲れのようですが、お身体のほうは大丈夫ですか？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3f/NP0013_R52_1_EventLobby_1.ogg",
       "wikiBytes": 45553
      },
      {
       "name": "R52_1_EventLobby_2",
       "file": "NP0013_R52_1_EventLobby_2.ogg",
-      "textJp": "睡眠はちゃんと取っていますか?どうもご無理をされているようなので。",
+      "textJp": "睡眠はちゃんと取られていますか？どうも、ご無理されているようなので……。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/NP0013_R52_1_EventLobby_2.ogg",
       "wikiBytes": 52269
      },
      {
       "name": "R52_1_EventLobby_Login_1",
       "file": "NP0013_R52_1_EventLobby_Login_1.ogg",
-      "textJp": "あ、お疲れ様です、先生。",
+      "textJp": "お、お疲れさまです、先生……。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c1/NP0013_R52_1_EventLobby_Login_1.ogg",
       "wikiBytes": 26899
      },
      {
       "name": "R52_1_EventLobby_Login_2",
       "file": "NP0013_R52_1_EventLobby_Login_2.ogg",
-      "textJp": "問題は山積みですが、わ、私も頑張ります。",
+      "textJp": "問題は山積みですが……わ、私も頑張ります！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/55/NP0013_R52_1_EventLobby_Login_2.ogg",
       "wikiBytes": 39928
      },
      {
+      "name": "R52_1_EventMission_1",
+      "file": "NP0013_R52_1_EventLobby_1.ogg",
+      "textJp": "先生……お疲れのようですが、お身体のほうは大丈夫ですか？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3f/NP0013_R52_1_EventLobby_1.ogg",
+      "wikiBytes": 45553
+     },
+     {
+      "name": "R52_1_EventMission_2",
+      "file": "NP0013_R52_1_EventLobby_2.ogg",
+      "textJp": "睡眠はちゃんと取られていますか？どうも、ご無理されているようなので……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/NP0013_R52_1_EventLobby_2.ogg",
+      "wikiBytes": 52269
+     },
+     {
       "name": "R52_1_EventMission_Get_1",
       "file": "NP0013_R52_1_EventMission_Get_1.ogg",
-      "textJp": "お疲れ様でした。",
+      "textJp": "お疲れ様でした！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/ff/NP0013_R52_1_EventMission_Get_1.ogg",
       "wikiBytes": 19490
      },
      {
       "name": "R52_1_EventMission_Get_2",
       "file": "NP0013_R52_1_EventMission_Get_2.ogg",
-      "textJp": "も、もう解決されたのですか?",
+      "textJp": "も、もう解決するたのですか……？！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9f/NP0013_R52_1_EventMission_Get_2.ogg",
       "wikiBytes": 26512
      },
      {
+      "name": "R52_1_EventMission_Login_1",
+      "file": "NP0013_R52_1_EventLobby_Login_1.ogg",
+      "textJp": "お、お疲れさまです、先生……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c1/NP0013_R52_1_EventLobby_Login_1.ogg",
+      "wikiBytes": 26899
+     },
+     {
+      "name": "R52_1_EventMission_Login_2",
+      "file": "NP0013_R52_1_EventLobby_Login_2.ogg",
+      "textJp": "問題は山積みですが……わ、私も頑張ります！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/55/NP0013_R52_1_EventLobby_Login_2.ogg",
+      "wikiBytes": 39928
+     },
+     {
       "name": "R52_1_WorldRaid_1",
       "file": "NP0013_R52_1_WorldRaid_1.ogg",
-      "textJp": "先生、次が虚妄のサンクトまでの最後の戦いになります。",
+      "textJp": "先生！次が、「虚妄のサンクトゥム」での最後の戦いになります！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9c/NP0013_R52_1_WorldRaid_1.ogg",
       "wikiBytes": 44870
      },
      {
       "name": "R52_1_WorldRaid_2",
       "file": "NP0013_R52_1_WorldRaid_2.ogg",
-      "textJp": "すごいです、先生。これで巨貌のサンクトムの攻略が完了しました。",
+      "textJp": "すごいです、先生！これで虚妄のサンクトゥムの攻略が完了しました！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ed/NP0013_R52_1_WorldRaid_2.ogg",
       "wikiBytes": 53917
      },
      {
       "name": "R52_1_WorldRaid_3",
       "file": "NP0013_R52_1_WorldRaid_3.ogg",
-      "textJp": "また振り出しに戻ってしまいましたね。ですが、それでも力を合わせて頑張りましょう。",
+      "textJp": "また振り出しに戻ってしまいましたね……。ですが、それでも力を合わせて頑張りましょう！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/89/NP0013_R52_1_WorldRaid_3.ogg",
       "wikiBytes": 69368
+     },
+     {
+      "name": "R53_1_EventMission_1",
+      "file": "np0099_r53_1_eventmission_1.ogg",
+      "textJp": "うぅ…この服、少し胸元が…。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventMission_2",
+      "file": "np0099_r53_1_eventmission_2.ogg",
+      "textJp": "皆さんの頑張りを見ていると… 私も、もっと先生のお力になりたいと思うのです。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventMission_Get_1",
+      "file": "np0099_r53_1_eventmission_get_1.ogg",
+      "textJp": "お疲れ様でした、先生。 …作戦も大切ですが、どうかご自愛くださいね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventMission_Get_2",
+      "file": "np0099_r53_1_eventmission_get_2.ogg",
+      "textJp": "はい、お疲れさまでした！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventMission_Login_1",
+      "file": "np0099_r53_1_eventmission_login_1.ogg",
+      "textJp": "アトラ・ハシースの箱舟占領戦、私も精一杯お手伝いします。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventMission_Login_2",
+      "file": "np0099_r53_1_eventmission_login_2.ogg",
+      "textJp": "先生…必要なものがありましたら、何でも仰ってください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileClear_1",
+      "file": "np0099_r53_1_tileclear_1.ogg",
+      "textJp": "分析を行います。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_1",
+      "file": "np0099_r53_1_tileerosion_1.ogg",
+      "textJp": "特定の座標で浸食濃度が上昇しました。ただちに対応をお願いいたします！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_2",
+      "file": "np0099_r53_1_tileerosion_2.ogg",
+      "textJp": "浸食濃度が正常値で安定しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_1",
+      "file": "np0099_r53_1_tileoccupy_1.ogg",
+      "textJp": "はい……！こちらの拠点を占領します！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_2",
+      "file": "np0099_r53_1_tileoccupy_2.ogg",
+      "textJp": "ここは重要な拠点で間違いありません……！お疲れさまでした。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileReward",
+      "file": "np0099_r53_1_tilereward.ogg",
+      "textJp": "アトラ・ハシースの箱舟占領戦… 私も精一杯お手伝いします。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileUpgrade_1",
+      "file": "np0099_r53_1_tileupgrade_1.ogg",
+      "textJp": "拠点の掌握レベルを上げます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventLocation_Act_1",
+      "file": "np0013_r53_2_eventlocation_act_1.ogg",
+      "textJp": "は、はい！復旧状況の報告書ですね！今すぐお持ちします！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventLocation_Act_2",
+      "file": "np0013_r53_2_eventlocation_act_2.ogg",
+      "textJp": "あ、あわわっ……。こ、これじゃあまた転んで……。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_1",
+      "file": "np0013_r53_2_eventmission_1.ogg",
+      "textJp": "作業中の資材があちこちに…。 先生も足元にお気をつけください",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_2",
+      "file": "np0013_r53_2_eventmission_2.ogg",
+      "textJp": "ここ最近のリン先輩は、特に無理をされているみたいで…。 ちょっと心配です。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_Day_End",
+      "file": "np0013_r53_2_eventmission_day_end.ogg",
+      "textJp": "今日のお仕事はこれでお終いですね、お疲れ様でした！また明日、お願いいたします……！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_Get_1",
+      "file": "np0013_r53_2_eventmission_get_1.ogg",
+      "textJp": "も、もう終わったのですか？流石です、先生！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_Get_2",
+      "file": "np0013_r53_2_eventmission_get_2.ogg",
+      "textJp": "お疲れ様でした、先生！ささやかではありますが、連邦生徒会からのお礼です…！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_Login_1",
+      "file": "np0013_r53_2_eventmission_login_1.ogg",
+      "textJp": "こ、こんにちは、先生。 今日もお互い、頑張りましょう…。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventMission_Login_2",
+      "file": "np0013_r53_2_eventmission_login_2.ogg",
+      "textJp": "復旧作業、計画通り進むといいですね。 先生がいらっしゃるので、心配はしておりませんが。",
+      "wikiUrl": null,
+      "wikiBytes": null
      }
     ],
     "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
@@ -1221,14 +1622,14 @@
      {
       "name": "R52_1_EventLobby_Login_1",
       "file": "Momoka_R52_1_EventLobby_Login_1.ogg",
-      "textJp": "いやー、お疲れ先生。相変わらず忙しそうだね。",
+      "textJp": "いや～お疲れ、先生。相変わらず忙しそうだね。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/Momoka_R52_1_EventLobby_Login_1.ogg",
       "wikiBytes": 44509
      },
      {
       "name": "R52_1_EventShop_1",
       "file": "Momoka_R52_1_EventShop_1.ogg",
-      "textJp": "だははー、残念だけど、私の持ち場はここだからさ。連れて行きたい気持ちは分かるけどねー、うふー。",
+      "textJp": "あははっ。残念だけど、私の持ち場はここだからさ。連れていきたい気持ちは分かるけどね。ふふ。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4c/Momoka_R52_1_EventShop_1.ogg",
       "wikiBytes": 74863
      },
@@ -1249,44 +1650,219 @@
      {
       "name": "R52_1_EventShop_Buy_3",
       "file": "Momoka_R52_1_EventShop_Buy_3.ogg",
-      "textJp": "お、いいねえ。先生、見る目あるじゃん。",
+      "textJp": "おっ、いいね～。先生、見る目あるじゃん。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Momoka_R52_1_EventShop_Buy_3.ogg",
       "wikiBytes": 36655
      },
      {
       "name": "R52_1_EventShop_Buy_4",
       "file": "Momoka_R52_1_EventShop_Buy_4.ogg",
-      "textJp": "ほー、それにするんだ。",
+      "textJp": "ほ～、それにするんだ。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Momoka_R52_1_EventShop_Buy_4.ogg",
       "wikiBytes": 22102
      },
      {
       "name": "R52_1_EventShop_Login_1",
       "file": "Momoka_R52_1_EventShop_Login_1.ogg",
-      "textJp": "さすがの私もサボれなくてさー。ま、こんなときくらい頑張るよ。",
+      "textJp": "流石の私もサボれなくてさ。ま、こんな時くらい頑張るよ。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/72/Momoka_R52_1_EventShop_Login_1.ogg",
       "wikiBytes": 49213
      },
      {
       "name": "R52_1_WorldRaid_1",
       "file": "Momoka_R52_1_WorldRaid_1.ogg",
-      "textJp": "ここが虚妄のサンクトゥム最後の戦いだよ。ほら先生、頑張って。",
+      "textJp": "ここが、虚妄のサンクトゥム最後の戦いだよ。ほら先生、頑張って！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/dc/Momoka_R52_1_WorldRaid_1.ogg",
       "wikiBytes": 47888
      },
      {
       "name": "R52_1_WorldRaid_2",
       "file": "Momoka_R52_1_WorldRaid_2.ogg",
-      "textJp": "ま、先生ならやってくれると思ってたよ。",
+      "textJp": "まっ、先生ならやってくれると思ってたよ。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4b/Momoka_R52_1_WorldRaid_2.ogg",
       "wikiBytes": 29195
      },
      {
       "name": "R52_1_WorldRaid_3",
       "file": "Momoka_R52_1_WorldRaid_3.ogg",
-      "textJp": "さすがに予想外だったなぁ。この戦い、避けられそうにないね。頑張れ、先生！",
+      "textJp": "流石に予想外だったなぁ……この戦い、避けられそうにないね。頑張れ、先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/58/Momoka_R52_1_WorldRaid_3.ogg",
       "wikiBytes": 66893
+     },
+     {
+      "name": "R53_1_EventShop_1",
+      "file": "np0098_r53_1_eventshop_1.ogg",
+      "textJp": "考えてみるとすごいよね～。 こんなとこまで来ちゃうなんて、思ってもみなかったよ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_2",
+      "file": "np0098_r53_1_eventshop_2.ogg",
+      "textJp": "あははっ。地上に降りるまで怪我しないでよね、先生。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Buy_1",
+      "file": "np0098_r53_1_eventshop_buy_1.ogg",
+      "textJp": "お、いいの選んだね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Buy_2",
+      "file": "np0098_r53_1_eventshop_buy_2.ogg",
+      "textJp": "はい、これ。頑張ってね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Buy_3",
+      "file": "np0098_r53_1_eventshop_buy_3.ogg",
+      "textJp": "おー、なるほど。 それにしたんだ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Buy_4",
+      "file": "np0098_r53_1_eventshop_buy_4.ogg",
+      "textJp": "そうこなくっちゃね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Login_1",
+      "file": "np0098_r53_1_eventshop_login_1.ogg",
+      "textJp": "ん、補給物資がいるの？",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventShop_Login_2",
+      "file": "np0098_r53_1_eventshop_login_2.ogg",
+      "textJp": "必要なものがあったら言ってね。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileClear_1",
+      "file": "np0098_r53_1_tileclear_1.ogg",
+      "textJp": "分析、分析～。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_1",
+      "file": "np0098_r53_1_tileerosion_1.ogg",
+      "textJp": "浸食濃度が急上昇してるかも？気をつけてね、先生。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_2",
+      "file": "np0098_r53_1_tileerosion_2.ogg",
+      "textJp": "浸食濃度が安定したね、お疲れ～。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_1",
+      "file": "np0098_r53_1_tileoccupy_1.ogg",
+      "textJp": "占領完了っと。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_2",
+      "file": "np0098_r53_1_tileoccupy_2.ogg",
+      "textJp": "おっ、なんか重要そうじゃない？",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileReward",
+      "file": "np0098_r53_1_tilereward.ogg",
+      "textJp": "分析結果が出たね。それじゃ、リソースを確保しよっか。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_Tileupgrade_1",
+      "file": "np0098_r53_1_tileupgrade_1.ogg",
+      "textJp": "掌握レベルを上げるの？りょうか～い。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_2_EventLocation_Act_1",
+      "file": "Momoka_r53_2_eventlocation_act_1.ogg",
+      "textJp": "おお～、アユム先輩にこんな特技があったとは。ちょっと転ばないか心配だけど……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5a/Momoka_r53_2_eventlocation_act_1.ogg",
+      "wikiBytes": 60226
+     },
+     {
+      "name": "R53_2_EventLocation_Act_2",
+      "file": "Momoka_r53_2_eventlocation_act_2.ogg",
+      "textJp": "やっぱ、明太子味のお菓子はいつ食べても美味しいな～（パリッ）。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Momoka_r53_2_eventlocation_act_2.ogg",
+      "wikiBytes": 72642
+     },
+     {
+      "name": "R53_2_EventShop_1",
+      "file": "Momoka_r53_2_eventshop_1.ogg",
+      "textJp": "はぁ。都市の復旧なんてめんど… D.U.の建物が全部お菓子だったらいいのに。 そしたらいつでも明太子味が…！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/82/Momoka_r53_2_eventshop_1.ogg",
+      "wikiBytes": 96914
+     },
+     {
+      "name": "R53_2_EventShop_2",
+      "file": "Momoka_r53_2_eventshop_2.ogg",
+      "textJp": "こんなに忙しいのは生まれて初めてだよ…。 でもまぁ、世話になったわけだし、 たまには身体を動かすのも悪くないからね。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Momoka_r53_2_eventshop_2.ogg",
+      "wikiBytes": 83156
+     },
+     {
+      "name": "R53_2_EventShop_Buy_1",
+      "file": "Momoka_r53_2_eventshop_buy_1.ogg",
+      "textJp": "それが必要なの？ いいよ～。好きに持ってって。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/90/Momoka_r53_2_eventshop_buy_1.ogg",
+      "wikiBytes": 34216
+     },
+     {
+      "name": "R53_2_EventShop_Buy_2",
+      "file": "Momoka_r53_2_eventshop_buy_2.ogg",
+      "textJp": "それ、私も気になってたんだよね～",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/16/Momoka_r53_2_eventshop_buy_2.ogg",
+      "wikiBytes": 27790
+     },
+     {
+      "name": "R53_2_EventShop_Buy_3",
+      "file": "Momoka_r53_2_eventshop_buy_3.ogg",
+      "textJp": "はいはい、持ってっていいよ。またどうぞ～。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/79/Momoka_r53_2_eventshop_buy_3.ogg",
+      "wikiBytes": 33822
+     },
+     {
+      "name": "R53_2_EventShop_Buy_4",
+      "file": "Momoka_r53_2_eventshop_buy_4.ogg",
+      "textJp": "必要なものがあったら、自分で交換してって～。 あ、帳簿もちゃんと書いといてよ。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/bc/Momoka_r53_2_eventshop_buy_4.ogg",
+      "wikiBytes": 56153
+     },
+     {
+      "name": "R53_2_EventShop_Login_1",
+      "file": "Momoka_r53_2_eventshop_login_1.ogg",
+      "textJp": "あ、先生。いらっしゃい。 残った資材、回収するよ〜",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/25/Momoka_r53_2_eventshop_login_1.ogg",
+      "wikiBytes": 43584
+     },
+     {
+      "name": "R53_2_EventShop_Login_2",
+      "file": "Momoka_r53_2_eventshop_login_2.ogg",
+      "textJp": "(パリッ)もぐもぐ…。 ん、先生じゃん。 ふふっ、もしかして先生もサボり？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/78/Momoka_r53_2_eventshop_login_2.ogg",
+      "wikiBytes": 83498
      },
      {
       "name": "WeekDungeon_In_1",
@@ -1298,7 +1874,7 @@
      {
       "name": "WeekDungeon_In_2",
       "file": "Momoka_WeekDungeon_In_2.ogg",
-      "textJp": "ふふん、待ってたよ。",
+      "textJp": "ふふ、待ってたよ。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/da/Momoka_WeekDungeon_In_2.ogg",
       "wikiBytes": 20793
      },
@@ -1319,21 +1895,21 @@
      {
       "name": "WeekDungeon_Talk_3",
       "file": "Momoka_WeekDungeon_Talk_3.ogg",
-      "textJp": "つ…角は触らないで！敏感なところなんだから！",
+      "textJp": "つ、角は触らないで…！敏感なところなんだから！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c1/Momoka_WeekDungeon_Talk_3.ogg",
       "wikiBytes": 34885
      },
      {
       "name": "WeekDungeon_Talk_4",
       "file": "Momoka_WeekDungeon_Talk_4.ogg",
-      "textJp": "凛先輩とあなたは、とても忙しそうね。",
+      "textJp": "リン先輩とあなたは…とても忙しそうね。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/de/Momoka_WeekDungeon_Talk_4.ogg",
       "wikiBytes": 34055
      },
      {
       "name": "WeekDungeon_Talk_5",
       "file": "Momoka_WeekDungeon_Talk_5.ogg",
-      "textJp": "何よ、今「チビのくせに」とか思ったでしょ。",
+      "textJp": "何よ、今チビのくせに…とか思ったでしょ？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e6/Momoka_WeekDungeon_Talk_5.ogg",
       "wikiBytes": 39649
      },
@@ -1347,7 +1923,7 @@
      {
       "name": "WeekDungeon_Talk_7",
       "file": "Momoka_WeekDungeon_Talk_7.ogg",
-      "textJp": "あはははははは！生徒のためなら何でもするなんて、あなたも相当バカみたいね。",
+      "textJp": "あははは！生徒のためなら何でもするなんて、あなたも相当バカみたいね。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/db/Momoka_WeekDungeon_Talk_7.ogg",
       "wikiBytes": 63569
      }
@@ -1537,28 +2113,28 @@
      {
       "name": "R52_1_EventLobby_2",
       "file": "Rin_R52_1_EventLobby_2.ogg",
-      "textJp": "虚妄のサンクチュムで収集した敵のデータは、引き続き分析を行っております。",
+      "textJp": "虚妄のサンクトゥムで収集した敵のデータは、引き続き分析を行っております。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7d/Rin_R52_1_EventLobby_2.ogg",
       "wikiBytes": 43279
      },
      {
       "name": "R52_1_EventLobby_3",
       "file": "Rin_R52_1_EventLobby_3.ogg",
-      "textJp": "虚妄のサンクチュムの破壊を急がなければ、学園都市の未来は。",
+      "textJp": "虚妄のサンクトゥムの破壊を急がなければ、学園都市の未来は……。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cb/Rin_R52_1_EventLobby_3.ogg",
       "wikiBytes": 35680
      },
      {
       "name": "R52_1_EventLobby_4",
       "file": "Rin_R52_1_EventLobby_4.ogg",
-      "textJp": "これは、キヴォトス全域に降りかかった災禍。虚妄のサンクトゥム攻略戦には、シャーレの力が必要です。",
+      "textJp": "これはキヴォトス全域に降りかかった災禍……。虚妄のサンクトゥム攻略戦には、シャーレの力が必要です。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Rin_R52_1_EventLobby_4.ogg",
       "wikiBytes": 63807
      },
      {
       "name": "R52_1_EventLobby_5",
       "file": "Rin_R52_1_EventLobby_5.ogg",
-      "textJp": "時間に余裕はありませんが、落ち着いて一つ一つ解決していきましょう。",
+      "textJp": "時間に余裕はありませんが……。落ち着いて、 一つひとつ解決していきましょう。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/be/Rin_R52_1_EventLobby_5.ogg",
       "wikiBytes": 43898
      },
@@ -1593,21 +2169,154 @@
      {
       "name": "R52_1_WorldRaid_3",
       "file": "Rin_R52_1_WorldRaid_3.ogg",
-      "textJp": "これで一箇所、攻略が完了しました。",
+      "textJp": "これで一か所、攻略が完了しました。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c7/Rin_R52_1_WorldRaid_3.ogg",
       "wikiBytes": 23148
      },
      {
       "name": "R52_1_WorldRaid_4",
       "file": "Rin_R52_1_WorldRaid_4.ogg",
-      "textJp": "全ての虚妄のサンクチュムを攻略しました。先生、お疲れ様でした。",
+      "textJp": "全ての虚妄のサンクトゥムを攻略しました。先生、お疲れ様でした。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/85/Rin_R52_1_WorldRaid_4.ogg",
       "wikiBytes": 42392
      },
      {
+      "name": "R53_1_EventLobby_1",
+      "file": "np0097_r53_1_eventlobby_1.ogg",
+      "textJp": "この格好、ですか？ …は、はい。ありがとうございます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLobby_2",
+      "file": "np0097_r53_1_eventlobby_2.ogg",
+      "textJp": "疲れていないといえば嘘になりますが… 大丈夫です。任務には支障をきたしませんので。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLobby_3",
+      "file": "np0097_r53_1_eventlobby_3.ogg",
+      "textJp": "この規模のオーパーツを占領するのは、決して簡単ではありませんが…。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLobby_4",
+      "file": "np0097_r53_1_eventlobby_4.ogg",
+      "textJp": "キヴォトスの未来のため、 この任務は必ず成功させなければなりません。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLogin_1",
+      "file": "np0097_r53_1_eventlogin_1.ogg",
+      "textJp": "先生、ウトナピシュティムブリッジは現在待機中です。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLogin_2",
+      "file": "np0097_r53_1_eventlogin_2.ogg",
+      "textJp": "アトラ・ハシースの箱舟占領戦、進行中です。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLogin_Season_1",
+      "file": "np0097_r53_1_eventlogin_season_1.ogg",
+      "textJp": "こうしている今も、時間は刻一刻と過ぎていきます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_EventLogin_Season_2",
+      "file": "np0097_r53_1_eventlogin_season_2.ogg",
+      "textJp": "残された時間はあと僅かです。 迅速に任務を遂行しましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileClear_1",
+      "file": "np0097_r53_1_tileclear_1.ogg",
+      "textJp": "分析を進めます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_1",
+      "file": "np0097_r53_1_tileerosion_1.ogg",
+      "textJp": "特定の座標で浸食濃度が上昇しました！ご注意ください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileErosion_2",
+      "file": "np0097_r53_1_tileerosion_2.ogg",
+      "textJp": "浸食濃度が正常値に戻りました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_1",
+      "file": "np0097_r53_1_tileoccupy_1.ogg",
+      "textJp": "この拠点を占領します。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_2",
+      "file": "np0097_r53_1_tileoccupy_2.ogg",
+      "textJp": "恐らく重要な拠点かと。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileOccupy_3",
+      "file": "np0097_r53_1_tileoccupy_3.ogg",
+      "textJp": "現時点をもって、当該地区の全拠点を占領しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileReward",
+      "file": "np0097_r53_1_tilereward.ogg",
+      "textJp": "リソースを確保しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_TileUpgrade_1",
+      "file": "np0097_r53_1_tileupgrade_1.ogg",
+      "textJp": "こちらの掌握レベルを上げます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_ZoneOpen_1",
+      "file": "np0097_r53_1_zoneopen_1.ogg",
+      "textJp": "アトラ・ハシースの箱舟占領戦、開始します。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_ZoneOpen_2",
+      "file": "np0097_r53_1_zoneopen_2.ogg",
+      "textJp": "次の地区へのルートを確保しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_1_ZoneOpen_3",
+      "file": "np0097_r53_1_zoneopen_3.ogg",
+      "textJp": "最終地区へのルートを確保しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
       "name": "R53_2_EventLobby_1",
       "file": "Rin_R53_2_EventLobby_1.ogg",
-      "textJp": "お呼びですか、先生。それで、ご用件は？",
+      "textJp": "お呼びですか、先生？それで、ご用件は…？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/91/Rin_R53_2_EventLobby_1.ogg",
       "wikiBytes": 31797
      },
@@ -1621,21 +2330,21 @@
      {
       "name": "R53_2_EventLobby_3_1",
       "file": "Rin_R53_2_EventLobby_3_1.ogg",
-      "textJp": "そのご様子ですと、体調は問題なさそうですね。",
+      "textJp": "…そのご様子ですと、体調は問題なさそうですね。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a8/Rin_R53_2_EventLobby_3_1.ogg",
       "wikiBytes": 31365
      },
      {
       "name": "R53_2_EventLobby_3_2",
       "file": "Rin_R53_2_EventLobby_3_2.ogg",
-      "textJp": "安心…しました。",
+      "textJp": "…安心、しました。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Rin_R53_2_EventLobby_3_2.ogg",
       "wikiBytes": 15890
      },
      {
       "name": "R53_2_EventLobby_4",
       "file": "Rin_R53_2_EventLobby_4.ogg",
-      "textJp": "崩れた建物は立て直すことができますが、失った健康は取り戻せません。決してご無理はなさらずに。",
+      "textJp": "崩れた建物は建て直すことができますが、失った健康は取り戻せません。決して、ご無理はなさらずに。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/cc/Rin_R53_2_EventLobby_4.ogg",
       "wikiBytes": 63716
      },
@@ -1649,35 +2358,35 @@
      {
       "name": "R53_2_EventLocation_Act_2",
       "file": "Rin_R53_2_EventLocation_Act_2.ogg",
-      "textJp": "歩夢？いえ、調停室長。この地域の復旧状況を報告してください。",
+      "textJp": "アユム、あっ……いえ、調停室長。この地域の復旧状況を報告してください。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8b/Rin_R53_2_EventLocation_Act_2.ogg",
       "wikiBytes": 53087
      },
      {
       "name": "R53_2_EventLocation_Act_3",
       "file": "Rin_R53_2_EventLocation_Act_3.ogg",
-      "textJp": "桃か。",
+      "textJp": "…………モモカ？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8f/Rin_R53_2_EventLocation_Act_3.ogg",
       "wikiBytes": 9029
      },
      {
       "name": "R53_2_EventLogin_1",
       "file": "Rin_R53_2_EventLogin_1.ogg",
-      "textJp": "こんにちは、先生。こちらでDUシラトリクの復旧作業を行っております。",
+      "textJp": "こんにちは、先生。こちらでD.U.シラトリ区の復旧作業を行っております。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/ba/Rin_R53_2_EventLogin_1.ogg",
       "wikiBytes": 42293
      },
      {
       "name": "R53_2_EventLogin_2",
       "file": "Rin_R53_2_EventLogin_2.ogg",
-      "textJp": "ここがDU白鳥区です。どこも状況は似たようなものですが、こちらの区も復旧を急がなければいけませんね。",
+      "textJp": "ここがD.U.シラトリ区です。どこも状況は似たようなものですが、こちらの区も復旧を急がなければいけませんね。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/ea/Rin_R53_2_EventLogin_2.ogg",
       "wikiBytes": 69539
      },
      {
       "name": "R53_2_EventLogin_Season_1",
       "file": "Rin_R53_2_EventLogin_Season_1.ogg",
-      "textJp": "復旧は順調に進んでいますね。この調子でしたら、じきに元の街並みを取り戻せるでしょう。",
+      "textJp": "復旧は順調ですね。この調子でしたら、じきに元の町並みを取り戻せるでしょう。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/86/Rin_R53_2_EventLogin_Season_1.ogg",
       "wikiBytes": 56108
      },
@@ -1691,21 +2400,70 @@
      {
       "name": "R53_2_EventLogin_Season_End",
       "file": "Rin_R53_2_EventLogin_Season_End.ogg",
-      "textJp": "白鳥区の復旧作業は完了いたしました。よろしければご一緒に現場を確認しませんか？",
+      "textJp": "シラトリ区の復旧作業は完了いたしました。よろしければ、ご一緒に現場を確認しませんか？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/af/Rin_R53_2_EventLogin_Season_End.ogg",
       "wikiBytes": 52370
      },
      {
+      "name": "R53_MainScenario_Battle_3",
+      "file": "np0097_r53_mainscenario_battle_3.ogg",
+      "textJp": "ウトナピシュティムの主砲、目標に照準を定めました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_4",
+      "file": "np0097_r53_mainscenario_battle_4.ogg",
+      "textJp": "そう長くは保ちそうにありません。チャンスは一度きりです......！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_6",
+      "file": "np0097_r53_mainscenario_battle_6.ogg",
+      "textJp": "発射！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_10",
+      "file": "np0097_r53_mainscenario_battle_10.ogg",
+      "textJp": "アトラ・ハシースの方舟の崩壊に向かっています！先生、生徒を地上へ避難させてください！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_14",
+      "file": "np0097_r53_mainscenario_battle_14.ogg",
+      "textJp": "すべての生徒が無事に避難したことを確認しました！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_15",
+      "file": "np0097_r53_mainscenario_battle_15.ogg",
+      "textJp": "先生、急いで避難してください！そこはもう崩れます！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R53_MainScenario_Battle_16",
+      "file": "np0097_r53_mainscenario_battle_16.ogg",
+      "textJp": "私も避難します。先生、地上でお会いしましょう！",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
       "name": "RaidLobby_In_1",
       "file": "Rin_RaidLobby_In_1.ogg",
-      "textJp": "お待ちしておりました、先生。",
+      "textJp": "お待ちしておりました。先生。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/04/Rin_RaidLobby_In_1.ogg",
       "wikiBytes": 19061
      },
      {
       "name": "RaidLobby_In_2",
       "file": "Rin_RaidLobby_In_2.ogg",
-      "textJp": "キヴォトスで行われる様々な事件の数々をシャーレに担当してほしいのです。",
+      "textJp": "キヴォトスで行われる様々な事件の数々を、「シャーレ」に担当してほしいのです。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Rin_RaidLobby_In_2.ogg",
       "wikiBytes": 45662
      },
@@ -1726,7 +2484,7 @@
      {
       "name": "RaidLobby_Talk_3",
       "file": "Rin_RaidLobby_Talk_3.ogg",
-      "textJp": "仕方ありません。今手が空いているのはシャーレだけですから。",
+      "textJp": "仕方ありません。今手が空いているのは「シャーレ」だけですから。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c2/Rin_RaidLobby_Talk_3.ogg",
       "wikiBytes": 36820
      },
@@ -1740,7 +2498,7 @@
      {
       "name": "RaidLobby_Talk_5",
       "file": "Rin_RaidLobby_Talk_5.ogg",
-      "textJp": "お疲れ様です。",
+      "textJp": "……。お疲れ様です。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a6/Rin_RaidLobby_Talk_5.ogg",
       "wikiBytes": 20564
      },

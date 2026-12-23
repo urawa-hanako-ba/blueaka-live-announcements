@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-21T17:44:42+09:00",
- "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
+ "generatedAt": "2026-12-23T23:23:45+09:00",
+ "catalogHash": "r99_avtjge578dl8bhnacer3",
  "source": {
-  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Catalog/MediaCatalog.bytes",
-  "catalogBytes": 707446,
-  "catalogLastModified": "Tue, 15 Dec 2026 02:15:26 GMT",
+  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Catalog/MediaCatalog.bytes",
+  "catalogBytes": 710511,
+  "catalogLastModified": "Wed, 23 Dec 2026 11:33:41 GMT",
   "titles": "https://bluearchive.wiki/wiki/Music"
  },
  "summary": {
-  "files": 414,
-  "mainTracks": 348,
+  "files": 415,
+  "mainTracks": 349,
   "variants": 66,
   "themeVariants": 49,
   "variantsOnly": 17,
-  "tracksListed": 353,
-  "wikiTracks": 349,
-  "totalBytes": 463529221,
+  "tracksListed": 354,
+  "wikiTracks": 350,
+  "totalBytes": 464821697,
   "headFailures": 0,
-  "unresolvedTitles": 67,
+  "unresolvedTitles": 68,
   "wikiWithoutMainFile": [
    154
   ],
@@ -88,7 +88,8 @@
    373,
    377,
    378,
-   379
+   379,
+   388
   ]
  },
  "tracks": [
@@ -98,7 +99,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_01.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_01.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_01.ogg",
    "bytes": 1283368,
    "variants": []
   },
@@ -108,7 +109,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_02.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_02.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_02.ogg",
    "bytes": 1319535,
    "variants": []
   },
@@ -118,7 +119,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_03.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_03.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_03.ogg",
    "bytes": 1515183,
    "variants": []
   },
@@ -128,7 +129,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_04.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_04.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_04.ogg",
    "bytes": 1488741,
    "variants": []
   },
@@ -138,7 +139,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_05.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_05.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_05.ogg",
    "bytes": 1042870,
    "variants": []
   },
@@ -148,7 +149,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_06.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_06.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_06.ogg",
    "bytes": 1367003,
    "variants": []
   },
@@ -158,7 +159,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_07.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_07.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_07.ogg",
    "bytes": 1244964,
    "variants": []
   },
@@ -168,7 +169,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_08.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_08.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_08.ogg",
    "bytes": 1486343,
    "variants": []
   },
@@ -178,7 +179,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_09.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_09.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_09.ogg",
    "bytes": 1336691,
    "variants": []
   },
@@ -188,7 +189,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_10.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_10.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_10.ogg",
    "bytes": 1218038,
    "variants": []
   },
@@ -198,7 +199,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_11.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_11.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_11.ogg",
    "bytes": 1201608,
    "variants": []
   },
@@ -208,7 +209,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_12.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_12.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_12.ogg",
    "bytes": 1216771,
    "variants": []
   },
@@ -218,7 +219,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_13.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_13.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_13.ogg",
    "bytes": 1206812,
    "variants": []
   },
@@ -228,7 +229,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_14.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_14.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_14.ogg",
    "bytes": 1189894,
    "variants": []
   },
@@ -238,7 +239,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_15.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_15.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_15.ogg",
    "bytes": 1389157,
    "variants": []
   },
@@ -248,7 +249,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_16.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_16.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_16.ogg",
    "bytes": 1176640,
    "variants": []
   },
@@ -258,7 +259,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_17.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_17.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_17.ogg",
    "bytes": 1407888,
    "variants": []
   },
@@ -268,7 +269,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_18.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_18.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_18.ogg",
    "bytes": 1304437,
    "variants": []
   },
@@ -278,7 +279,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_19.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_19.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_19.ogg",
    "bytes": 1216657,
    "variants": []
   },
@@ -288,7 +289,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_20.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_20.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_20.ogg",
    "bytes": 1224095,
    "variants": []
   },
@@ -298,13 +299,13 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_21.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_21.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_21.ogg",
    "bytes": 887171,
    "variants": [
     {
      "kind": "Blank",
      "file": "Theme_21_Blank.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_21_Blank.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_21_Blank.ogg",
      "bytes": 328938
     }
    ]
@@ -315,7 +316,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_22.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_22.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_22.ogg",
    "bytes": 1234991,
    "variants": []
   },
@@ -325,7 +326,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_23.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_23.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_23.ogg",
    "bytes": 715640,
    "variants": []
   },
@@ -335,31 +336,31 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_24.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_24.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_24.ogg",
    "bytes": 1495572,
    "variants": [
     {
      "kind": "8bit",
      "file": "Theme_24_8bit.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_24_8bit.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_24_8bit.ogg",
      "bytes": 1317178
     },
     {
      "kind": "Chorus",
      "file": "Theme_24_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_24_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_24_Chorus.ogg",
      "bytes": 634912
     },
     {
      "kind": "Intro",
      "file": "Theme_24_Intro.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_24_Intro.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_24_Intro.ogg",
      "bytes": 243457
     },
     {
      "kind": "Verse",
      "file": "Theme_24_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_24_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_24_Verse.ogg",
      "bytes": 618780
     }
    ]
@@ -370,7 +371,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_25.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_25.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_25.ogg",
    "bytes": 1351811,
    "variants": []
   },
@@ -380,7 +381,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_26.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_26.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_26.ogg",
    "bytes": 1389615,
    "variants": []
   },
@@ -390,7 +391,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_27.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_27.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_27.ogg",
    "bytes": 927469,
    "variants": []
   },
@@ -400,7 +401,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_28.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_28.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_28.ogg",
    "bytes": 1213157,
    "variants": []
   },
@@ -410,7 +411,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_29.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_29.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_29.ogg",
    "bytes": 1209990,
    "variants": []
   },
@@ -420,7 +421,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_30.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_30.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_30.ogg",
    "bytes": 1188409,
    "variants": []
   },
@@ -430,7 +431,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_31.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_31.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_31.ogg",
    "bytes": 1056048,
    "variants": []
   },
@@ -440,7 +441,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_32.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_32.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_32.ogg",
    "bytes": 1125005,
    "variants": []
   },
@@ -450,7 +451,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_33.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_33.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_33.ogg",
    "bytes": 1006490,
    "variants": []
   },
@@ -460,13 +461,13 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_34.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_34.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_34.ogg",
    "bytes": 1026459,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_34_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_34_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_34_Short.ogg",
      "bytes": 256818
     }
    ]
@@ -477,7 +478,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_35.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_35.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_35.ogg",
    "bytes": 1107492,
    "variants": []
   },
@@ -487,7 +488,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_36.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_36.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_36.ogg",
    "bytes": 1039849,
    "variants": []
   },
@@ -497,7 +498,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_37.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_37.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_37.ogg",
    "bytes": 1099223,
    "variants": []
   },
@@ -507,7 +508,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_38.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_38.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_38.ogg",
    "bytes": 1447941,
    "variants": []
   },
@@ -517,7 +518,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_39.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_39.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_39.ogg",
    "bytes": 1316504,
    "variants": []
   },
@@ -527,7 +528,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_40.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_40.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_40.ogg",
    "bytes": 1534191,
    "variants": []
   },
@@ -537,7 +538,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_41.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_41.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_41.ogg",
    "bytes": 1167254,
    "variants": []
   },
@@ -547,19 +548,19 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_42.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_42.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_42.ogg",
    "bytes": 1251229,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_42_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_42_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_42_Short.ogg",
      "bytes": 756575
     },
     {
      "kind": "Title",
      "file": "Theme_42_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_42_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_42_Title.ogg",
      "bytes": 876281
     }
    ]
@@ -570,7 +571,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_43.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_43.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_43.ogg",
    "bytes": 1176672,
    "variants": []
   },
@@ -580,7 +581,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_44.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_44.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_44.ogg",
    "bytes": 1036286,
    "variants": []
   },
@@ -590,7 +591,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_45.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_45.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_45.ogg",
    "bytes": 1114466,
    "variants": []
   },
@@ -600,7 +601,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_46.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_46.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_46.ogg",
    "bytes": 1062807,
    "variants": []
   },
@@ -610,7 +611,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_47.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_47.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_47.ogg",
    "bytes": 1666682,
    "variants": []
   },
@@ -620,25 +621,25 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_48.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_48.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_48.ogg",
    "bytes": 1353462,
    "variants": [
     {
      "kind": "Chorus",
      "file": "Theme_48_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_48_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_48_Chorus.ogg",
      "bytes": 426361
     },
     {
      "kind": "Intro",
      "file": "Theme_48_Intro.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_48_Intro.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_48_Intro.ogg",
      "bytes": 481942
     },
     {
      "kind": "Verse",
      "file": "Theme_48_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_48_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_48_Verse.ogg",
      "bytes": 449648
     }
    ]
@@ -649,7 +650,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_49.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_49.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_49.ogg",
    "bytes": 1313522,
    "variants": []
   },
@@ -659,7 +660,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_50.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_50.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_50.ogg",
    "bytes": 1131017,
    "variants": []
   },
@@ -669,7 +670,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_51.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_51.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_51.ogg",
    "bytes": 1199341,
    "variants": []
   },
@@ -679,7 +680,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_52.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_52.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_52.ogg",
    "bytes": 1475595,
    "variants": []
   },
@@ -689,7 +690,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_53.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_53.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_53.ogg",
    "bytes": 1235887,
    "variants": []
   },
@@ -699,7 +700,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_54.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_54.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_54.ogg",
    "bytes": 1231884,
    "variants": []
   },
@@ -709,7 +710,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_55.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_55.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_55.ogg",
    "bytes": 810270,
    "variants": []
   },
@@ -719,7 +720,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_56.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_56.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_56.ogg",
    "bytes": 1165389,
    "variants": []
   },
@@ -729,7 +730,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_57.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_57.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_57.ogg",
    "bytes": 1105452,
    "variants": []
   },
@@ -739,7 +740,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_58.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_58.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_58.ogg",
    "bytes": 1224255,
    "variants": []
   },
@@ -749,19 +750,19 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_59.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_59.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_59.ogg",
    "bytes": 1368925,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_59_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_59_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_59_Short.ogg",
      "bytes": 801448
     },
     {
      "kind": "Title",
      "file": "Theme_59_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_59_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_59_Title.ogg",
      "bytes": 874749
     }
    ]
@@ -772,7 +773,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_60.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_60.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_60.ogg",
    "bytes": 1249693,
    "variants": []
   },
@@ -782,7 +783,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_61.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_61.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_61.ogg",
    "bytes": 1520967,
    "variants": []
   },
@@ -792,7 +793,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_62.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_62.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_62.ogg",
    "bytes": 1438759,
    "variants": []
   },
@@ -802,7 +803,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_63.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_63.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_63.ogg",
    "bytes": 1392240,
    "variants": []
   },
@@ -812,7 +813,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_64.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_64.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_64.ogg",
    "bytes": 1115167,
    "variants": []
   },
@@ -822,7 +823,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_65.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_65.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_65.ogg",
    "bytes": 1134806,
    "variants": []
   },
@@ -832,7 +833,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_66.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_66.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_66.ogg",
    "bytes": 1107014,
    "variants": []
   },
@@ -842,7 +843,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_67.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_67.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_67.ogg",
    "bytes": 922549,
    "variants": []
   },
@@ -852,7 +853,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_68.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_68.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_68.ogg",
    "bytes": 1345344,
    "variants": []
   },
@@ -862,7 +863,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_69.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_69.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_69.ogg",
    "bytes": 1444564,
    "variants": []
   },
@@ -872,7 +873,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_70.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_70.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_70.ogg",
    "bytes": 1095977,
    "variants": []
   },
@@ -882,7 +883,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_71.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_71.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_71.ogg",
    "bytes": 1111778,
    "variants": []
   },
@@ -892,13 +893,13 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_72.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_72.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_72.ogg",
    "bytes": 1212555,
    "variants": [
     {
      "kind": "8bit",
      "file": "Theme_72_8bit.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_72_8bit.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_72_8bit.ogg",
      "bytes": 1124895
     }
    ]
@@ -909,7 +910,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_73.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_73.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_73.ogg",
    "bytes": 1208571,
    "variants": []
   },
@@ -919,7 +920,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_74.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_74.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_74.ogg",
    "bytes": 1169517,
    "variants": []
   },
@@ -929,7 +930,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_75.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_75.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_75.ogg",
    "bytes": 1137656,
    "variants": []
   },
@@ -939,7 +940,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_76.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_76.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_76.ogg",
    "bytes": 1383272,
    "variants": []
   },
@@ -949,7 +950,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_77.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_77.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_77.ogg",
    "bytes": 1197102,
    "variants": []
   },
@@ -959,7 +960,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_78.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_78.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_78.ogg",
    "bytes": 1143066,
    "variants": []
   },
@@ -969,7 +970,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_79.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_79.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_79.ogg",
    "bytes": 1449285,
    "variants": []
   },
@@ -979,7 +980,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_80.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_80.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_80.ogg",
    "bytes": 1402853,
    "variants": []
   },
@@ -989,7 +990,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_81.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_81.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_81.ogg",
    "bytes": 1118757,
    "variants": []
   },
@@ -999,7 +1000,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_82.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_82.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_82.ogg",
    "bytes": 1630595,
    "variants": []
   },
@@ -1009,13 +1010,13 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_83.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_83.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_83.ogg",
    "bytes": 976506,
    "variants": [
     {
      "kind": "8bit",
      "file": "Theme_83_8bit.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_83_8bit.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_83_8bit.ogg",
      "bytes": 860476
     }
    ]
@@ -1026,7 +1027,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_84.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_84.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_84.ogg",
    "bytes": 1319428,
    "variants": []
   },
@@ -1036,25 +1037,25 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_85.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_85.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_85.ogg",
    "bytes": 1194133,
    "variants": [
     {
      "kind": "8bit",
      "file": "Theme_85_8bit.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_85_8bit.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_85_8bit.ogg",
      "bytes": 439040
     },
     {
      "kind": "Chorus",
      "file": "Theme_85_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_85_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_85_Chorus.ogg",
      "bytes": 507590
     },
     {
      "kind": "Verse",
      "file": "Theme_85_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_85_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_85_Verse.ogg",
      "bytes": 689900
     }
    ]
@@ -1065,7 +1066,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_86.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_86.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_86.ogg",
    "bytes": 1149258,
    "variants": []
   },
@@ -1075,7 +1076,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_87.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_87.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_87.ogg",
    "bytes": 1491388,
    "variants": []
   },
@@ -1085,7 +1086,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_88.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_88.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_88.ogg",
    "bytes": 1262901,
    "variants": []
   },
@@ -1095,7 +1096,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_89.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_89.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_89.ogg",
    "bytes": 1376995,
    "variants": []
   },
@@ -1105,7 +1106,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_91.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_91.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_91.ogg",
    "bytes": 963893,
    "variants": []
   },
@@ -1115,7 +1116,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_92.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_92.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_92.ogg",
    "bytes": 1237413,
    "variants": []
   },
@@ -1125,7 +1126,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_93.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_93.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_93.ogg",
    "bytes": 1222029,
    "variants": []
   },
@@ -1135,7 +1136,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_94.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_94.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_94.ogg",
    "bytes": 1212524,
    "variants": []
   },
@@ -1145,7 +1146,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_95.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_95.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_95.ogg",
    "bytes": 1103012,
    "variants": []
   },
@@ -1155,7 +1156,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_96.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_96.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_96.ogg",
    "bytes": 1127497,
    "variants": []
   },
@@ -1165,7 +1166,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_97.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_97.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_97.ogg",
    "bytes": 982333,
    "variants": []
   },
@@ -1175,7 +1176,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_98.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_98.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_98.ogg",
    "bytes": 1164068,
    "variants": []
   },
@@ -1185,7 +1186,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_99.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_99.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_99.ogg",
    "bytes": 1103972,
    "variants": []
   },
@@ -1195,7 +1196,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_100.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_100.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_100.ogg",
    "bytes": 1267536,
    "variants": []
   },
@@ -1205,7 +1206,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_101.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_101.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_101.ogg",
    "bytes": 1227747,
    "variants": []
   },
@@ -1215,7 +1216,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_102.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_102.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_102.ogg",
    "bytes": 939402,
    "variants": []
   },
@@ -1225,7 +1226,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_103.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_103.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_103.ogg",
    "bytes": 1042264,
    "variants": []
   },
@@ -1235,7 +1236,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_104.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_104.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_104.ogg",
    "bytes": 1111735,
    "variants": []
   },
@@ -1245,7 +1246,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_105.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_105.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_105.ogg",
    "bytes": 1286136,
    "variants": []
   },
@@ -1255,7 +1256,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_106.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_106.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_106.ogg",
    "bytes": 1018136,
    "variants": []
   },
@@ -1265,7 +1266,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_107.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_107.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_107.ogg",
    "bytes": 1183072,
    "variants": []
   },
@@ -1275,7 +1276,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_108.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_108.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_108.ogg",
    "bytes": 1114496,
    "variants": []
   },
@@ -1285,7 +1286,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_109.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_109.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_109.ogg",
    "bytes": 1367856,
    "variants": []
   },
@@ -1295,7 +1296,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_110.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_110.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_110.ogg",
    "bytes": 1112524,
    "variants": []
   },
@@ -1305,7 +1306,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_113.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_113.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_113.ogg",
    "bytes": 1263652,
    "variants": []
   },
@@ -1315,13 +1316,13 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_114.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_114.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_114.ogg",
    "bytes": 1240342,
    "variants": [
     {
      "kind": "8bit",
      "file": "Theme_114_8bit.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_114_8bit.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_114_8bit.ogg",
      "bytes": 1071298
     }
    ]
@@ -1332,7 +1333,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_115.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_115.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_115.ogg",
    "bytes": 1190500,
    "variants": []
   },
@@ -1342,7 +1343,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_116.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_116.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_116.ogg",
    "bytes": 1207348,
    "variants": []
   },
@@ -1352,7 +1353,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_117.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_117.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_117.ogg",
    "bytes": 1248702,
    "variants": []
   },
@@ -1362,7 +1363,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_118.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_118.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_118.ogg",
    "bytes": 1253480,
    "variants": []
   },
@@ -1372,7 +1373,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_119.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_119.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_119.ogg",
    "bytes": 618039,
    "variants": []
   },
@@ -1382,7 +1383,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_120.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_120.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_120.ogg",
    "bytes": 1184622,
    "variants": []
   },
@@ -1392,7 +1393,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_121.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_121.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_121.ogg",
    "bytes": 1264921,
    "variants": []
   },
@@ -1402,7 +1403,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_122.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_122.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_122.ogg",
    "bytes": 1106814,
    "variants": []
   },
@@ -1412,7 +1413,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_123.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_123.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_123.ogg",
    "bytes": 1331945,
    "variants": []
   },
@@ -1422,7 +1423,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_124.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_124.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_124.ogg",
    "bytes": 1210883,
    "variants": []
   },
@@ -1432,13 +1433,13 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_125.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_125.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_125.ogg",
    "bytes": 606275,
    "variants": [
     {
      "kind": "Blank",
      "file": "Theme_125_Blank.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_125_Blank.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_125_Blank.ogg",
      "bytes": 227834
     }
    ]
@@ -1449,7 +1450,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_127.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_127.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_127.ogg",
    "bytes": 1158947,
    "variants": []
   },
@@ -1459,7 +1460,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_128.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_128.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_128.ogg",
    "bytes": 1244920,
    "variants": []
   },
@@ -1469,7 +1470,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_129.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_129.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_129.ogg",
    "bytes": 1238796,
    "variants": []
   },
@@ -1479,7 +1480,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_130.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_130.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_130.ogg",
    "bytes": 1256000,
    "variants": []
   },
@@ -1489,7 +1490,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_131.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_131.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_131.ogg",
    "bytes": 1114278,
    "variants": []
   },
@@ -1499,7 +1500,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_132.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_132.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_132.ogg",
    "bytes": 1282678,
    "variants": []
   },
@@ -1509,7 +1510,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_133.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_133.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_133.ogg",
    "bytes": 1240567,
    "variants": []
   },
@@ -1519,7 +1520,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_134.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_134.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_134.ogg",
    "bytes": 666491,
    "variants": []
   },
@@ -1529,7 +1530,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_135.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_135.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_135.ogg",
    "bytes": 810210,
    "variants": []
   },
@@ -1539,19 +1540,19 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_136.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_136.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_136.ogg",
    "bytes": 529575,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_136_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_136_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_136_Short.ogg",
      "bytes": 305314
     },
     {
      "kind": "Song",
      "file": "Theme_136_Song.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_136_Song.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_136_Song.ogg",
      "bytes": 315866
     }
    ]
@@ -1562,7 +1563,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_137.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_137.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_137.ogg",
    "bytes": 1316299,
    "variants": []
   },
@@ -1572,7 +1573,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_138.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_138.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_138.ogg",
    "bytes": 772490,
    "variants": []
   },
@@ -1582,7 +1583,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_139.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_139.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_139.ogg",
    "bytes": 1201378,
    "variants": []
   },
@@ -1592,7 +1593,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_140.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_140.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_140.ogg",
    "bytes": 1259920,
    "variants": []
   },
@@ -1602,7 +1603,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_141.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_141.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_141.ogg",
    "bytes": 718106,
    "variants": []
   },
@@ -1612,13 +1613,13 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_142.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_142.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_142.ogg",
    "bytes": 1110815,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_142_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_142_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_142_Short.ogg",
      "bytes": 140584
     }
    ]
@@ -1629,7 +1630,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_143.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_143.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_143.ogg",
    "bytes": 1112469,
    "variants": []
   },
@@ -1639,7 +1640,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_144.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_144.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_144.ogg",
    "bytes": 652078,
    "variants": []
   },
@@ -1649,7 +1650,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_145.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_145.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_145.ogg",
    "bytes": 1165626,
    "variants": []
   },
@@ -1659,7 +1660,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_148.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_148.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_148.ogg",
    "bytes": 1265258,
    "variants": []
   },
@@ -1669,7 +1670,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_149.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_149.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_149.ogg",
    "bytes": 1259510,
    "variants": []
   },
@@ -1679,7 +1680,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_150.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_150.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_150.ogg",
    "bytes": 1007870,
    "variants": []
   },
@@ -1689,19 +1690,19 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_151.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_151.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_151.ogg",
    "bytes": 1114796,
    "variants": [
     {
      "kind": "Short",
      "file": "Theme_151_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_151_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_151_Short.ogg",
      "bytes": 406093
     },
     {
      "kind": "VeryShort",
      "file": "Theme_151_VeryShort.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_151_VeryShort.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_151_VeryShort.ogg",
      "bytes": 180209
     }
    ]
@@ -1712,13 +1713,13 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_152.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_152.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_152.ogg",
    "bytes": 1171037,
    "variants": [
     {
      "kind": "Title",
      "file": "Theme_152_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_152_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_152_Title.ogg",
      "bytes": 1158472
     }
    ]
@@ -1729,7 +1730,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_153.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_153.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_153.ogg",
    "bytes": 966968,
    "variants": []
   },
@@ -1745,7 +1746,7 @@
     {
      "kind": "Title",
      "file": "Theme_154_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_154_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_154_Title.ogg",
      "bytes": 788458
     }
    ]
@@ -1756,7 +1757,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_155.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_155.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_155.ogg",
    "bytes": 1123537,
    "variants": []
   },
@@ -1766,7 +1767,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_156.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_156.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_156.ogg",
    "bytes": 1197641,
    "variants": []
   },
@@ -1776,7 +1777,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_157.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_157.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_157.ogg",
    "bytes": 702963,
    "variants": []
   },
@@ -1786,25 +1787,25 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_158.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_158.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_158.ogg",
    "bytes": 3005917,
    "variants": [
     {
      "kind": "Chorus",
      "file": "Theme_158_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_158_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_158_Chorus.ogg",
      "bytes": 535517
     },
     {
      "kind": "Intro",
      "file": "Theme_158_Intro.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_158_Intro.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_158_Intro.ogg",
      "bytes": 412735
     },
     {
      "kind": "Verse",
      "file": "Theme_158_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_158_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_158_Verse.ogg",
      "bytes": 1167773
     }
    ]
@@ -1815,7 +1816,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_159.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_159.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_159.ogg",
    "bytes": 1257279,
    "variants": []
   },
@@ -1825,7 +1826,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_160.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_160.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_160.ogg",
    "bytes": 1111422,
    "variants": []
   },
@@ -1835,7 +1836,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_161.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_161.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_161.ogg",
    "bytes": 1209352,
    "variants": []
   },
@@ -1845,7 +1846,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_162.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_162.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_162.ogg",
    "bytes": 1328461,
    "variants": []
   },
@@ -1855,7 +1856,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_163.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_163.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_163.ogg",
    "bytes": 1135266,
    "variants": []
   },
@@ -1865,7 +1866,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_164.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_164.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_164.ogg",
    "bytes": 1169034,
    "variants": []
   },
@@ -1875,7 +1876,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_165.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_165.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_165.ogg",
    "bytes": 1264031,
    "variants": []
   },
@@ -1885,7 +1886,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_167.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_167.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_167.ogg",
    "bytes": 1406314,
    "variants": []
   },
@@ -1895,7 +1896,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_168.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_168.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_168.ogg",
    "bytes": 1127725,
    "variants": []
   },
@@ -1905,7 +1906,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_169.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_169.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_169.ogg",
    "bytes": 1167299,
    "variants": []
   },
@@ -1915,7 +1916,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_170.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_170.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_170.ogg",
    "bytes": 1293060,
    "variants": []
   },
@@ -1925,7 +1926,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_171.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_171.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_171.ogg",
    "bytes": 1219153,
    "variants": []
   },
@@ -1935,7 +1936,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_172.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_172.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_172.ogg",
    "bytes": 378617,
    "variants": []
   },
@@ -1945,7 +1946,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_173.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_173.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_173.ogg",
    "bytes": 1612178,
    "variants": []
   },
@@ -1955,7 +1956,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_174.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_174.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_174.ogg",
    "bytes": 1236400,
    "variants": []
   },
@@ -1965,7 +1966,7 @@
    "composer": "Aiobahn",
    "note": null,
    "file": "Theme_175.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_175.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_175.ogg",
    "bytes": 1280131,
    "variants": []
   },
@@ -1975,7 +1976,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_176.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_176.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_176.ogg",
    "bytes": 1233076,
    "variants": []
   },
@@ -1985,7 +1986,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_177.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_177.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_177.ogg",
    "bytes": 1294371,
    "variants": []
   },
@@ -1995,7 +1996,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_178.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_178.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_178.ogg",
    "bytes": 1340760,
    "variants": []
   },
@@ -2005,31 +2006,31 @@
    "composer": "Mitsukiyo, Hina (CV: Hirohashi Ryō)",
    "note": null,
    "file": "Theme_179.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_179.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_179.ogg",
    "bytes": 1530168,
    "variants": [
     {
      "kind": "Inst",
      "file": "Theme_179_Inst.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_179_Inst.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_179_Inst.ogg",
      "bytes": 1533631
     },
     {
      "kind": "Inst2",
      "file": "Theme_179_Inst2.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_179_Inst2.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_179_Inst2.ogg",
      "bytes": 1559278
     },
     {
      "kind": "Short",
      "file": "Theme_179_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_179_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_179_Short.ogg",
      "bytes": 901920
     },
     {
      "kind": "Short_Inst",
      "file": "Theme_179_Short_Inst.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_179_Short_Inst.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_179_Short_Inst.ogg",
      "bytes": 899824
     }
    ]
@@ -2040,13 +2041,13 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_180.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_180.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_180.ogg",
    "bytes": 1488567,
    "variants": [
     {
      "kind": "Inst",
      "file": "Theme_180_Inst.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_180_Inst.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_180_Inst.ogg",
      "bytes": 1535269
     }
    ]
@@ -2057,19 +2058,19 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_181.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_181.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_181.ogg",
    "bytes": 1089863,
    "variants": [
     {
      "kind": "Chorus",
      "file": "Theme_181_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_181_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_181_Chorus.ogg",
      "bytes": 567220
     },
     {
      "kind": "Verse",
      "file": "Theme_181_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_181_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_181_Verse.ogg",
      "bytes": 526410
     }
    ]
@@ -2080,7 +2081,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_182.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_182.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_182.ogg",
    "bytes": 1355666,
    "variants": []
   },
@@ -2090,7 +2091,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_183.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_183.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_183.ogg",
    "bytes": 1138680,
    "variants": []
   },
@@ -2106,7 +2107,7 @@
     {
      "kind": "Short_Inst",
      "file": "Theme_185_Short_Inst.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_185_Short_Inst.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_185_Short_Inst.ogg",
      "bytes": 793614
     }
    ]
@@ -2117,7 +2118,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_186.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_186.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_186.ogg",
    "bytes": 466291,
    "variants": []
   },
@@ -2127,7 +2128,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_187.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_187.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_187.ogg",
    "bytes": 1247242,
    "variants": []
   },
@@ -2137,7 +2138,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_188.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_188.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_188.ogg",
    "bytes": 1483899,
    "variants": []
   },
@@ -2147,7 +2148,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_189.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_189.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_189.ogg",
    "bytes": 1356944,
    "variants": []
   },
@@ -2157,7 +2158,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_190.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_190.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_190.ogg",
    "bytes": 639818,
    "variants": []
   },
@@ -2167,7 +2168,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_191.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_191.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_191.ogg",
    "bytes": 674597,
    "variants": []
   },
@@ -2177,7 +2178,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_192.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_192.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_192.ogg",
    "bytes": 561845,
    "variants": []
   },
@@ -2187,7 +2188,7 @@
    "composer": "Synthion",
    "note": null,
    "file": "Theme_193.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_193.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_193.ogg",
    "bytes": 1135198,
    "variants": []
   },
@@ -2197,7 +2198,7 @@
    "composer": "7mai",
    "note": null,
    "file": "Theme_194.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_194.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_194.ogg",
    "bytes": 554490,
    "variants": []
   },
@@ -2207,7 +2208,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_195.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_195.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_195.ogg",
    "bytes": 1297435,
    "variants": []
   },
@@ -2217,7 +2218,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_196.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_196.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_196.ogg",
    "bytes": 1016498,
    "variants": []
   },
@@ -2227,7 +2228,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_197.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_197.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_197.ogg",
    "bytes": 715958,
    "variants": []
   },
@@ -2237,7 +2238,7 @@
    "composer": "Airuei",
    "note": null,
    "file": "Theme_198.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_198.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_198.ogg",
    "bytes": 1009129,
    "variants": []
   },
@@ -2247,7 +2248,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_199.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_199.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_199.ogg",
    "bytes": 1110430,
    "variants": []
   },
@@ -2257,7 +2258,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_201.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_201.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_201.ogg",
    "bytes": 574225,
    "variants": []
   },
@@ -2267,7 +2268,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_202.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_202.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_202.ogg",
    "bytes": 1156889,
    "variants": []
   },
@@ -2277,7 +2278,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_203.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_203.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_203.ogg",
    "bytes": 1263989,
    "variants": []
   },
@@ -2287,7 +2288,7 @@
    "composer": "YUC'e",
    "note": null,
    "file": "Theme_204.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_204.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_204.ogg",
    "bytes": 1244825,
    "variants": []
   },
@@ -2297,7 +2298,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_205.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_205.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_205.ogg",
    "bytes": 1355875,
    "variants": []
   },
@@ -2307,7 +2308,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_206.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_206.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_206.ogg",
    "bytes": 1443913,
    "variants": []
   },
@@ -2317,7 +2318,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_207.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_207.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_207.ogg",
    "bytes": 1232873,
    "variants": []
   },
@@ -2327,7 +2328,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_208.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_208.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_208.ogg",
    "bytes": 1413924,
    "variants": []
   },
@@ -2337,7 +2338,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_209.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_209.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_209.ogg",
    "bytes": 1449574,
    "variants": []
   },
@@ -2347,7 +2348,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_210.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_210.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_210.ogg",
    "bytes": 1216660,
    "variants": []
   },
@@ -2357,7 +2358,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_212.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_212.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_212.ogg",
    "bytes": 1358591,
    "variants": []
   },
@@ -2367,7 +2368,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_214.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_214.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_214.ogg",
    "bytes": 785138,
    "variants": []
   },
@@ -2377,7 +2378,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_215.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_215.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_215.ogg",
    "bytes": 612126,
    "variants": []
   },
@@ -2387,7 +2388,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_216.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_216.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_216.ogg",
    "bytes": 592765,
    "variants": []
   },
@@ -2397,7 +2398,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_217.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_217.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_217.ogg",
    "bytes": 1130864,
    "variants": []
   },
@@ -2407,7 +2408,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_218.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_218.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_218.ogg",
    "bytes": 914934,
    "variants": []
   },
@@ -2417,7 +2418,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_219.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_219.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_219.ogg",
    "bytes": 1289723,
    "variants": []
   },
@@ -2427,7 +2428,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_220.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_220.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_220.ogg",
    "bytes": 1363229,
    "variants": []
   },
@@ -2437,7 +2438,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_221.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_221.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_221.ogg",
    "bytes": 711239,
    "variants": []
   },
@@ -2447,7 +2448,7 @@
    "composer": "Nor",
    "note": null,
    "file": "Theme_222.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_222.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_222.ogg",
    "bytes": 657912,
    "variants": []
   },
@@ -2457,7 +2458,7 @@
    "composer": "Airuei",
    "note": null,
    "file": "Theme_223.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_223.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_223.ogg",
    "bytes": 1334823,
    "variants": []
   },
@@ -2467,7 +2468,7 @@
    "composer": "Synthion",
    "note": null,
    "file": "Theme_224.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_224.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_224.ogg",
    "bytes": 1184823,
    "variants": []
   },
@@ -2477,7 +2478,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_225.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_225.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_225.ogg",
    "bytes": 1423210,
    "variants": []
   },
@@ -2487,7 +2488,7 @@
    "composer": "7mai",
    "note": null,
    "file": "Theme_226.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_226.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_226.ogg",
    "bytes": 1046381,
    "variants": []
   },
@@ -2497,13 +2498,13 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_227.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_227.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_227.ogg",
    "bytes": 1296459,
    "variants": [
     {
      "kind": "Title",
      "file": "Theme_227_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_227_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_227_Title.ogg",
      "bytes": 617344
     }
    ]
@@ -2514,7 +2515,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_228.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_228.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_228.ogg",
    "bytes": 1421241,
    "variants": []
   },
@@ -2524,7 +2525,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_229.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_229.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_229.ogg",
    "bytes": 1254090,
    "variants": []
   },
@@ -2534,7 +2535,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_230.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_230.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_230.ogg",
    "bytes": 1416974,
    "variants": []
   },
@@ -2544,7 +2545,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_231.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_231.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_231.ogg",
    "bytes": 1321326,
    "variants": []
   },
@@ -2554,7 +2555,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_232.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_232.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_232.ogg",
    "bytes": 1409945,
    "variants": []
   },
@@ -2564,7 +2565,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_233.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_233.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_233.ogg",
    "bytes": 624676,
    "variants": []
   },
@@ -2574,7 +2575,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_234.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_234.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_234.ogg",
    "bytes": 1409615,
    "variants": []
   },
@@ -2584,7 +2585,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_235.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_235.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_235.ogg",
    "bytes": 1355039,
    "variants": []
   },
@@ -2594,7 +2595,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_236.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_236.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_236.ogg",
    "bytes": 1223142,
    "variants": []
   },
@@ -2604,7 +2605,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_237.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_237.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_237.ogg",
    "bytes": 1512260,
    "variants": []
   },
@@ -2614,7 +2615,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_239.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_239.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_239.ogg",
    "bytes": 593596,
    "variants": []
   },
@@ -2624,7 +2625,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_240.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_240.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_240.ogg",
    "bytes": 681312,
    "variants": []
   },
@@ -2634,7 +2635,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_241.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_241.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_241.ogg",
    "bytes": 2055587,
    "variants": []
   },
@@ -2644,7 +2645,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_242.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_242.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_242.ogg",
    "bytes": 1286400,
    "variants": []
   },
@@ -2654,7 +2655,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_243.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_243.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_243.ogg",
    "bytes": 1380845,
    "variants": []
   },
@@ -2664,7 +2665,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_244.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_244.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_244.ogg",
    "bytes": 1254553,
    "variants": []
   },
@@ -2674,7 +2675,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_245.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_245.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_245.ogg",
    "bytes": 1357266,
    "variants": []
   },
@@ -2684,7 +2685,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_246.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_246.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_246.ogg",
    "bytes": 693622,
    "variants": []
   },
@@ -2694,7 +2695,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_247.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_247.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_247.ogg",
    "bytes": 1214061,
    "variants": []
   },
@@ -2704,7 +2705,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_248.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_248.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_248.ogg",
    "bytes": 1063954,
    "variants": []
   },
@@ -2714,7 +2715,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_249.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_249.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_249.ogg",
    "bytes": 1096525,
    "variants": []
   },
@@ -2724,7 +2725,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_250.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_250.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_250.ogg",
    "bytes": 1256317,
    "variants": []
   },
@@ -2734,7 +2735,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_251.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_251.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_251.ogg",
    "bytes": 1257237,
    "variants": []
   },
@@ -2744,7 +2745,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_252.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_252.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_252.ogg",
    "bytes": 1132552,
    "variants": []
   },
@@ -2754,7 +2755,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_253.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_253.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_253.ogg",
    "bytes": 1092023,
    "variants": []
   },
@@ -2764,7 +2765,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_254.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_254.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_254.ogg",
    "bytes": 1034251,
    "variants": []
   },
@@ -2774,7 +2775,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_255.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_255.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_255.ogg",
    "bytes": 1310568,
    "variants": []
   },
@@ -2784,7 +2785,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_256.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_256.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_256.ogg",
    "bytes": 1340204,
    "variants": []
   },
@@ -2794,7 +2795,7 @@
    "composer": "Aiobahn +81",
    "note": null,
    "file": "Theme_257.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_257.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_257.ogg",
    "bytes": 1307926,
    "variants": []
   },
@@ -2804,7 +2805,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_258.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_258.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_258.ogg",
    "bytes": 1194902,
    "variants": []
   },
@@ -2814,7 +2815,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_260.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_260.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_260.ogg",
    "bytes": 2236121,
    "variants": []
   },
@@ -2824,7 +2825,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_261.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_261.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_261.ogg",
    "bytes": 1150290,
    "variants": []
   },
@@ -2834,7 +2835,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_262.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_262.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_262.ogg",
    "bytes": 1218539,
    "variants": []
   },
@@ -2844,7 +2845,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_263.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_263.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_263.ogg",
    "bytes": 1163385,
    "variants": []
   },
@@ -2854,7 +2855,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_264.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_264.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_264.ogg",
    "bytes": 1272731,
    "variants": []
   },
@@ -2864,7 +2865,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_265.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_265.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_265.ogg",
    "bytes": 1216154,
    "variants": []
   },
@@ -2874,7 +2875,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_266.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_266.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_266.ogg",
    "bytes": 1111253,
    "variants": []
   },
@@ -2884,7 +2885,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_267.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_267.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_267.ogg",
    "bytes": 1238605,
    "variants": []
   },
@@ -2894,7 +2895,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_268.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_268.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_268.ogg",
    "bytes": 1196995,
    "variants": []
   },
@@ -2910,7 +2911,7 @@
     {
      "kind": "Title",
      "file": "Theme_269_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_269_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_269_Title.ogg",
      "bytes": 808142
     }
    ]
@@ -2927,7 +2928,7 @@
     {
      "kind": "Title",
      "file": "Theme_271_Title.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Theme_271_Title.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Theme_271_Title.ogg",
      "bytes": 1071045
     }
    ]
@@ -2938,7 +2939,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_274.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_274.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_274.ogg",
    "bytes": 1215467,
    "variants": []
   },
@@ -2948,7 +2949,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_275.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_275.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_275.ogg",
    "bytes": 1552279,
    "variants": []
   },
@@ -2958,7 +2959,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_276.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_276.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_276.ogg",
    "bytes": 431103,
    "variants": []
   },
@@ -2968,7 +2969,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_279.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_279.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_279.ogg",
    "bytes": 1186591,
    "variants": []
   },
@@ -2978,7 +2979,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_280.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_280.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_280.ogg",
    "bytes": 1288956,
    "variants": []
   },
@@ -2988,7 +2989,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_281.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_281.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_281.ogg",
    "bytes": 1137752,
    "variants": []
   },
@@ -2998,7 +2999,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_282.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_282.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_282.ogg",
    "bytes": 1121475,
    "variants": []
   },
@@ -3008,7 +3009,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_283.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_283.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_283.ogg",
    "bytes": 601732,
    "variants": []
   },
@@ -3018,7 +3019,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_284.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_284.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_284.ogg",
    "bytes": 703796,
    "variants": []
   },
@@ -3028,7 +3029,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_285.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_285.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_285.ogg",
    "bytes": 1414179,
    "variants": []
   },
@@ -3038,7 +3039,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_286.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_286.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_286.ogg",
    "bytes": 1121511,
    "variants": []
   },
@@ -3048,7 +3049,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_287.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_287.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_287.ogg",
    "bytes": 1210683,
    "variants": []
   },
@@ -3058,7 +3059,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_288.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_288.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_288.ogg",
    "bytes": 939401,
    "variants": []
   },
@@ -3068,7 +3069,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_289.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_289.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_289.ogg",
    "bytes": 1063402,
    "variants": []
   },
@@ -3078,7 +3079,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_291.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_291.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_291.ogg",
    "bytes": 1296502,
    "variants": []
   },
@@ -3088,7 +3089,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_292.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_292.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_292.ogg",
    "bytes": 1274106,
    "variants": []
   },
@@ -3098,7 +3099,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_293.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_293.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_293.ogg",
    "bytes": 2343311,
    "variants": []
   },
@@ -3108,7 +3109,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_294.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_294.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_294.ogg",
    "bytes": 2273088,
    "variants": []
   },
@@ -3118,7 +3119,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_295.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_295.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_295.ogg",
    "bytes": 2174724,
    "variants": []
   },
@@ -3128,7 +3129,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_296.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_296.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_296.ogg",
    "bytes": 1142782,
    "variants": []
   },
@@ -3138,13 +3139,13 @@
    "composer": null,
    "note": null,
    "file": "Theme_297.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_297.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_297.ogg",
    "bytes": 1048493,
    "variants": [
     {
      "kind": "Inst2",
      "file": "Theme_297_Inst2.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_297_Inst2.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_297_Inst2.ogg",
      "bytes": 1047827
     }
    ]
@@ -3155,7 +3156,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_298.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_298.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_298.ogg",
    "bytes": 803356,
    "variants": []
   },
@@ -3165,7 +3166,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_299.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_299.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_299.ogg",
    "bytes": 956367,
    "variants": []
   },
@@ -3175,7 +3176,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_300.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_300.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_300.ogg",
    "bytes": 634435,
    "variants": []
   },
@@ -3185,7 +3186,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_302.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_302.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_302.ogg",
    "bytes": 1099486,
    "variants": []
   },
@@ -3195,7 +3196,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_303.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_303.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_303.ogg",
    "bytes": 1253401,
    "variants": []
   },
@@ -3205,7 +3206,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_304.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_304.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_304.ogg",
    "bytes": 618123,
    "variants": []
   },
@@ -3215,7 +3216,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_305.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_305.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_305.ogg",
    "bytes": 668535,
    "variants": []
   },
@@ -3225,7 +3226,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_306.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_306.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_306.ogg",
    "bytes": 642397,
    "variants": []
   },
@@ -3235,7 +3236,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_307.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_307.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_307.ogg",
    "bytes": 1428801,
    "variants": []
   },
@@ -3245,7 +3246,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_308.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_308.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_308.ogg",
    "bytes": 1322065,
    "variants": []
   },
@@ -3255,7 +3256,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_309.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_309.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_309.ogg",
    "bytes": 1211491,
    "variants": []
   },
@@ -3265,7 +3266,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_310.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_310.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_310.ogg",
    "bytes": 964377,
    "variants": []
   },
@@ -3275,7 +3276,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_311.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_311.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_311.ogg",
    "bytes": 1408284,
    "variants": []
   },
@@ -3285,7 +3286,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_312.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_312.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_312.ogg",
    "bytes": 1662082,
    "variants": []
   },
@@ -3295,7 +3296,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_313.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_313.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_313.ogg",
    "bytes": 1289280,
    "variants": []
   },
@@ -3311,13 +3312,13 @@
     {
      "kind": "Short",
      "file": "Theme_314_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_314_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_314_Short.ogg",
      "bytes": 602653
     },
     {
      "kind": "Short2",
      "file": "Theme_314_Short2.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_314_Short2.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_314_Short2.ogg",
      "bytes": 280550
     }
    ]
@@ -3328,19 +3329,19 @@
    "composer": null,
    "note": null,
    "file": "Theme_316.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_316.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_316.ogg",
    "bytes": 925506,
    "variants": [
     {
      "kind": "Light",
      "file": "Theme_316_Light.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_316_Light.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_316_Light.ogg",
      "bytes": 398915
     },
     {
      "kind": "Short",
      "file": "Theme_316_Short.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_316_Short.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_316_Short.ogg",
      "bytes": 416258
     }
    ]
@@ -3351,7 +3352,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_317.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_317.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_317.ogg",
    "bytes": 1126854,
    "variants": []
   },
@@ -3361,7 +3362,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_318.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_318.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_318.ogg",
    "bytes": 1364376,
    "variants": []
   },
@@ -3371,7 +3372,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_319.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_319.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_319.ogg",
    "bytes": 1002661,
    "variants": []
   },
@@ -3381,7 +3382,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_320.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_320.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_320.ogg",
    "bytes": 526616,
    "variants": []
   },
@@ -3391,7 +3392,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_321.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_321.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_321.ogg",
    "bytes": 1250937,
    "variants": []
   },
@@ -3401,7 +3402,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_322.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_322.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_322.ogg",
    "bytes": 1318659,
    "variants": []
   },
@@ -3411,7 +3412,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_323.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_323.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_323.ogg",
    "bytes": 1336228,
    "variants": []
   },
@@ -3421,7 +3422,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_324.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_324.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_324.ogg",
    "bytes": 1079568,
    "variants": []
   },
@@ -3431,7 +3432,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_326.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_326.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_326.ogg",
    "bytes": 856972,
    "variants": []
   },
@@ -3441,7 +3442,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_327.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_327.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_327.ogg",
    "bytes": 1243596,
    "variants": []
   },
@@ -3451,7 +3452,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_328.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_328.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_328.ogg",
    "bytes": 1545694,
    "variants": []
   },
@@ -3461,7 +3462,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_329.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_329.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_329.ogg",
    "bytes": 1254266,
    "variants": []
   },
@@ -3471,7 +3472,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_330.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_330.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_330.ogg",
    "bytes": 1133716,
    "variants": []
   },
@@ -3481,7 +3482,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_331.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_331.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_331.ogg",
    "bytes": 1336947,
    "variants": []
   },
@@ -3491,7 +3492,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_332.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_332.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_332.ogg",
    "bytes": 1430298,
    "variants": []
   },
@@ -3501,7 +3502,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_333.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_333.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_333.ogg",
    "bytes": 1284755,
    "variants": []
   },
@@ -3511,7 +3512,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_334.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_334.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_334.ogg",
    "bytes": 1225429,
    "variants": []
   },
@@ -3521,7 +3522,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_337.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_337.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_337.ogg",
    "bytes": 1469467,
    "variants": []
   },
@@ -3531,7 +3532,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_338.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_338.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_338.ogg",
    "bytes": 1319990,
    "variants": []
   },
@@ -3541,7 +3542,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_339.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_339.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_339.ogg",
    "bytes": 947213,
    "variants": []
   },
@@ -3551,7 +3552,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_340.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_340.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_340.ogg",
    "bytes": 1279699,
    "variants": []
   },
@@ -3561,7 +3562,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_341.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_341.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_341.ogg",
    "bytes": 1195134,
    "variants": []
   },
@@ -3571,7 +3572,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_342.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_342.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_342.ogg",
    "bytes": 1218706,
    "variants": []
   },
@@ -3581,19 +3582,19 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_343.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_343.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_343.ogg",
    "bytes": 1385262,
    "variants": [
     {
      "kind": "Chorus",
      "file": "Theme_343_Chorus.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_343_Chorus.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_343_Chorus.ogg",
      "bytes": 638382
     },
     {
      "kind": "Verse",
      "file": "Theme_343_Verse.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_343_Verse.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_343_Verse.ogg",
      "bytes": 755043
     }
    ]
@@ -3604,7 +3605,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_345.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_345.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_345.ogg",
    "bytes": 1239371,
    "variants": []
   },
@@ -3614,7 +3615,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_346.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_346.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_346.ogg",
    "bytes": 1029854,
    "variants": []
   },
@@ -3624,7 +3625,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_347.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_347.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_347.ogg",
    "bytes": 1280817,
    "variants": []
   },
@@ -3634,7 +3635,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_348.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_348.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_348.ogg",
    "bytes": 1303593,
    "variants": []
   },
@@ -3644,7 +3645,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_349.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_349.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_349.ogg",
    "bytes": 1354886,
    "variants": []
   },
@@ -3654,7 +3655,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_350.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_350.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_350.ogg",
    "bytes": 1118672,
    "variants": []
   },
@@ -3664,7 +3665,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_351.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_351.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_351.ogg",
    "bytes": 1451002,
    "variants": []
   },
@@ -3674,7 +3675,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_352.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_352.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_352.ogg",
    "bytes": 1175742,
    "variants": []
   },
@@ -3684,7 +3685,7 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_353.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_353.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_353.ogg",
    "bytes": 1142673,
    "variants": []
   },
@@ -3694,7 +3695,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_354.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_354.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_354.ogg",
    "bytes": 632516,
    "variants": []
   },
@@ -3704,7 +3705,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_355.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_355.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_355.ogg",
    "bytes": 724211,
    "variants": []
   },
@@ -3714,7 +3715,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_356.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_356.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_356.ogg",
    "bytes": 1210990,
    "variants": []
   },
@@ -3724,7 +3725,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_357.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_357.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_357.ogg",
    "bytes": 578379,
    "variants": []
   },
@@ -3734,7 +3735,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_358.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_358.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_358.ogg",
    "bytes": 1313680,
    "variants": []
   },
@@ -3744,7 +3745,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_359.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_359.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_359.ogg",
    "bytes": 1145669,
    "variants": []
   },
@@ -3754,7 +3755,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_360.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_360.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_360.ogg",
    "bytes": 1201804,
    "variants": []
   },
@@ -3764,7 +3765,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_361.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_361.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_361.ogg",
    "bytes": 1338882,
    "variants": []
   },
@@ -3774,7 +3775,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_364.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_364.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_364.ogg",
    "bytes": 1324482,
    "variants": []
   },
@@ -3784,7 +3785,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_365.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_365.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_365.ogg",
    "bytes": 1185456,
    "variants": []
   },
@@ -3794,7 +3795,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_366.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_366.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_366.ogg",
    "bytes": 1068385,
    "variants": []
   },
@@ -3804,7 +3805,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_367.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_367.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_367.ogg",
    "bytes": 1174673,
    "variants": []
   },
@@ -3814,7 +3815,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_368.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_368.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_368.ogg",
    "bytes": 1208503,
    "variants": []
   },
@@ -3824,13 +3825,13 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_369.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_369.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_369.ogg",
    "bytes": 2334964,
    "variants": [
     {
      "kind": "Lobby",
      "file": "Theme_369_Lobby.ogg",
-     "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_369_Lobby.ogg",
+     "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_369_Lobby.ogg",
      "bytes": 1206881
     }
    ]
@@ -3841,7 +3842,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_370.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_370.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_370.ogg",
    "bytes": 1090721,
    "variants": []
   },
@@ -3851,7 +3852,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_371.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_371.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_371.ogg",
    "bytes": 657657,
    "variants": []
   },
@@ -3861,7 +3862,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_372.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_372.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_372.ogg",
    "bytes": 1489713,
    "variants": []
   },
@@ -3871,7 +3872,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_373.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_373.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_373.ogg",
    "bytes": 1324902,
    "variants": []
   },
@@ -3881,7 +3882,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_374.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_374.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_374.ogg",
    "bytes": 1391252,
    "variants": []
   },
@@ -3891,7 +3892,7 @@
    "composer": "KARUT",
    "note": null,
    "file": "Theme_375.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_375.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_375.ogg",
    "bytes": 2568032,
    "variants": []
   },
@@ -3901,7 +3902,7 @@
    "composer": "EmoCosine",
    "note": null,
    "file": "Theme_376.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_376.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_376.ogg",
    "bytes": 2325102,
    "variants": []
   },
@@ -3911,7 +3912,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_377.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_377.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_377.ogg",
    "bytes": 2390546,
    "variants": []
   },
@@ -3921,7 +3922,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_378.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_378.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_378.ogg",
    "bytes": 2375669,
    "variants": []
   },
@@ -3931,7 +3932,7 @@
    "composer": null,
    "note": null,
    "file": "Theme_379.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_379.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_379.ogg",
    "bytes": 2252172,
    "variants": []
   },
@@ -3941,8 +3942,18 @@
    "composer": "Mitsukiyo",
    "note": null,
    "file": "Theme_380.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/Theme_380.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_380.ogg",
    "bytes": 2195965,
+   "variants": []
+  },
+  {
+   "themeNo": 388,
+   "title": null,
+   "composer": null,
+   "note": null,
+   "file": "Theme_388.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_388.ogg",
+   "bytes": 1292476,
    "variants": []
   }
  ],
@@ -3950,103 +3961,103 @@
   {
    "kind": "Ambient",
    "file": "AMB_Fire.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/AMB_Fire.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/AMB_Fire.ogg",
    "bytes": 174725
   },
   {
    "kind": "Ambient",
    "file": "AMB_Helicopter.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/AMB_Helicopter.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/AMB_Helicopter.ogg",
    "bytes": 38396
   },
   {
    "kind": "Ambient",
    "file": "AMB_Rain.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/AMB_Rain.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/AMB_Rain.ogg",
    "bytes": 97659
   },
   {
    "kind": "Ambient",
    "file": "AMB_Subway.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/AMB_Subway.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/AMB_Subway.ogg",
    "bytes": 176092
   },
   {
    "kind": "Ambient",
    "file": "AMB_Train_L.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/AMB_Train_L.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/AMB_Train_L.ogg",
    "bytes": 32676
   },
   {
    "kind": "Other",
    "file": "BGM_Mikumikuni.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/BGM_Mikumikuni.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/BGM_Mikumikuni.ogg",
    "bytes": 891648
   },
   {
    "kind": "Short",
    "file": "BGM_TellYourWorld_Short.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/BGM_TellYourWorld_Short.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/BGM_TellYourWorld_Short.ogg",
    "bytes": 978416
   },
   {
    "kind": "Short",
    "file": "BGM_TenchikaibyakuShinwa_Short.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/BGM_TenchikaibyakuShinwa_Short.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/BGM_TenchikaibyakuShinwa_Short.ogg",
    "bytes": 891631
   },
   {
    "kind": "Lobby",
    "file": "BlueNewWorld_Lobby.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/BlueNewWorld_Lobby.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/BlueNewWorld_Lobby.ogg",
    "bytes": 953753
   },
   {
    "kind": "Short",
    "file": "BlueNewWorld_Short.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/BlueNewWorld_Short.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/BlueNewWorld_Short.ogg",
    "bytes": 950873
   },
   {
    "kind": "Short",
    "file": "ClearMorning_Short.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/ClearMorning_Short.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/ClearMorning_Short.ogg",
    "bytes": 932185
   },
   {
    "kind": "Other",
    "file": "EN0005_Skill_01.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/EN0005_Skill_01.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/EN0005_Skill_01.ogg",
    "bytes": 96451
   },
   {
    "kind": "Other",
    "file": "EN0005_Skill_02.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/EN0005_Skill_02.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/EN0005_Skill_02.ogg",
    "bytes": 99106
   },
   {
    "kind": "Other",
    "file": "EN0005_Skill_03.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/EN0005_Skill_03.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/EN0005_Skill_03.ogg",
    "bytes": 103244
   },
   {
    "kind": "Other",
    "file": "EN0005_Skill_04.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/EN0005_Skill_04.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/EN0005_Skill_04.ogg",
    "bytes": 338844
   },
   {
    "kind": "Other",
    "file": "Mute.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/BGM/Mute.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/BGM/Mute.ogg",
    "bytes": 3844
   },
   {
    "kind": "Inst",
    "file": "WatashitachiNoQuest_Inst.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/BGM/WatashitachiNoQuest_Inst.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/WatashitachiNoQuest_Inst.ogg",
    "bytes": 2514220
   }
  ]

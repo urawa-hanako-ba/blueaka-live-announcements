@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-22T11:50:48.854569+00:00",
+ "generatedAt": "2026-12-23T12:58:00.166069+00:00",
  "category": "named-npc-profiles",
- "note": "NPC141グループのうちネームド (固有名の個人・固有存在) のプロフィール+ボイス+立ち絵参照。モブ・その他はギャラリーのまま。出典に無い項目はnull、推測で名前を付けない。",
+ "note": "NPC143グループのうちネームド (固有名の個人・固有存在) のプロフィール+ボイス+立ち絵参照。モブ・その他はギャラリーのまま。出典に無い項目はnull、推測で名前を付けない。",
  "classificationBasis": "bluearchive.wiki NPC一覧 / Fandom NPCナビゲーションに個別キャラクターとして掲載、またはスプライト名自体が固有名のもの。役職名のみでも個別掲載されているものは含む。無名の生徒・部員・市民・敵・ロボット・量産型はモブ・その他。",
  "source": {
-  "roster": "standing-art-metadata.json npc区分 (141グループ)",
-  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-22取得)",
-  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22) + npc-voice-metadata.json照合",
+  "roster": "standing-art-metadata.json npc区分 (143グループ)",
+  "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-23再取得)",
+  "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22/23) + npc-voice-metadata.json照合",
   "voiceClips": "bluearchive.wiki <Name>/audio ページ"
  },
  "summary": {
@@ -175,7 +175,7 @@
     "zipFile": "JP_Arona.zip",
     "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/JP_Arona.zip",
     "zipBytes": 4304064,
-    "clipCount": 134,
+    "clipCount": 150,
     "basis": "npc-voice-metadata.json収録済み (同一ファイル、二重取得禁止)",
     "clips": [
      {
@@ -328,14 +328,14 @@
      {
       "name": "AttendanceEvent08_Enter_1",
       "file": "Arona_AttendanceEvent08_Enter_1.ogg",
-      "textJp": "先生、お疲れ様です。今日は特別なプレゼントをご用意しました。",
+      "textJp": null,
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/d6/Arona_AttendanceEvent08_Enter_1.ogg",
       "wikiBytes": 39928
      },
      {
       "name": "AttendanceEvent08_Enter_2",
       "file": "Arona_AttendanceEvent08_Enter_2.ogg",
-      "textJp": "いつもお疲れ様です、先生。こちらは私からのプレゼントです。",
+      "textJp": null,
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e8/Arona_AttendanceEvent08_Enter_2.ogg",
       "wikiBytes": 40527
      },
@@ -508,6 +508,34 @@
       "wikiBytes": 16410
      },
      {
+      "name": "BossOperator_1",
+      "file": "Arona_bossoperator_1.ogg",
+      "textJp": "先生！サポートドローンが到着しました！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/27/Arona_bossoperator_1.ogg",
+      "wikiBytes": 26832
+     },
+     {
+      "name": "BossOperator_2",
+      "file": "Arona_bossoperator_2.ogg",
+      "textJp": "はい、先生！脱出指揮をお願いします！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c8/Arona_bossoperator_2.ogg",
+      "wikiBytes": 26113
+     },
+     {
+      "name": "BossOperator_3",
+      "file": "Arona_bossoperator_3.ogg",
+      "textJp": "先生！灯火を破壊すると、対応する色のエリアができるみたいです！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/66/Arona_bossoperator_3.ogg",
+      "wikiBytes": 41461
+     },
+     {
+      "name": "BossOperator_4",
+      "file": "Arona_bossoperator_4.ogg",
+      "textJp": "あ、あと！灯火を2つ以上同時に破壊すると、問題が起きてしまうかもしれません！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a3/Arona_bossoperator_4.ogg",
+      "wikiBytes": 53813
+     },
+     {
       "name": "Default_TTS",
       "file": "Arona_Default_TTS.ogg",
       "textJp": "[USERNAME]先生！頑張ってください！",
@@ -573,126 +601,126 @@
      {
       "name": "R53_2_Battle_in_1_2",
       "file": "Arona_R53_2_Battle_in_1_2.ogg",
-      "textJp": "先生、相手のシステムの箱に注意してください。",
+      "textJp": "先生！相手の「シッテムの箱」に注意してください！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/71/Arona_R53_2_Battle_in_1_2.ogg",
       "wikiBytes": 29399
      },
      {
       "name": "R53_2_Battle_in_2_2",
       "file": "Arona_R53_2_Battle_in_2_2.ogg",
-      "textJp": "私たちは負けません。",
+      "textJp": "私たちは負けません！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Arona_R53_2_Battle_in_2_2.ogg",
       "wikiBytes": 15366
      },
      {
       "name": "R53_2_Battle_Phase2_2",
       "file": "Arona_R53_2_Battle_Phase2_2.ogg",
-      "textJp": "相手の雰囲気が変わりました。気をつけてください。",
+      "textJp": "相手の雰囲気が変わりました！気をつけてください！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/ce/Arona_R53_2_Battle_Phase2_2.ogg",
       "wikiBytes": 28851
      },
      {
       "name": "R53_2_Battle_Warning_1_1",
       "file": "Arona_R53_2_Battle_Warning_1_1.ogg",
-      "textJp": "相手が何かをやってきそうです。",
+      "textJp": "相手が何かをやってきそうです......！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9a/Arona_R53_2_Battle_Warning_1_1.ogg",
       "wikiBytes": 17938
      },
      {
       "name": "R53_2_Battle_Warning_1_2",
       "file": "Arona_R53_2_Battle_Warning_1_2.ogg",
-      "textJp": "何か対策は？",
+      "textJp": "何か対策は……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/70/Arona_R53_2_Battle_Warning_1_2.ogg",
       "wikiBytes": 16290
      },
      {
       "name": "R53_2_Battle_Warning_1_3",
       "file": "Arona_R53_2_Battle_Warning_1_3.ogg",
-      "textJp": "き…気をつけてください。何か来ます。",
+      "textJp": "き、気をつけてください……！何か、きます！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/Arona_R53_2_Battle_Warning_1_3.ogg",
       "wikiBytes": 22855
      },
      {
       "name": "R53_2_Battle_Warning_2_1",
       "file": "Arona_R53_2_Battle_Warning_2_1.ogg",
-      "textJp": "相手が何かしているみたいです。気をつけてください。",
+      "textJp": "相手が何かしているみたいです！気をつけてください……！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/50/Arona_R53_2_Battle_Warning_2_1.ogg",
       "wikiBytes": 27831
      },
      {
       "name": "R53_2_Battle_Warning_2_2",
       "file": "Arona_R53_2_Battle_Warning_2_2.ogg",
-      "textJp": "クレナパテスが地形を変えています。",
+      "textJp": "プレナパテスが地形を変えています！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/9b/Arona_R53_2_Battle_Warning_2_2.ogg",
       "wikiBytes": 18913
      },
      {
       "name": "R53_2_Battle_Win_1",
       "file": "Arona_R53_2_Battle_Win_1.ogg",
-      "textJp": "やりました、先生！",
+      "textJp": "やりました！先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/83/Arona_R53_2_Battle_Win_1.ogg",
       "wikiBytes": 17191
      },
      {
       "name": "R53_2_Battle_Win_2",
       "file": "Arona_R53_2_Battle_Win_2.ogg",
-      "textJp": "私たちの勝利です。",
+      "textJp": "私たちの勝利です！！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/22/Arona_R53_2_Battle_Win_2.ogg",
       "wikiBytes": 16332
      },
      {
       "name": "R53_2_Defeat_1",
       "file": "Arona_R53_2_Defeat_1.ogg",
-      "textJp": "一旦下がって、態勢を整えましょう。",
+      "textJp": "一旦下がって、体勢を整えましょう！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2d/Arona_R53_2_Defeat_1.ogg",
       "wikiBytes": 23837
      },
      {
       "name": "R53_2_Defeat_2",
       "file": "Arona_R53_2_Defeat_2.ogg",
-      "textJp": "退却して立て直しましょう。",
+      "textJp": "退却して立て直しましょう！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/ab/Arona_R53_2_Defeat_2.ogg",
       "wikiBytes": 16830
      },
      {
       "name": "R53_2_EventLobby_1",
       "file": "Arona_R53_2_EventLobby_1.ogg",
-      "textJp": "最後までサポートします。",
+      "textJp": "最後までサポートします！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/da/Arona_R53_2_EventLobby_1.ogg",
       "wikiBytes": 15855
      },
      {
       "name": "R53_2_EventLobby_2",
       "file": "Arona_R53_2_EventLobby_2.ogg",
-      "textJp": "はい。私も頑張ります。",
+      "textJp": "はい…私も、頑張ります！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/90/Arona_R53_2_EventLobby_2.ogg",
       "wikiBytes": 22280
      },
      {
       "name": "R53_2_EventLogin_1",
       "file": "Arona_R53_2_EventLogin_1.ogg",
-      "textJp": "これが最後の戦いですよ、先生。",
+      "textJp": "これが最後の戦いですよ、先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c5/Arona_R53_2_EventLogin_1.ogg",
       "wikiBytes": 23680
      },
      {
       "name": "R53_2_EventLogin_2",
       "file": "Arona_R53_2_EventLogin_2.ogg",
-      "textJp": "ついにここまで来ました。アトラ・ハシースの箱舟での決戦です。",
+      "textJp": "ついにここまできました…アトラ・ハシースの箱舟での決戦です！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/91/Arona_R53_2_EventLogin_2.ogg",
       "wikiBytes": 36750
      },
      {
       "name": "R53_2_EventShop_1",
       "file": "Arona_R53_2_EventShop_1.ogg",
-      "textJp": "最後までサポートします。",
+      "textJp": "最後までサポートします！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a9/Arona_R53_2_EventShop_1.ogg",
       "wikiBytes": 15869
      },
      {
       "name": "R53_2_EventShop_2",
       "file": "Arona_R53_2_EventShop_2.ogg",
-      "textJp": "はい。私も頑張ります。",
+      "textJp": "はい…私も、頑張ります！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/74/Arona_R53_2_EventShop_2.ogg",
       "wikiBytes": 22439
      },
@@ -706,28 +734,28 @@
      {
       "name": "R53_2_EventShop_Buy_2",
       "file": "Arona_R53_2_EventShop_Buy_2.ogg",
-      "textJp": "確認しました。どうぞ。",
+      "textJp": "確認しました。どうぞ！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/47/Arona_R53_2_EventShop_Buy_2.ogg",
       "wikiBytes": 16530
      },
      {
       "name": "R53_2_EventShop_Login_1",
       "file": "Arona_R53_2_EventShop_Login_1.ogg",
-      "textJp": "こちらで物資を補給していってください。",
+      "textJp": "こちらで物資を補給していってください！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2a/Arona_R53_2_EventShop_Login_1.ogg",
       "wikiBytes": 21074
      },
      {
       "name": "R53_2_WorldRaidMap_in_1",
       "file": "Arona_R53_2_WorldRaidMap_in_1.ogg",
-      "textJp": "ならぬ神の玉座に侵入しました。",
+      "textJp": "「ナラム・シンの玉座」に進入しました。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7a/Arona_R53_2_WorldRaidMap_in_1.ogg",
       "wikiBytes": 20684
      },
      {
       "name": "R53_2_WorldRaidMap_in_2",
       "file": "Arona_R53_2_WorldRaidMap_in_2.ogg",
-      "textJp": "これが最後の決戦です。頑張りましょう、先生。",
+      "textJp": "これが最後の決戦です！頑張りましょう、先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Arona_R53_2_WorldRaidMap_in_2.ogg",
       "wikiBytes": 29389
      },
@@ -741,56 +769,21 @@
      {
       "name": "R53_2_WorldRaidMap_open_2",
       "file": "Arona_R53_2_WorldRaidMap_open_2.ogg",
-      "textJp": "ついに…プレナパテスとの戦いです。行きましょう、先生。",
+      "textJp": "ついに……プレナパテスとの戦いです。いきましょう、先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/95/Arona_R53_2_WorldRaidMap_open_2.ogg",
       "wikiBytes": 40919
      },
      {
       "name": "R53_MainScenario_Battle_1",
       "file": "Arona_R53_MainScenario_Battle_1.ogg",
-      "textJp": "これが最後の戦いです。",
+      "textJp": "これが最後の決戦です......！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/df/Arona_R53_MainScenario_Battle_1.ogg",
       "wikiBytes": 16436
      },
      {
-      "name": "R53_MainScenario_Battle_11",
-      "file": "Arona_R53_MainScenario_Battle_11.ogg",
-      "textJp": "脱出シーケンス、準備完了。先生、指示をお願いします。",
-      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/Arona_R53_MainScenario_Battle_11.ogg",
-      "wikiBytes": 38284
-     },
-     {
-      "name": "R53_MainScenario_Battle_12",
-      "file": "Arona_R53_MainScenario_Battle_12.ogg",
-      "textJp": "残っている生徒さんはあと五人です。",
-      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/26/Arona_R53_MainScenario_Battle_12.ogg",
-      "wikiBytes": 20761
-     },
-     {
-      "name": "R53_MainScenario_Battle_13",
-      "file": "Arona_R53_MainScenario_Battle_13.ogg",
-      "textJp": "全員、脱出完了です。",
-      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/56/Arona_R53_MainScenario_Battle_13.ogg",
-      "wikiBytes": 17919
-     },
-     {
-      "name": "R53_MainScenario_Battle_17",
-      "file": "Arona_R53_MainScenario_Battle_17.ogg",
-      "textJp": "先生、このシーケンスを使って早く脱出してください。",
-      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Arona_R53_MainScenario_Battle_17.ogg",
-      "wikiBytes": 34199
-     },
-     {
-      "name": "R53_MainScenario_Battle_18",
-      "file": "Arona_R53_MainScenario_Battle_18.ogg",
-      "textJp": "せ、先生！？",
-      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4a/Arona_R53_MainScenario_Battle_18.ogg",
-      "wikiBytes": 14023
-     },
-     {
       "name": "R53_MainScenario_Battle_5",
       "file": "Arona_R53_MainScenario_Battle_5.ogg",
-      "textJp": "発射準備完了。先生、指示をお願いします。",
+      "textJp": "発射準備完了！先生！指示をお願いします！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4d/Arona_R53_MainScenario_Battle_5.ogg",
       "wikiBytes": 30506
      },
@@ -804,9 +797,86 @@
      {
       "name": "R53_MainScenario_Battle_9",
       "file": "Arona_R53_MainScenario_Battle_9.ogg",
-      "textJp": "アトラハシスの箱舟の崩壊が始まりました。",
+      "textJp": "アトラ・ハシースの箱舟の崩壊がはじまりました......！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/0/0e/Arona_R53_MainScenario_Battle_9.ogg",
       "wikiBytes": 28255
+     },
+     {
+      "name": "R53_MainScenario_Battle_11",
+      "file": "Arona_R53_MainScenario_Battle_11.ogg",
+      "textJp": "脱出シーケンス、準備完了！先生！指示をお願いします！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/Arona_R53_MainScenario_Battle_11.ogg",
+      "wikiBytes": 38284
+     },
+     {
+      "name": "R53_MainScenario_Battle_12",
+      "file": "Arona_R53_MainScenario_Battle_12.ogg",
+      "textJp": "残っている生徒はあと5人です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/26/Arona_R53_MainScenario_Battle_12.ogg",
+      "wikiBytes": 20761
+     },
+     {
+      "name": "R53_MainScenario_Battle_13",
+      "file": "Arona_R53_MainScenario_Battle_13.ogg",
+      "textJp": "全員、脱出完了です！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/56/Arona_R53_MainScenario_Battle_13.ogg",
+      "wikiBytes": 17919
+     },
+     {
+      "name": "R53_MainScenario_Battle_17",
+      "file": "Arona_R53_MainScenario_Battle_17.ogg",
+      "textJp": "先生、この脱出シーケンスを使って早く脱出してください......！！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/7/7e/Arona_R53_MainScenario_Battle_17.ogg",
+      "wikiBytes": 34199
+     },
+     {
+      "name": "R53_MainScenario_Battle_18",
+      "file": "Arona_R53_MainScenario_Battle_18.ogg",
+      "textJp": "せ、先生......！？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/4/4a/Arona_R53_MainScenario_Battle_18.ogg",
+      "wikiBytes": 14023
+     },
+     {
+      "name": "R89_Battle_In_1",
+      "file": "Arona_r89_battle_in_1.ogg",
+      "textJp": "先生！これで預言者の力を 生徒さんのために使うことができます！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/14/Arona_r89_battle_in_1.ogg",
+      "wikiBytes": 37635
+     },
+     {
+      "name": "R89_Battle_In_3",
+      "file": "Arona_r89_battle_in_3.ogg",
+      "textJp": "戦いを、終わらせましょう。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e2/Arona_r89_battle_in_3.ogg",
+      "wikiBytes": 17031
+     },
+     {
+      "name": "R89_Battle_In_4",
+      "file": "Arona_r89_battle_in_4.ogg",
+      "textJp": "私たちがその力を使ったら、預言者は……",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/ac/Arona_r89_battle_in_4.ogg",
+      "wikiBytes": 28874
+     },
+     {
+      "name": "R89_Battle_In_5",
+      "file": "Arona_r89_battle_in_5.ogg",
+      "textJp": "鋼鉄大陸から完全に、消えてしまいます。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a6/Arona_r89_battle_in_5.ogg",
+      "wikiBytes": 27077
+     },
+     {
+      "name": "R91_Battle_In_1",
+      "file": "Arona_r91_battle_in_1.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/b/b8/Arona_r91_battle_in_1.ogg",
+      "wikiBytes": 22414
+     },
+     {
+      "name": "R91_Battle_In_2",
+      "file": "Arona_r91_battle_in_2.ogg",
+      "textJp": null,
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/10/Arona_r91_battle_in_2.ogg",
+      "wikiBytes": 28600
      },
      {
       "name": "SchoolDungeon_Talk_1",
@@ -846,7 +916,7 @@
      {
       "name": "Work_In_3_1",
       "file": "Arona_Work_In_3_1.ogg",
-      "textJp": "どんなお仕事をされるんですか、先生。",
+      "textJp": "どのお仕事をされるんですか、先生？",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5b/Arona_Work_In_3_1.ogg",
       "wikiBytes": 23808
      },
@@ -1028,7 +1098,7 @@
      {
       "name": "Work_Talk_2",
       "file": "Arona_Work_Talk_2.ogg",
-      "textJp": "[USERNAME] 先生！ご希望のお仕事を選んでください。私が隣で手伝います！",
+      "textJp": "[USERNAME]先生！ご希望のお仕事を選んでください。私が隣で手伝います！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/6d/Arona_Work_Talk_2.ogg",
       "wikiBytes": 37508
      },
@@ -1115,6 +1185,48 @@
       "textJp": "…うーん。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/a5/Arona_Work_Watch_Talk_3.ogg",
       "wikiBytes": 12359
+     },
+     {
+      "name": "Work_WatchPot_In_1",
+      "file": "Arona_work_watchpot_in_1.ogg",
+      "textJp": "うーん……。",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/fc/Arona_work_watchpot_in_1.ogg",
+      "wikiBytes": 9154
+     },
+     {
+      "name": "Work_WatchPot_Talk_1",
+      "file": "Arona_work_watchpot_talk_1.ogg",
+      "textJp": "芽、いつでるんでしょうね？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/a/af/Arona_work_watchpot_talk_1.ogg",
+      "wikiBytes": 18608
+     },
+     {
+      "name": "Work_Watering_Exit_1",
+      "file": "Arona_work_watering_exit_1.ogg",
+      "textJp": "あっ！",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/11/Arona_work_watering_exit_1.ogg",
+      "wikiBytes": 6857
+     },
+     {
+      "name": "Work_Watering_In_1",
+      "file": "Arona_work_watering_in_1.ogg",
+      "textJp": "大きくなるんですよ～",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f7/Arona_work_watering_in_1.ogg",
+      "wikiBytes": 14375
+     },
+     {
+      "name": "Work_Watering_Talk_1",
+      "file": "Arona_work_watering_talk_1.ogg",
+      "textJp": "お水ですよ～",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e5/Arona_work_watering_talk_1.ogg",
+      "wikiBytes": 11793
+     },
+     {
+      "name": "Work_Watering_Talk_2",
+      "file": "Arona_work_watering_talk_2.ogg",
+      "textJp": "どんなお花が咲くのでしょう？",
+      "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/33/Arona_work_watering_talk_2.ogg",
+      "wikiBytes": 17696
      }
     ],
     "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
@@ -2439,9 +2551,72 @@
     "zipFile": null,
     "zipUrl": null,
     "zipBytes": null,
-    "clipCount": 48,
+    "clipCount": 62,
     "basis": "公式CDNに JP_Plana.zip 無し (HEAD 403)。wiki audioページ掲載oggのみ確認。",
     "clips": [
+     {
+      "name": "Academy_In_1",
+      "file": "np0035_academy_in_1.ogg",
+      "textJp": "おかえりなさい、先生。お仕事を選んでください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_In_2",
+      "file": "np0035_academy_in_2.ogg",
+      "textJp": "ここで先生のスケジュールを決めることができます。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_Talk_1",
+      "file": "np0035_academy_talk_1.ogg",
+      "textJp": "今日はどのお仕事から始めますか？",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_Talk_2",
+      "file": "np0035_academy_talk_2.ogg",
+      "textJp": "生徒さんたちがお待ちです。私は先生をサポートします。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_Talk_3",
+      "file": "np0035_academy_talk_3.ogg",
+      "textJp": "先生は……いつも通りですね。安心しました。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_Talk_4",
+      "file": "np0035_academy_talk_4.ogg",
+      "textJp": "待機中。自由にスケジュールを選んでください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_BossOperator_1",
+      "file": "np0035_bossoperator_1.ogg",
+      "textJp": "伝言。サポートドローンを使用し、脱出してほしいとのことです。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_BossOperator_2",
+      "file": "np0035_bossoperator_2.ogg",
+      "textJp": "確認。適切なエリアを生成し、攻撃に対応してください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Academy_BossOperator_3",
+      "file": "np0035_bossoperator_3.ogg",
+      "textJp": "肯定。灯火を攻撃する際は注意してください。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
      {
       "name": "Default_TTS",
       "file": "NP0035_Default_TTS.ogg",
@@ -2499,39 +2674,60 @@
       "wikiBytes": 38194
      },
      {
-      "name": "R53_2_Battle_in_1_1",
+      "name": "R53_2_Battle_In_1_1",
       "file": "NP0035_R53_2_Battle_in_1_1.ogg",
-      "textJp": "目標を識別。システムの箱を確認。対応レベルを最大に設定します。",
+      "textJp": "目標を識別、シッテムの箱を確認。対応レベルを最大に設定します。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/3/3a/NP0035_R53_2_Battle_in_1_1.ogg",
       "wikiBytes": 58934
      },
      {
-      "name": "R53_2_Battle_in_2_1",
+      "name": "R53_2_Battle_In_2_1",
       "file": "NP0035_R53_2_Battle_in_2_1.ogg",
-      "textJp": "目標を識別。メインオペレートシステム、アロナを確認。",
+      "textJp": "目標を識別、メインオペレータシステム、A.R.O.N.Aを確認。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/c/c9/NP0035_R53_2_Battle_in_2_1.ogg",
       "wikiBytes": 43709
      },
      {
       "name": "R53_2_Battle_Phase2_1",
       "file": "NP0035_R53_2_Battle_Phase2_1.ogg",
-      "textJp": "戦況を確認。対応タイプを変更。",
+      "textJp": "戦況を確認、対応タイプを変更。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/eb/NP0035_R53_2_Battle_Phase2_1.ogg",
       "wikiBytes": 33306
      },
      {
       "name": "R53_MainScenario_Battle_2",
       "file": "NP0035_R53_MainScenario_Battle_2.ogg",
-      "textJp": "目標の識別を完了。最終局面。緊急対応が必要。",
+      "textJp": "目標の識別を完了、最終局面、緊急対応が必要。",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/5/5c/NP0035_R53_MainScenario_Battle_2.ogg",
       "wikiBytes": 53624
      },
      {
       "name": "R53_MainScenario_Battle_7",
       "file": "NP0035_R53_MainScenario_Battle_7.ogg",
-      "textJp": "ウトナピシュティムよりエネルギーを探知。回避を。",
+      "textJp": "ウトナピシュティムよりエネルギを探知、回避を！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/d/df/NP0035_R53_MainScenario_Battle_7.ogg",
       "wikiBytes": 29849
+     },
+     {
+      "name": "R89_Battle_In_2",
+      "file": "np0035_r89_battle_in_2.ogg",
+      "textJp": "補足。ゲームで例えると、バフ効果です。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R89_Battle_In_6",
+      "file": "np0035_r89_battle_in_6.ogg",
+      "textJp": "肯定。ですから、私たちはすべてを記憶していきましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "R89_Battle_In_7",
+      "file": "np0035_r89_battle_in_7.ogg",
+      "textJp": "永遠にすら感じられた対立も、いつか、こうして克服できるのかもしれないのですから。",
+      "wikiUrl": null,
+      "wikiBytes": null
      },
      {
       "name": "Work_AronaSleepPeek_In_1_2",
@@ -2777,6 +2973,20 @@
       "textJp": "私も……一緒に……",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/68/NP0035_Work_Umbrella_Talk_2.ogg",
       "wikiBytes": 22386
+     },
+     {
+      "name": "Work_WatchPot_Exit_1",
+      "file": "np0035_work_watchpot_exit_1.ogg",
+      "textJp": "あ。",
+      "wikiUrl": null,
+      "wikiBytes": null
+     },
+     {
+      "name": "Work_WatchPot_Talk_1",
+      "file": "np0035_work_watchpot_talk_1.ogg",
+      "textJp": "……もう少し、見守りましょう。",
+      "wikiUrl": null,
+      "wikiBytes": null
      }
     ],
     "clipsNote": null
@@ -3062,56 +3272,56 @@
      {
       "name": "Shop_In_1",
       "file": "Sora_Shop_In_1.ogg",
-      "textJp": "い、い、いらっしゃいませ、先生!",
+      "textJp": "い、い、いらっしゃいませ！ …先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/69/Sora_Shop_In_1.ogg",
       "wikiBytes": 32968
      },
      {
       "name": "Shop_In_2",
       "file": "Sora_Shop_In_2.ogg",
-      "textJp": "暇だなぁ…あ、あぁ!いつから来てました?",
+      "textJp": "暇だなぁ…。 …え、うわあ！？ い、いつから来てました？！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/f/f8/Sora_Shop_In_2.ogg",
       "wikiBytes": 44883
      },
      {
       "name": "Shop_Out_1",
       "file": "Sora_Shop_Out_1.ogg",
-      "textJp": "ありがとうございました。",
+      "textJp": "ありがとうございました！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/1/1a/Sora_Shop_Out_1.ogg",
       "wikiBytes": 16854
      },
      {
       "name": "Shop_Out_2",
       "file": "Sora_Shop_Out_2.ogg",
-      "textJp": "また来てくださいね、先生。",
+      "textJp": "また来てくださいね、先生！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/2/2e/Sora_Shop_Out_2.ogg",
       "wikiBytes": 21401
      },
      {
       "name": "Shop_Talk_1",
       "file": "Sora_Shop_Talk_1.ogg",
-      "textJp": "はっ!お、おでこは触らないでください。",
+      "textJp": "ひぁっ！お、おでこは触らないでください！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/6/61/Sora_Shop_Talk_1.ogg",
       "wikiBytes": 35165
      },
      {
       "name": "Shop_Talk_2",
       "file": "Sora_Shop_Talk_2.ogg",
-      "textJp": "任務には、その、じゅ、十分な準備が必要だと思います。",
+      "textJp": "任務には…その、じゅ、充分な準備が必要だと思います！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/96/Sora_Shop_Talk_2.ogg",
       "wikiBytes": 49784
      },
      {
       "name": "Shop_Talk_3",
       "file": "Sora_Shop_Talk_3.ogg",
-      "textJp": "ですから、いっぱい買った方がいいですよ。うちのお店のものは買った方が絶対にお得ですって。",
+      "textJp": "ですから…いっぱい買った方がいいですよ！うちのお店の物は買った方が絶対にお得ですって！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/83/Sora_Shop_Talk_3.ogg",
       "wikiBytes": 64901
      },
      {
       "name": "Shop_Talk_4",
       "file": "Sora_Shop_Talk_4.ogg",
-      "textJp": "あ、あの、そんなにじっと見つめられると困ってしまうのですが。",
+      "textJp": "あ、あの、そんなにじっと見つめられると困ってしまうのですが…！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/9/92/Sora_Shop_Talk_4.ogg",
       "wikiBytes": 52520
      },
@@ -3125,14 +3335,14 @@
      {
       "name": "Shop_Talk_6",
       "file": "Sora_Shop_Talk_6.ogg",
-      "textJp": "で、ですが、うちのお店はすごく良心的なお値段ですから。",
+      "textJp": "で、ですが…うちのお店は！すごく良心的なお値段ですから！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/8/8c/Sora_Shop_Talk_6.ogg",
       "wikiBytes": 47941
      },
      {
       "name": "Shop_Talk_7",
       "file": "Sora_Shop_Talk_7.ogg",
-      "textJp": "二十四時間いつでも訪問してください。コンビニみたいなものですから。",
+      "textJp": "24時間！いつでも訪問してください！コンビニみたいなものですから！",
       "wikiUrl": "https://static.wikitide.net/bluearchivewiki/e/e4/Sora_Shop_Talk_7.ogg",
       "wikiBytes": 45599
      }

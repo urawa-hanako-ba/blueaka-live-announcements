@@ -1,28 +1,30 @@
 {
- "generatedAt": "2026-12-22T20:42:34+09:00",
- "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
+ "generatedAt": "2026-12-23T23:31:16+09:00",
+ "catalogHash": "r99_avtjge578dl8bhnacer3",
  "category": "extra-stills",
  "source": {
-  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Catalog/MediaCatalog.bytes",
-  "catalogBytes": 707446,
-  "catalogLastModified": "Tue, 15 Dec 2026 02:15:26 GMT",
+  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Catalog/MediaCatalog.bytes",
+  "catalogBytes": 710511,
+  "catalogLastModified": "Wed, 23 Dec 2026 11:33:41 GMT",
   "diffAgainst": [
    "distribution/still-album-metadata.json",
    "voice/voice-metadata.json"
   ]
  },
  "summary": {
-  "files": 3,
-  "totalBytes": 1793335,
+  "files": 6,
+  "totalBytes": 41990370,
+  "headFailures": 0,
   "bgCs": 0,
-  "popup": 3,
-  "note": "2026-12-22整理後: 章へ振り分け・絆ストーリー紐付け済み分を除いた残り（振り分け先が特定できない分のみ）"
+  "popup": 6,
+  "groupNull": 6,
+  "note": "2026-12-22整理後＋2026-12-23夜: 章・絆・イベント866（popup365/366/367）へ振り分け済み分を除いた残り。popup372/373/374は新規だがイベント脚本未参照（絆等由来か未確認）のため未分類のまま収録"
  },
  "items": [
   {
    "file": "popup334_6.png",
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
    "bytes": 384100,
    "kind": "popup",
    "group": null
@@ -30,7 +32,7 @@
   {
    "file": "popup340.png",
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
    "bytes": 910137,
    "kind": "popup",
    "group": null
@@ -38,8 +40,32 @@
   {
    "file": "popup363.png",
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup363.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup363.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup363.png",
    "bytes": 499098,
+   "kind": "popup",
+   "group": null
+  },
+  {
+   "file": "popup372.png",
+   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup372.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup372.png",
+   "bytes": 39722207,
+   "kind": "popup",
+   "group": null
+  },
+  {
+   "file": "popup373.png",
+   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup373.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup373.png",
+   "bytes": 230380,
+   "kind": "popup",
+   "group": null
+  },
+  {
+   "file": "popup374.png",
+   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup374.png",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup374.png",
+   "bytes": 244448,
    "kind": "popup",
    "group": null
   }

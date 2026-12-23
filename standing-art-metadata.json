@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:00:55.922406+00:00",
+ "generatedAt": "2026-12-23T12:57:16.574942+00:00",
  "category": "standing-art",
  "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。",
  "source": {
@@ -9,8 +9,8 @@
  "unimplementedBasis": "bluearchive.wiki NPC一覧(2026-12-22確認)で学校所属のある名前付き生徒NPC。Schale DB生徒284名に含まれない。Arona/Plana/Sora・Gematria・Decagrammaton等はnpc側。",
  "summary": {
   "storyCostumes": {
-   "groups": 231,
-   "bytes": 216995926
+   "groups": 232,
+   "bytes": 218277553
   },
   "unimplemented": {
    "persons": 50,
@@ -21,8 +21,8 @@
    "groups": 141,
    "bytes": 96247712
   },
-  "totalGroups": 447,
-  "totalBytes": 371236332
+  "totalGroups": 448,
+  "totalBytes": 372517959
  },
  "storyCostumes": [
   {
@@ -1966,6 +1966,26 @@
    "studentIds": [
     20039,
     10145
+   ]
+  },
+  {
+   "wikiLabel": "Koharu (Gardening)",
+   "variantEn": "Gardening",
+   "isS2": false,
+   "isDiorama": false,
+   "image": {
+    "index": 0,
+    "file": "Koharu_(Gardening)_00.png",
+    "url": "https://static.wikitide.net/bluearchivewiki/1/1a/Koharu_%28Gardening%29_00.png",
+    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/1/1a/Koharu_%28Gardening%29_00.png/320px-Koharu_%28Gardening%29_00.png",
+    "width": 1106,
+    "height": 2560,
+    "bytes": 1281627
+   },
+   "baseNameEn": "Koharu",
+   "studentIds": [
+    10020,
+    16013
    ]
   },
   {

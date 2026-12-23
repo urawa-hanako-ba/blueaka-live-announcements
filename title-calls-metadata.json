@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-22T08:48:16+09:00",
- "catalogHash": "r98_nzbtmfbfyrvgb29on4l9",
+ "generatedAt": "2026-12-23T23:25:21+09:00",
+ "catalogHash": "r99_avtjge578dl8bhnacer3",
  "category": "title-calls",
  "source": {
-  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Catalog/MediaCatalog.bytes",
-  "catalogBytes": 707446,
-  "catalogLastModified": "Tue, 15 Dec 2026 02:15:26 GMT",
+  "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Catalog/MediaCatalog.bytes",
+  "catalogBytes": 710511,
+  "catalogLastModified": "Wed, 23 Dec 2026 11:33:41 GMT",
   "diffAgainst": [
    "distribution/still-album-metadata.json",
    "voice/voice-metadata.json"
   ]
  },
  "summary": {
-  "files": 283,
-  "totalBytes": 5205670,
+  "files": 285,
+  "totalBytes": 5247023,
   "headFailures": 0,
   "nameJpNull": 0
  },
@@ -21,7 +21,7 @@
   {
    "file": "Airi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Airi/Airi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Airi/Airi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Airi/Airi_Title.ogg",
    "bytes": 15663,
    "studentId": 23000,
    "nameJp": "アイリ"
@@ -29,7 +29,7 @@
   {
    "file": "Akane_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Akane/Akane_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Akane/Akane_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Akane/Akane_Title.ogg",
    "bytes": 12729,
    "studentId": 13000,
    "nameJp": "アカネ"
@@ -37,7 +37,7 @@
   {
    "file": "Akari_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Akari/Akari_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Akari/Akari_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Akari/Akari_Title.ogg",
    "bytes": 18986,
    "studentId": 13002,
    "nameJp": "アカリ"
@@ -45,7 +45,7 @@
   {
    "file": "Ako_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Ako/Ako_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Ako/Ako_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Ako/Ako_Title.ogg",
    "bytes": 12957,
    "studentId": 20008,
    "nameJp": "アコ"
@@ -53,7 +53,7 @@
   {
    "file": "Aris_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Aris/Aris_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Aris/Aris_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Aris/Aris_Title.ogg",
    "bytes": 11767,
    "studentId": 10015,
    "nameJp": "アリス"
@@ -61,7 +61,7 @@
   {
    "file": "AruNewyear_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_AruNewyear/AruNewyear_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_AruNewyear/AruNewyear_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_AruNewyear/AruNewyear_Title.ogg",
    "bytes": 13712,
    "studentId": 10031,
    "nameJp": "アル（正月）"
@@ -69,7 +69,7 @@
   {
    "file": "Aru_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Aru/Aru_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Aru/Aru_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Aru/Aru_Title.ogg",
    "bytes": 14932,
    "studentId": 10000,
    "nameJp": "アル"
@@ -77,7 +77,7 @@
   {
    "file": "Asuna_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Asuna/Asuna_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Asuna/Asuna_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Asuna/Asuna_Title.ogg",
    "bytes": 12892,
    "studentId": 16001,
    "nameJp": "アスナ"
@@ -85,7 +85,7 @@
   {
    "file": "Atsuko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Atsuko/Atsuko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Atsuko/Atsuko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Atsuko/Atsuko_Title.ogg",
    "bytes": 13014,
    "studentId": 10042,
    "nameJp": "アツコ"
@@ -93,7 +93,7 @@
   {
    "file": "Ayane_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Ayane/Ayane_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Ayane/Ayane_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Ayane/Ayane_Title.ogg",
    "bytes": 11252,
    "studentId": 23005,
    "nameJp": "アヤネ"
@@ -101,7 +101,7 @@
   {
    "file": "AzusaSwimsuit_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_AzusaSwimsuit/AzusaSwimsuit_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_AzusaSwimsuit/AzusaSwimsuit_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_AzusaSwimsuit/AzusaSwimsuit_Title.ogg",
    "bytes": 11538,
    "studentId": 10021,
    "nameJp": "アズサ（水着）"
@@ -109,7 +109,7 @@
   {
    "file": "Azusa_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Azusa/Azusa_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Azusa/Azusa_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Azusa/Azusa_Title.ogg",
    "bytes": 11969,
    "studentId": 10019,
    "nameJp": "アズサ"
@@ -117,7 +117,7 @@
   {
    "file": "CH0058_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0058/CH0058_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0058/CH0058_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0058/CH0058_Title.ogg",
    "bytes": 12977,
    "studentId": 20005,
    "nameJp": "ヒフミ（水着）"
@@ -125,7 +125,7 @@
   {
    "file": "CH0060_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0060/CH0060_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0060/CH0060_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0060/CH0060_Title.ogg",
    "bytes": 37474,
    "studentId": 16005,
    "nameJp": "ツルギ（水着）"
@@ -133,7 +133,7 @@
   {
    "file": "CH0061_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0061/CH0061_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0061/CH0061_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0061/CH0061_Title.ogg",
    "bytes": 12565,
    "studentId": 20004,
    "nameJp": "マシロ（水着）"
@@ -141,7 +141,7 @@
   {
    "file": "CH0063_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0063/CH0063_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0063/CH0063_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0063/CH0063_Title.ogg",
    "bytes": 17635,
    "studentId": 10022,
    "nameJp": "ヒナ（水着）"
@@ -149,7 +149,7 @@
   {
    "file": "CH0064_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0064/CH0064_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0064/CH0064_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0064/CH0064_Title.ogg",
    "bytes": 11740,
    "studentId": 10023,
    "nameJp": "イオリ（水着）"
@@ -157,7 +157,7 @@
   {
    "file": "CH0066_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0066/CH0066_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0066/CH0066_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0066/CH0066_Title.ogg",
    "bytes": 12285,
    "studentId": 10025,
    "nameJp": "シュン（幼女）"
@@ -165,7 +165,7 @@
   {
    "file": "CH0069_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0069/CH0069_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0069/CH0069_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0069/CH0069_Title.ogg",
    "bytes": 16272,
    "studentId": 10059,
    "nameJp": "ミカ"
@@ -173,7 +173,7 @@
   {
    "file": "CH0070_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0070/CH0070_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0070/CH0070_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0070/CH0070_Title.ogg",
    "bytes": 15724,
    "studentId": 10110,
    "nameJp": "セイア"
@@ -181,7 +181,7 @@
   {
    "file": "CH0071_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0071/CH0071_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0071/CH0071_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0071/CH0071_Title.ogg",
    "bytes": 27210,
    "studentId": 10077,
    "nameJp": "イチカ"
@@ -189,7 +189,7 @@
   {
    "file": "CH0079_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0079/CH0079_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0079/CH0079_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0079/CH0079_Title.ogg",
    "bytes": 28476,
    "studentId": 20033,
    "nameJp": "マコト"
@@ -197,7 +197,7 @@
   {
    "file": "CH0080_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0080/CH0080_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0080/CH0080_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0080/CH0080_Title.ogg",
    "bytes": 16857,
    "studentId": 20040,
    "nameJp": "サツキ"
@@ -205,7 +205,7 @@
   {
    "file": "CH0081_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0081/CH0081_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0081/CH0081_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0081/CH0081_Title.ogg",
    "bytes": 12695,
    "studentId": 20012,
    "nameJp": "セナ"
@@ -213,7 +213,7 @@
   {
    "file": "CH0082_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0082/CH0082_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0082/CH0082_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0082/CH0082_Title.ogg",
    "bytes": 16887,
    "studentId": 10113,
    "nameJp": "セナ（私服）"
@@ -221,7 +221,7 @@
   {
    "file": "CH0086_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0086/CH0086_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0086/CH0086_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0086/CH0086_Title.ogg",
    "bytes": 12666,
    "studentId": 10064,
    "nameJp": "カヨコ（正月）"
@@ -229,7 +229,7 @@
   {
    "file": "CH0087_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0087/CH0087_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0087/CH0087_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0087/CH0087_Title.ogg",
    "bytes": 22105,
    "studentId": 20025,
    "nameJp": "ハルカ（正月）"
@@ -237,7 +237,7 @@
   {
    "file": "CH0088_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0088/CH0088_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0088/CH0088_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0088/CH0088_Title.ogg",
    "bytes": 18519,
    "studentId": 10060,
    "nameJp": "メグ"
@@ -245,7 +245,7 @@
   {
    "file": "CH0089_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0089/CH0089_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0089/CH0089_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0089/CH0089_Title.ogg",
    "bytes": 47493,
    "studentId": 10078,
    "nameJp": "カスミ"
@@ -253,7 +253,7 @@
   {
    "file": "CH0092_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0092/CH0092_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0092/CH0092_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0092/CH0092_Title.ogg",
    "bytes": 19935,
    "studentId": 10044,
    "nameJp": "ノノミ（水着）"
@@ -261,7 +261,7 @@
   {
    "file": "CH0095_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0095/CH0095_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0095/CH0095_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0095/CH0095_Title.ogg",
    "bytes": 11229,
    "studentId": 10052,
    "nameJp": "ノア"
@@ -269,7 +269,7 @@
   {
    "file": "CH0098_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0098/CH0098_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0098/CH0098_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0098/CH0098_Title.ogg",
    "bytes": 18662,
    "studentId": 10028,
    "nameJp": "アスナ（バニーガール）"
@@ -277,7 +277,7 @@
   {
    "file": "CH0099_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0099/CH0099_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0099/CH0099_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0099/CH0099_Title.ogg",
    "bytes": 14860,
    "studentId": 20019,
    "nameJp": "アカネ（バニーガール）"
@@ -285,7 +285,7 @@
   {
    "file": "CH0100_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0100/CH0100_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0100/CH0100_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0100/CH0100_Title.ogg",
    "bytes": 11712,
    "studentId": 10027,
    "nameJp": "カリン（バニーガール）"
@@ -293,7 +293,7 @@
   {
    "file": "CH0101_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0101/CH0101_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0101/CH0101_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0101/CH0101_Title.ogg",
    "bytes": 12547,
    "studentId": 10026,
    "nameJp": "ネル（バニーガール）"
@@ -301,7 +301,7 @@
   {
    "file": "CH0107_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0107/CH0107_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0107/CH0107_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0107/CH0107_Title.ogg",
    "bytes": 11794,
    "studentId": 10065,
    "nameJp": "カホ"
@@ -309,7 +309,7 @@
   {
    "file": "CH0109_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0109/CH0109_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0109/CH0109_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0109/CH0109_Title.ogg",
    "bytes": 29132,
    "studentId": 20046,
    "nameJp": "ニヤ"
@@ -317,7 +317,7 @@
   {
    "file": "CH0110_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0110/CH0110_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0110/CH0110_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0110/CH0110_Title.ogg",
    "bytes": 12987,
    "studentId": 10090,
    "nameJp": "ウミカ"
@@ -325,7 +325,7 @@
   {
    "file": "CH0113_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0113/CH0113_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0113/CH0113_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0113/CH0113_Title.ogg",
    "bytes": 21441,
    "studentId": 16009,
    "nameJp": "ミチル"
@@ -333,7 +333,7 @@
   {
    "file": "CH0114_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0114/CH0114_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0114/CH0114_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0114/CH0114_Title.ogg",
    "bytes": 18626,
    "studentId": 10040,
    "nameJp": "ツクヨ"
@@ -341,7 +341,7 @@
   {
    "file": "CH0123_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0123/CH0123_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0123/CH0123_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0123/CH0123_Title.ogg",
    "bytes": 31017,
    "studentId": 20031,
    "nameJp": "シグレ（温泉）"
@@ -349,7 +349,7 @@
   {
    "file": "CH0124_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0124/CH0124_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0124/CH0124_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0124/CH0124_Title.ogg",
    "bytes": 31402,
    "studentId": 10075,
    "nameJp": "メル"
@@ -357,7 +357,7 @@
   {
    "file": "CH0135_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0135/CH0135_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0135/CH0135_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0135/CH0135_Title.ogg",
    "bytes": 11470,
    "studentId": 10069,
    "nameJp": "ルミ"
@@ -365,7 +365,7 @@
   {
    "file": "CH0137_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0137/CH0137_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0137/CH0137_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0137/CH0137_Title.ogg",
    "bytes": 13387,
    "studentId": 10050,
    "nameJp": "ココナ"
@@ -373,7 +373,7 @@
   {
    "file": "CH0138_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0138/CH0138_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0138/CH0138_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0138/CH0138_Title.ogg",
    "bytes": 16093,
    "studentId": 10070,
    "nameJp": "ミナ"
@@ -381,7 +381,7 @@
   {
    "file": "CH0139_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0139/CH0139_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0139/CH0139_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0139/CH0139_Title.ogg",
    "bytes": 18933,
    "studentId": 20039,
    "nameJp": "キサキ"
@@ -389,7 +389,7 @@
   {
    "file": "CH0141_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0141/CH0141_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0141/CH0141_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0141/CH0141_Title.ogg",
    "bytes": 21560,
    "studentId": 16008,
    "nameJp": "フブキ"
@@ -397,7 +397,7 @@
   {
    "file": "CH0144_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0144/CH0144_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0144/CH0144_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0144/CH0144_Title.ogg",
    "bytes": 12389,
    "studentId": 20014,
    "nameJp": "サキ"
@@ -405,7 +405,7 @@
   {
    "file": "CH0145_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0145/CH0145_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0145/CH0145_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0145/CH0145_Title.ogg",
    "bytes": 22938,
    "studentId": 10039,
    "nameJp": "ミユ"
@@ -413,7 +413,7 @@
   {
    "file": "CH0152_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0152/CH0152_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0152/CH0152_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0152/CH0152_Title.ogg",
    "bytes": 12778,
    "studentId": 10058,
    "nameJp": "ミネ"
@@ -421,7 +421,7 @@
   {
    "file": "CH0155_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0155/CH0155_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0155/CH0155_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0155/CH0155_Title.ogg",
    "bytes": 29508,
    "studentId": 10029,
    "nameJp": "ナツ"
@@ -429,7 +429,7 @@
   {
    "file": "CH0156_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0156/CH0156_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0156/CH0156_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0156/CH0156_Title.ogg",
    "bytes": 26460,
    "studentId": 20016,
    "nameJp": "イロハ"
@@ -437,7 +437,7 @@
   {
    "file": "CH0158_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0158/CH0158_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0158/CH0158_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0158/CH0158_Title.ogg",
    "bytes": 15226,
    "studentId": 20041,
    "nameJp": "リオ"
@@ -445,7 +445,7 @@
   {
    "file": "CH0159_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0159/CH0159_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0159/CH0159_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0159/CH0159_Title.ogg",
    "bytes": 26370,
    "studentId": 20020,
    "nameJp": "ヒマリ"
@@ -453,7 +453,7 @@
   {
    "file": "CH0160_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0160/CH0160_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0160/CH0160_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0160/CH0160_Title.ogg",
    "bytes": 13698,
    "studentId": 20013,
    "nameJp": "チヒロ"
@@ -461,7 +461,7 @@
   {
    "file": "CH0161_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0161/CH0161_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0161/CH0161_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0161/CH0161_Title.ogg",
    "bytes": 34390,
    "studentId": 10081,
    "nameJp": "ユカリ"
@@ -469,7 +469,7 @@
   {
    "file": "CH0163_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0163/CH0163_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0163/CH0163_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0163/CH0163_Title.ogg",
    "bytes": 14848,
    "studentId": 10030,
    "nameJp": "チナツ（温泉）"
@@ -477,7 +477,7 @@
   {
    "file": "CH0164_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0164/CH0164_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0164/CH0164_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0164/CH0164_Title.ogg",
    "bytes": 14176,
    "studentId": 20009,
    "nameJp": "チェリノ（温泉）"
@@ -485,7 +485,7 @@
   {
    "file": "CH0165_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0165/CH0165_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0165/CH0165_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0165/CH0165_Title.ogg",
    "bytes": 14396,
    "studentId": 20010,
    "nameJp": "ノドカ（温泉）"
@@ -493,7 +493,7 @@
   {
    "file": "CH0166_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0166/CH0166_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0166/CH0166_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0166/CH0166_Title.ogg",
    "bytes": 14824,
    "studentId": 16018,
    "nameJp": "ラブ"
@@ -501,7 +501,7 @@
   {
    "file": "CH0167_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0167/CH0167_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0167/CH0167_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0167/CH0167_Title.ogg",
    "bytes": 19774,
    "studentId": 10068,
    "nameJp": "レイサ"
@@ -509,7 +509,7 @@
   {
    "file": "CH0169_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0169/CH0169_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0169/CH0169_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0169/CH0169_Title.ogg",
    "bytes": 27409,
    "studentId": 10035,
    "nameJp": "ウイ"
@@ -517,7 +517,7 @@
   {
    "file": "CH0170_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0170/CH0170_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0170/CH0170_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0170/CH0170_Title.ogg",
    "bytes": 13624,
    "studentId": 20023,
    "nameJp": "カンナ"
@@ -525,7 +525,7 @@
   {
    "file": "CH0172_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0172/CH0172_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0172/CH0172_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0172/CH0172_Title.ogg",
    "bytes": 12723,
    "studentId": 10139,
    "nameJp": "ニコ"
@@ -533,7 +533,7 @@
   {
    "file": "CH0173_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0173/CH0173_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0173/CH0173_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0173/CH0173_Title.ogg",
    "bytes": 11875,
    "studentId": 10140,
    "nameJp": "クルミ"
@@ -541,7 +541,7 @@
   {
    "file": "CH0174_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0174/CH0174_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0174/CH0174_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0174/CH0174_Title.ogg",
    "bytes": 13407,
    "studentId": 16020,
    "nameJp": "オトギ"
@@ -549,7 +549,7 @@
   {
    "file": "CH0175_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0175/CH0175_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0175/CH0175_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0175/CH0175_Title.ogg",
    "bytes": 25231,
    "studentId": 10043,
    "nameJp": "ワカモ（水着）"
@@ -557,7 +557,7 @@
   {
    "file": "CH0176_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0176/CH0176_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0176/CH0176_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0176/CH0176_Title.ogg",
    "bytes": 13108,
    "studentId": 26007,
    "nameJp": "アヤネ（水着）"
@@ -565,7 +565,7 @@
   {
    "file": "CH0177_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0177/CH0177_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0177/CH0177_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0177/CH0177_Title.ogg",
    "bytes": 12420,
    "studentId": 20022,
    "nameJp": "フウカ（正月）"
@@ -573,7 +573,7 @@
   {
    "file": "CH0178_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0178/CH0178_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0178/CH0178_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0178/CH0178_Title.ogg",
    "bytes": 29622,
    "studentId": 10047,
    "nameJp": "チセ（水着）"
@@ -581,7 +581,7 @@
   {
    "file": "CH0179_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0179/CH0179_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0179/CH0179_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0179/CH0179_Title.ogg",
    "bytes": 18278,
    "studentId": 10046,
    "nameJp": "イズナ（水着）"
@@ -589,7 +589,7 @@
   {
    "file": "CH0180_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0180/CH0180_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0180/CH0180_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0180/CH0180_Title.ogg",
    "bytes": 16654,
    "studentId": 26008,
    "nameJp": "シズコ（水着）"
@@ -597,7 +597,7 @@
   {
    "file": "CH0181_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0181/CH0181_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0181/CH0181_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0181/CH0181_Title.ogg",
    "bytes": 22218,
    "studentId": 16010,
    "nameJp": "ヒビキ（応援団）"
@@ -605,7 +605,7 @@
   {
    "file": "CH0182_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0182/CH0182_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0182/CH0182_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0182/CH0182_Title.ogg",
    "bytes": 11997,
    "studentId": 10051,
    "nameJp": "ウタハ（応援団）"
@@ -613,7 +613,7 @@
   {
    "file": "CH0183_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0183/CH0183_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0183/CH0183_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0183/CH0183_Title.ogg",
    "bytes": 19802,
    "studentId": 20029,
    "nameJp": "ミモリ（水着）"
@@ -621,7 +621,7 @@
   {
    "file": "CH0184_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0184/CH0184_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0184/CH0184_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0184/CH0184_Title.ogg",
    "bytes": 11554,
    "studentId": 10053,
    "nameJp": "ユウカ（体操服）"
@@ -629,7 +629,7 @@
   {
    "file": "CH0185_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0185/CH0185_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0185/CH0185_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0185/CH0185_Title.ogg",
    "bytes": 27170,
    "studentId": 10076,
    "nameJp": "コトリ（応援団）"
@@ -637,7 +637,7 @@
   {
    "file": "CH0186_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0186/CH0186_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0186/CH0186_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0186/CH0186_Title.ogg",
    "bytes": 11981,
    "studentId": 10054,
    "nameJp": "マリー（体操服）"
@@ -645,7 +645,7 @@
   {
    "file": "CH0187_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0187/CH0187_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0187/CH0187_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0187/CH0187_Title.ogg",
    "bytes": 11349,
    "studentId": 10062,
    "nameJp": "トキ"
@@ -653,7 +653,7 @@
   {
    "file": "CH0188_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0188/CH0188_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0188/CH0188_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0188/CH0188_Title.ogg",
    "bytes": 12083,
    "studentId": 20027,
    "nameJp": "シロコ（水着）"
@@ -661,7 +661,7 @@
   {
    "file": "CH0189_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0189/CH0189_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0189/CH0189_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0189/CH0189_Title.ogg",
    "bytes": 15389,
    "studentId": 20036,
    "nameJp": "セリカ（水着）"
@@ -669,7 +669,7 @@
   {
    "file": "CH0190_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0190/CH0190_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0190/CH0190_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0190/CH0190_Title.ogg",
    "bytes": 12860,
    "studentId": 16011,
    "nameJp": "ハスミ（体操服）"
@@ -677,7 +677,7 @@
   {
    "file": "CH0191_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0191/CH0191_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0191/CH0191_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0191/CH0191_Title.ogg",
    "bytes": 14030,
    "studentId": 10057,
    "nameJp": "ハルナ（正月）"
@@ -685,7 +685,7 @@
   {
    "file": "CH0192_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0192/CH0192_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0192/CH0192_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0192/CH0192_Title.ogg",
    "bytes": 14484,
    "studentId": 16012,
    "nameJp": "ジュンコ（正月）"
@@ -693,7 +693,7 @@
   {
    "file": "CH0193_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0193/CH0193_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0193/CH0193_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0193/CH0193_Title.ogg",
    "bytes": 13118,
    "studentId": 20030,
    "nameJp": "ハルナ（体操服）"
@@ -701,7 +701,7 @@
   {
    "file": "CH0194_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0194/CH0194_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0194/CH0194_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0194/CH0194_Title.ogg",
    "bytes": 15507,
    "studentId": 10056,
    "nameJp": "セリナ（クリスマス）"
@@ -709,7 +709,7 @@
   {
    "file": "CH0195_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0195/CH0195_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0195/CH0195_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0195/CH0195_Title.ogg",
    "bytes": 17057,
    "studentId": 20021,
    "nameJp": "ハナエ（クリスマス）"
@@ -717,7 +717,7 @@
   {
    "file": "CH0196_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0196/CH0196_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0196/CH0196_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0196/CH0196_Title.ogg",
    "bytes": 17939,
    "studentId": 20034,
    "nameJp": "アカリ（正月）"
@@ -725,7 +725,7 @@
   {
    "file": "CH0197_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0197/CH0197_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0197/CH0197_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0197/CH0197_Title.ogg",
    "bytes": 17905,
    "studentId": 20043,
    "nameJp": "イズミ（正月）"
@@ -733,7 +733,7 @@
   {
    "file": "CH0198_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0198/CH0198_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0198/CH0198_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0198/CH0198_Title.ogg",
    "bytes": 16807,
    "studentId": 10063,
    "nameJp": "コユキ"
@@ -741,7 +741,7 @@
   {
    "file": "CH0200_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0200/CH0200_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0200/CH0200_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0200/CH0200_Title.ogg",
    "bytes": 13897,
    "studentId": 10066,
    "nameJp": "アリス（メイド）"
@@ -749,7 +749,7 @@
   {
    "file": "CH0201_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0201/CH0201_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0201/CH0201_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0201/CH0201_Title.ogg",
    "bytes": 24985,
    "studentId": 10094,
    "nameJp": "モモイ（メイド）"
@@ -757,7 +757,7 @@
   {
    "file": "CH0202_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0202/CH0202_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0202/CH0202_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0202/CH0202_Title.ogg",
    "bytes": 17000,
    "studentId": 10095,
    "nameJp": "ミドリ（メイド）"
@@ -765,7 +765,7 @@
   {
    "file": "CH0203_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0203/CH0203_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0203/CH0203_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0203/CH0203_Title.ogg",
    "bytes": 18473,
    "studentId": 26009,
    "nameJp": "ユズ（メイド）"
@@ -773,7 +773,7 @@
   {
    "file": "CH0204_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0204/CH0204_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0204/CH0204_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0204/CH0204_Title.ogg",
    "bytes": 33399,
    "studentId": 10073,
    "nameJp": "ウイ（水着）"
@@ -781,7 +781,7 @@
   {
    "file": "CH0205_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0205/CH0205_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0205/CH0205_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0205/CH0205_Title.ogg",
    "bytes": 18868,
    "studentId": 16013,
    "nameJp": "コハル（水着）"
@@ -789,7 +789,7 @@
   {
    "file": "CH0209_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0209/CH0209_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0209/CH0209_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0209/CH0209_Title.ogg",
    "bytes": 18108,
    "studentId": 10074,
    "nameJp": "ハナコ（水着）"
@@ -797,7 +797,7 @@
   {
    "file": "CH0210_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0210/CH0210_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0210/CH0210_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0210/CH0210_Title.ogg",
    "bytes": 13433,
    "studentId": 20028,
    "nameJp": "ヒナタ（水着）"
@@ -805,7 +805,7 @@
   {
    "file": "CH0211_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0211/CH0211_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0211/CH0211_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0211/CH0211_Title.ogg",
    "bytes": 12968,
    "studentId": 10067,
    "nameJp": "トキ（バニーガール）"
@@ -813,7 +813,7 @@
   {
    "file": "CH0214_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0214/CH0214_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0214/CH0214_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0214/CH0214_Title.ogg",
    "bytes": 17596,
    "studentId": 20026,
    "nameJp": "ミノリ"
@@ -821,7 +821,7 @@
   {
    "file": "CH0215_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0215/CH0215_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0215/CH0215_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0215/CH0215_Title.ogg",
    "bytes": 12125,
    "studentId": 10071,
    "nameJp": "ミヤコ（水着）"
@@ -829,7 +829,7 @@
   {
    "file": "CH0216_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0216/CH0216_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0216/CH0216_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0216/CH0216_Title.ogg",
    "bytes": 18073,
    "studentId": 10097,
    "nameJp": "モエ（水着）"
@@ -837,7 +837,7 @@
   {
    "file": "CH0217_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0217/CH0217_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0217/CH0217_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0217/CH0217_Title.ogg",
    "bytes": 14711,
    "studentId": 10072,
    "nameJp": "サキ（水着）"
@@ -845,7 +845,7 @@
   {
    "file": "CH0218_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0218/CH0218_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0218/CH0218_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0218/CH0218_Title.ogg",
    "bytes": 25286,
    "studentId": 26010,
    "nameJp": "ミユ（水着）"
@@ -853,7 +853,7 @@
   {
    "file": "CH0219_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0219/CH0219_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0219/CH0219_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0219/CH0219_Title.ogg",
    "bytes": 16018,
    "studentId": 20032,
    "nameJp": "エイミ（水着）"
@@ -861,7 +861,7 @@
   {
    "file": "CH0220_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0220/CH0220_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0220/CH0220_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0220/CH0220_Title.ogg",
    "bytes": 17989,
    "studentId": 10092,
    "nameJp": "ヨシミ（バンド）"
@@ -869,7 +869,7 @@
   {
    "file": "CH0221_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0221/CH0221_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0221/CH0221_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0221/CH0221_Title.ogg",
    "bytes": 32353,
    "studentId": 10120,
    "nameJp": "ナツ（バンド）"
@@ -877,7 +877,7 @@
   {
    "file": "CH0222_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0222/CH0222_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0222/CH0222_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0222/CH0222_Title.ogg",
    "bytes": 13302,
    "studentId": 10119,
    "nameJp": "ナグサ"
@@ -885,7 +885,7 @@
   {
    "file": "CH0224_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0224/CH0224_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0224/CH0224_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0224/CH0224_Title.ogg",
    "bytes": 16519,
    "studentId": 10082,
    "nameJp": "レンゲ"
@@ -893,7 +893,7 @@
   {
    "file": "CH0225_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0225/CH0225_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0225/CH0225_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0225/CH0225_Title.ogg",
    "bytes": 17034,
    "studentId": 10083,
    "nameJp": "キキョウ"
@@ -901,7 +901,7 @@
   {
    "file": "CH0228_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0228/CH0228_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0228/CH0228_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0228/CH0228_Title.ogg",
    "bytes": 26856,
    "studentId": 20052,
    "nameJp": "ヤクモ"
@@ -909,7 +909,7 @@
   {
    "file": "CH0229_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0229/CH0229_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0229/CH0229_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0229/CH0229_Title.ogg",
    "bytes": 19873,
    "studentId": 10131,
    "nameJp": "タカネ"
@@ -917,7 +917,7 @@
   {
    "file": "CH0230_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0230/CH0230_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0230/CH0230_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0230/CH0230_Title.ogg",
    "bytes": 13156,
    "studentId": 10086,
    "nameJp": "ヒナ（ドレス）"
@@ -925,7 +925,7 @@
   {
    "file": "CH0231_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0231/CH0231_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0231/CH0231_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0231/CH0231_Title.ogg",
    "bytes": 16900,
    "studentId": 10087,
    "nameJp": "アコ（ドレス）"
@@ -933,7 +933,7 @@
   {
    "file": "CH0232_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0232/CH0232_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0232/CH0232_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0232/CH0232_Title.ogg",
    "bytes": 18802,
    "studentId": 10084,
    "nameJp": "コタマ（キャンプ）"
@@ -941,7 +941,7 @@
   {
    "file": "CH0233_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0233/CH0233_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0233/CH0233_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0233/CH0233_Title.ogg",
    "bytes": 13978,
    "studentId": 10085,
    "nameJp": "ハレ（キャンプ）"
@@ -949,7 +949,7 @@
   {
    "file": "CH0235_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0235/CH0235_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0235/CH0235_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0235/CH0235_Title.ogg",
    "bytes": 19594,
    "studentId": 20042,
    "nameJp": "マキ（キャンプ）"
@@ -957,7 +957,7 @@
   {
    "file": "CH0238_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0238/CH0238_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0238/CH0238_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0238/CH0238_Title.ogg",
    "bytes": 22607,
    "studentId": 10107,
    "nameJp": "チアキ"
@@ -965,7 +965,7 @@
   {
    "file": "CH0239_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0239/CH0239_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0239/CH0239_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0239/CH0239_Title.ogg",
    "bytes": 16057,
    "studentId": 10088,
    "nameJp": "カヨコ（ドレス）"
@@ -973,7 +973,7 @@
   {
    "file": "CH0240_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0240/CH0240_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0240/CH0240_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0240/CH0240_Title.ogg",
    "bytes": 24675,
    "studentId": 10089,
    "nameJp": "アル（ドレス）"
@@ -981,7 +981,7 @@
   {
    "file": "CH0242_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0242/CH0242_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0242/CH0242_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0242/CH0242_Title.ogg",
    "bytes": 22308,
    "studentId": 10117,
    "nameJp": "ヒカリ"
@@ -989,7 +989,7 @@
   {
    "file": "CH0243_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0243/CH0243_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0243/CH0243_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0243/CH0243_Title.ogg",
    "bytes": 18673,
    "studentId": 10118,
    "nameJp": "ノゾミ"
@@ -997,7 +997,7 @@
   {
    "file": "CH0245_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0245/CH0245_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0245/CH0245_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0245/CH0245_Title.ogg",
    "bytes": 17338,
    "studentId": 10115,
    "nameJp": "レイ"
@@ -1005,7 +1005,7 @@
   {
    "file": "CH0246_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0246/CH0246_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0246/CH0246_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0246/CH0246_Title.ogg",
    "bytes": 24208,
    "studentId": 20059,
    "nameJp": "ムツキ（ドレス）"
@@ -1013,7 +1013,7 @@
   {
    "file": "CH0247_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0247/CH0247_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0247/CH0247_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0247/CH0247_Title.ogg",
    "bytes": 27060,
    "studentId": 10141,
    "nameJp": "ハルカ（ドレス）"
@@ -1021,7 +1021,7 @@
   {
    "file": "CH0250_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0250/CH0250_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0250/CH0250_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0250/CH0250_Title.ogg",
    "bytes": 37924,
    "studentId": 10091,
    "nameJp": "カズサ（バンド）"
@@ -1029,7 +1029,7 @@
   {
    "file": "CH0251_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0251/CH0251_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0251/CH0251_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0251/CH0251_Title.ogg",
    "bytes": 23932,
    "studentId": 16015,
    "nameJp": "アイリ（バンド）"
@@ -1037,7 +1037,7 @@
   {
    "file": "CH0252_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0252/CH0252_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0252/CH0252_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0252/CH0252_Title.ogg",
    "bytes": 24011,
    "studentId": 10152,
    "nameJp": "ツムギ"
@@ -1045,7 +1045,7 @@
   {
    "file": "CH0255_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0255/CH0255_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0255/CH0255_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0255/CH0255_Title.ogg",
    "bytes": 41013,
    "studentId": 20035,
    "nameJp": "ツバキ（ガイド）"
@@ -1053,7 +1053,7 @@
   {
    "file": "CH0257_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0257/CH0257_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0257/CH0257_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0257/CH0257_Title.ogg",
    "bytes": 25688,
    "studentId": 20045,
    "nameJp": "フィーナ（ガイド）"
@@ -1061,7 +1061,7 @@
   {
    "file": "CH0258_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0258/CH0258_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0258/CH0258_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0258/CH0258_Title.ogg",
    "bytes": 12850,
    "studentId": 10098,
    "nameJp": "ホシノ（臨戦）"
@@ -1069,7 +1069,7 @@
   {
    "file": "CH0259_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0259/CH0259_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0259/CH0259_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0259/CH0259_Title.ogg",
    "bytes": 28277,
    "studentId": 10116,
    "nameJp": "サオリ（ドレス）"
@@ -1077,7 +1077,7 @@
   {
    "file": "CH0260_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0260/CH0260_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0260/CH0260_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0260/CH0260_Title.ogg",
    "bytes": 16387,
    "studentId": 10096,
    "nameJp": "カンナ（水着）"
@@ -1085,7 +1085,7 @@
   {
    "file": "CH0261_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0261/CH0261_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0261/CH0261_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0261/CH0261_Title.ogg",
    "bytes": 20137,
    "studentId": 20037,
    "nameJp": "フブキ（水着）"
@@ -1093,7 +1093,7 @@
   {
    "file": "CH0262_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0262/CH0262_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0262/CH0262_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0262/CH0262_Title.ogg",
    "bytes": 19633,
    "studentId": 26012,
    "nameJp": "キリノ（水着）"
@@ -1101,7 +1101,7 @@
   {
    "file": "CH0263_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0263/CH0263_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0263/CH0263_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0263/CH0263_Title.ogg",
    "bytes": 13356,
    "studentId": 10100,
    "nameJp": "シロコ＊テラー"
@@ -1109,7 +1109,7 @@
   {
    "file": "CH0264_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0264/CH0264_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0264/CH0264_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0264/CH0264_Title.ogg",
    "bytes": 21889,
    "studentId": 10137,
    "nameJp": "コノカ"
@@ -1117,7 +1117,7 @@
   {
    "file": "CH0266_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0266/CH0266_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0266/CH0266_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0266/CH0266_Title.ogg",
    "bytes": 16993,
    "studentId": 10101,
    "nameJp": "サオリ（水着）"
@@ -1125,7 +1125,7 @@
   {
    "file": "CH0267_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0267/CH0267_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0267/CH0267_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0267/CH0267_Title.ogg",
    "bytes": 15716,
    "studentId": 26013,
    "nameJp": "アツコ（水着）"
@@ -1133,7 +1133,7 @@
   {
    "file": "CH0268_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0268/CH0268_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0268/CH0268_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0268/CH0268_Title.ogg",
    "bytes": 20143,
    "studentId": 20049,
    "nameJp": "ミサキ（水着）"
@@ -1141,7 +1141,7 @@
   {
    "file": "CH0269_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0269/CH0269_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0269/CH0269_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0269/CH0269_Title.ogg",
    "bytes": 25630,
    "studentId": 10102,
    "nameJp": "ヒヨリ（水着）"
@@ -1149,7 +1149,7 @@
   {
    "file": "CH0270_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0270/CH0270_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0270/CH0270_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0270/CH0270_Title.ogg",
    "bytes": 17968,
    "studentId": 10103,
    "nameJp": "マリナ（チーパオ）"
@@ -1157,7 +1157,7 @@
   {
    "file": "CH0271_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0271/CH0271_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0271/CH0271_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0271/CH0271_Title.ogg",
    "bytes": 17421,
    "studentId": 20038,
    "nameJp": "トモエ（チーパオ）"
@@ -1165,7 +1165,7 @@
   {
    "file": "CH0273_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0273/CH0273_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0273/CH0273_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0273/CH0273_Title.ogg",
    "bytes": 12609,
    "studentId": 10105,
    "nameJp": "マリー（アイドル）"
@@ -1173,7 +1173,7 @@
   {
    "file": "CH0274_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0274/CH0274_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0274/CH0274_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0274/CH0274_Title.ogg",
    "bytes": 15954,
    "studentId": 10106,
    "nameJp": "サクラコ（アイドル）"
@@ -1181,7 +1181,7 @@
   {
    "file": "CH0275_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0275/CH0275_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0275/CH0275_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0275/CH0275_Title.ogg",
    "bytes": 14212,
    "studentId": 16016,
    "nameJp": "ミネ（アイドル）"
@@ -1189,7 +1189,7 @@
   {
    "file": "CH0280_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0280/CH0280_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0280/CH0280_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0280/CH0280_Title.ogg",
    "bytes": 21187,
    "studentId": 10111,
    "nameJp": "ネル（制服）"
@@ -1197,7 +1197,7 @@
   {
    "file": "CH0281_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0281/CH0281_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0281/CH0281_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0281/CH0281_Title.ogg",
    "bytes": 23696,
    "studentId": 10112,
    "nameJp": "アスナ（制服）"
@@ -1205,7 +1205,7 @@
   {
    "file": "CH0282_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0282/CH0282_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0282/CH0282_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0282/CH0282_Title.ogg",
    "bytes": 16032,
    "studentId": 26014,
    "nameJp": "カリン（制服）"
@@ -1213,7 +1213,7 @@
   {
    "file": "CH0284_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0284/CH0284_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0284/CH0284_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0284/CH0284_Title.ogg",
    "bytes": 15892,
    "studentId": 10108,
    "nameJp": "ユウカ（パジャマ）"
@@ -1221,7 +1221,7 @@
   {
    "file": "CH0285_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0285/CH0285_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0285/CH0285_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0285/CH0285_Title.ogg",
    "bytes": 18860,
    "studentId": 10109,
    "nameJp": "ノア（パジャマ）"
@@ -1229,7 +1229,7 @@
   {
    "file": "CH0286_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0286/CH0286_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0286/CH0286_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0286/CH0286_Title.ogg",
    "bytes": 19163,
    "studentId": 10114,
    "nameJp": "ジュリ（アルバイト）"
@@ -1237,7 +1237,7 @@
   {
    "file": "CH0287_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0287/CH0287_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0287/CH0287_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0287/CH0287_Title.ogg",
    "bytes": 16089,
    "studentId": 20044,
    "nameJp": "スミレ（アルバイト）"
@@ -1245,7 +1245,7 @@
   {
    "file": "CH0288_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0288/CH0288_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0288/CH0288_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0288/CH0288_Title.ogg",
    "bytes": 42740,
    "studentId": 16017,
    "nameJp": "アオバ"
@@ -1253,7 +1253,7 @@
   {
    "file": "CH0291_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0291/CH0291_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0291/CH0291_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0291/CH0291_Title.ogg",
    "bytes": 13500,
    "studentId": 10124,
    "nameJp": "ハスミ（水着）"
@@ -1261,7 +1261,7 @@
   {
    "file": "CH0292_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0292/CH0292_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0292/CH0292_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0292/CH0292_Title.ogg",
    "bytes": 19977,
    "studentId": 26015,
    "nameJp": "イチカ（水着）"
@@ -1269,7 +1269,7 @@
   {
    "file": "CH0293_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0293/CH0293_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0293/CH0293_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0293/CH0293_Title.ogg",
    "bytes": 25136,
    "studentId": 20048,
    "nameJp": "ナギサ（水着）"
@@ -1277,7 +1277,7 @@
   {
    "file": "CH0294_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0294/CH0294_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0294/CH0294_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0294/CH0294_Title.ogg",
    "bytes": 24956,
    "studentId": 10122,
    "nameJp": "ミカ（水着）"
@@ -1285,7 +1285,7 @@
   {
    "file": "CH0295_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0295/CH0295_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0295/CH0295_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0295/CH0295_Title.ogg",
    "bytes": 13740,
    "studentId": 10123,
    "nameJp": "セイア（水着）"
@@ -1293,7 +1293,7 @@
   {
    "file": "CH0296_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0296/CH0296_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0296/CH0296_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0296/CH0296_Title.ogg",
    "bytes": 28924,
    "studentId": 20053,
    "nameJp": "ミチル（ドレス）"
@@ -1301,7 +1301,7 @@
   {
    "file": "CH0297_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0297/CH0297_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0297/CH0297_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0297/CH0297_Title.ogg",
    "bytes": 14399,
    "studentId": 10132,
    "nameJp": "ツクヨ（ドレス）"
@@ -1309,7 +1309,7 @@
   {
    "file": "CH0300_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0300/CH0300_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0300/CH0300_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0300/CH0300_Title.ogg",
    "bytes": 16992,
    "studentId": 20047,
    "nameJp": "キキョウ（水着）"
@@ -1317,7 +1317,7 @@
   {
    "file": "CH0301_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0301/CH0301_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0301/CH0301_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0301/CH0301_Title.ogg",
    "bytes": 29184,
    "studentId": 10121,
    "nameJp": "ユカリ（水着）"
@@ -1325,7 +1325,7 @@
   {
    "file": "CH0302_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0302/CH0302_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0302/CH0302_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0302/CH0302_Title.ogg",
    "bytes": 17800,
    "studentId": 13014,
    "nameJp": "レンゲ（水着）"
@@ -1333,7 +1333,7 @@
   {
    "file": "CH0303_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0303/CH0303_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0303/CH0303_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0303/CH0303_Title.ogg",
    "bytes": 18581,
    "studentId": 10142,
    "nameJp": "ナグサ（水着）"
@@ -1341,7 +1341,7 @@
   {
    "file": "CH0304_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0304/CH0304_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0304/CH0304_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0304/CH0304_Title.ogg",
    "bytes": 26902,
    "studentId": 10125,
    "nameJp": "エリ"
@@ -1349,7 +1349,7 @@
   {
    "file": "CH0305_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0305/CH0305_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0305/CH0305_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0305/CH0305_Title.ogg",
    "bytes": 19578,
    "studentId": 10138,
    "nameJp": "レナ"
@@ -1357,7 +1357,7 @@
   {
    "file": "CH0306_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0306/CH0306_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0306/CH0306_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0306/CH0306_Title.ogg",
    "bytes": 31660,
    "studentId": 10126,
    "nameJp": "カノエ"
@@ -1365,7 +1365,7 @@
   {
    "file": "CH0307_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0307/CH0307_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0307/CH0307_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0307/CH0307_Title.ogg",
    "bytes": 28535,
    "studentId": 20057,
    "nameJp": "アカネ（制服）"
@@ -1373,7 +1373,7 @@
   {
    "file": "CH0309_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0309/CH0309_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0309/CH0309_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0309/CH0309_Title.ogg",
    "bytes": 23125,
    "studentId": 10130,
    "nameJp": "スバル"
@@ -1381,7 +1381,7 @@
   {
    "file": "CH0310_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0310/CH0310_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0310/CH0310_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0310/CH0310_Title.ogg",
    "bytes": 19785,
    "studentId": 20056,
    "nameJp": "コユキ（パジャマ）"
@@ -1389,7 +1389,7 @@
   {
    "file": "CH0317_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0317/CH0317_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0317/CH0317_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0317/CH0317_Title.ogg",
    "bytes": 19955,
    "studentId": 10127,
    "nameJp": "ミヨ"
@@ -1397,7 +1397,7 @@
   {
    "file": "CH0318_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0318/CH0318_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0318/CH0318_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0318/CH0318_Title.ogg",
    "bytes": 23419,
    "studentId": 10128,
    "nameJp": "フユ"
@@ -1405,7 +1405,7 @@
   {
    "file": "CH0319_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0319/CH0319_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0319/CH0319_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0319/CH0319_Title.ogg",
    "bytes": 24251,
    "studentId": 20050,
    "nameJp": "リツ"
@@ -1413,7 +1413,7 @@
   {
    "file": "CH0320_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0320/CH0320_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0320/CH0320_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0320/CH0320_Title.ogg",
    "bytes": 13143,
    "studentId": 10151,
    "nameJp": "アンナ"
@@ -1421,7 +1421,7 @@
   {
    "file": "CH0321_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0321/CH0321_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0321/CH0321_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0321/CH0321_Title.ogg",
    "bytes": 30983,
    "studentId": 20062,
    "nameJp": "エリナ"
@@ -1429,7 +1429,7 @@
   {
    "file": "CH0322_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0322/CH0322_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0322/CH0322_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0322/CH0322_Title.ogg",
    "bytes": 19074,
    "studentId": 26017,
    "nameJp": "ラナ"
@@ -1437,7 +1437,7 @@
   {
    "file": "CH0325_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0325/CH0325_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0325/CH0325_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0325/CH0325_Title.ogg",
    "bytes": 25732,
    "studentId": 10129,
    "nameJp": "スズミ（マジカル）"
@@ -1445,7 +1445,7 @@
   {
    "file": "CH0326_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0326/CH0326_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0326/CH0326_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0326/CH0326_Title.ogg",
    "bytes": 15751,
    "studentId": 20051,
    "nameJp": "レイサ（マジカル）"
@@ -1453,7 +1453,7 @@
   {
    "file": "CH0327_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0327/CH0327_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0327/CH0327_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0327/CH0327_Title.ogg",
    "bytes": 33514,
    "studentId": 10155,
    "nameJp": "シミコ（マジカル）"
@@ -1461,7 +1461,7 @@
   {
    "file": "CH0328_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0328/CH0328_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0328/CH0328_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0328/CH0328_Title.ogg",
    "bytes": 21802,
    "studentId": 20061,
    "nameJp": "カスミ（水着）"
@@ -1469,7 +1469,7 @@
   {
    "file": "CH0331_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0331/CH0331_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0331/CH0331_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0331/CH0331_Title.ogg",
    "bytes": 12413,
    "studentId": 10133,
    "nameJp": "リオ（臨戦）"
@@ -1477,7 +1477,7 @@
   {
    "file": "CH0332_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0332/CH0332_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0332/CH0332_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0332/CH0332_Title.ogg",
    "bytes": 16116,
    "studentId": 20054,
    "nameJp": "ヒマリ（臨戦）"
@@ -1485,7 +1485,7 @@
   {
    "file": "CH0333_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0333/CH0333_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0333/CH0333_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0333/CH0333_Title.ogg",
    "bytes": 15482,
    "studentId": 16019,
    "nameJp": "トキ（臨戦）"
@@ -1493,7 +1493,7 @@
   {
    "file": "CH0334_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0334/CH0334_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0334/CH0334_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0334/CH0334_Title.ogg",
    "bytes": 15043,
    "studentId": 10134,
    "nameJp": "アリス（臨戦）"
@@ -1501,7 +1501,7 @@
   {
    "file": "CH0335_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0335/CH0335_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0335/CH0335_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0335/CH0335_Title.ogg",
    "bytes": 37222,
    "studentId": 10135,
    "nameJp": "ケイ"
@@ -1509,7 +1509,7 @@
   {
    "file": "CH0336_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0336/CH0336_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0336/CH0336_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0336/CH0336_Title.ogg",
    "bytes": 30253,
    "studentId": 20055,
    "nameJp": "ユズ（臨戦）"
@@ -1517,7 +1517,7 @@
   {
    "file": "CH0337_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0337/CH0337_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0337/CH0337_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0337/CH0337_Title.ogg",
    "bytes": 16980,
    "studentId": 10136,
    "nameJp": "エイミ（臨戦）"
@@ -1525,7 +1525,7 @@
   {
    "file": "CH0339_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0339/CH0339_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0339/CH0339_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0339/CH0339_Title.ogg",
    "bytes": 12822,
    "studentId": 10154,
    "nameJp": "マナミ"
@@ -1533,7 +1533,7 @@
   {
    "file": "CH0340_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0340/CH0340_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0340/CH0340_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0340/CH0340_Title.ogg",
    "bytes": 22658,
    "studentId": 20064,
    "nameJp": "ウララ"
@@ -1541,7 +1541,7 @@
   {
    "file": "CH0344_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0344/CH0344_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0344/CH0344_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0344/CH0344_Title.ogg",
    "bytes": 32153,
    "studentId": 10146,
    "nameJp": "マコト（水着）"
@@ -1549,7 +1549,7 @@
   {
    "file": "CH0345_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0345/CH0345_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0345/CH0345_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0345/CH0345_Title.ogg",
    "bytes": 21839,
    "studentId": 10147,
    "nameJp": "サツキ（水着）"
@@ -1557,7 +1557,7 @@
   {
    "file": "CH0346_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0346/CH0346_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0346/CH0346_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0346/CH0346_Title.ogg",
    "bytes": 19280,
    "studentId": 10148,
    "nameJp": "イロハ（水着）"
@@ -1565,7 +1565,7 @@
   {
    "file": "CH0347_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0347/CH0347_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0347/CH0347_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0347/CH0347_Title.ogg",
    "bytes": 23831,
    "studentId": 20060,
    "nameJp": "イブキ（水着）"
@@ -1573,7 +1573,7 @@
   {
    "file": "CH0348_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0348/CH0348_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0348/CH0348_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0348/CH0348_Title.ogg",
    "bytes": 21336,
    "studentId": 26016,
    "nameJp": "チアキ（水着）"
@@ -1581,7 +1581,7 @@
   {
    "file": "CH0355_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0355/CH0355_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0355/CH0355_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0355/CH0355_Title.ogg",
    "bytes": 16662,
    "studentId": 10143,
    "nameJp": "シュン（水着）"
@@ -1589,7 +1589,7 @@
   {
    "file": "NP0288_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0355/NP0288_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0355/NP0288_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0355/NP0288_Title.ogg",
    "bytes": 17712,
    "studentId": 10143,
    "nameJp": "シュン（水着）"
@@ -1597,15 +1597,31 @@
   {
    "file": "CH0356_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0356/CH0356_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0356/CH0356_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0356/CH0356_Title.ogg",
    "bytes": 33415,
    "studentId": 10145,
    "nameJp": "キサキ（水着）"
   },
   {
+   "file": "CH0358_Title.ogg",
+   "path": "Prologue/Audio/VOC_JP/JP_CH0358/CH0358_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0358/CH0358_Title.ogg",
+   "bytes": 20153,
+   "studentId": 10156,
+   "nameJp": "イクミ"
+  },
+  {
+   "file": "CH0359_Title.ogg",
+   "path": "Prologue/Audio/VOC_JP/JP_CH0359/CH0359_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0359/CH0359_Title.ogg",
+   "bytes": 21200,
+   "studentId": 20065,
+   "nameJp": "マミ"
+  },
+  {
    "file": "CH0368_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0368/CH0368_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0368/CH0368_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0368/CH0368_Title.ogg",
    "bytes": 20804,
    "studentId": 10149,
    "nameJp": "ココロ"
@@ -1613,7 +1629,7 @@
   {
    "file": "CH0369_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0369/CH0369_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0369/CH0369_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0369/CH0369_Title.ogg",
    "bytes": 23118,
    "studentId": 10150,
    "nameJp": "コトネ"
@@ -1621,7 +1637,7 @@
   {
    "file": "CH0379_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0379/CH0379_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0379/CH0379_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0379/CH0379_Title.ogg",
    "bytes": 21617,
    "studentId": 10153,
    "nameJp": "ヒフミ（レーシング）"
@@ -1629,7 +1645,7 @@
   {
    "file": "CH0380_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH0380/CH0380_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH0380/CH0380_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH0380/CH0380_Title.ogg",
    "bytes": 10959,
    "studentId": 20063,
    "nameJp": "アズサ（レーシング）"
@@ -1637,7 +1653,7 @@
   {
    "file": "CH9996_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH9996/CH9996_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH9996/CH9996_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH9996/CH9996_Title.ogg",
    "bytes": 15666,
    "studentId": 26011,
    "nameJp": "佐天涙子"
@@ -1645,7 +1661,7 @@
   {
    "file": "CH9997_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH9997/CH9997_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH9997/CH9997_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH9997/CH9997_Title.ogg",
    "bytes": 17301,
    "studentId": 10080,
    "nameJp": "食蜂操祈"
@@ -1653,7 +1669,7 @@
   {
    "file": "CH9998_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH9998/CH9998_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH9998/CH9998_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH9998/CH9998_Title.ogg",
    "bytes": 14689,
    "studentId": 10079,
    "nameJp": "御坂美琴"
@@ -1661,7 +1677,7 @@
   {
    "file": "CH9999_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_CH9999/CH9999_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_CH9999/CH9999_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_CH9999/CH9999_Title.ogg",
    "bytes": 16864,
    "studentId": 20007,
    "nameJp": "初音ミク"
@@ -1669,7 +1685,7 @@
   {
    "file": "Cherino_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Cherino/Cherino_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Cherino/Cherino_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Cherino/Cherino_Title.ogg",
    "bytes": 28280,
    "studentId": 10017,
    "nameJp": "チェリノ"
@@ -1677,7 +1693,7 @@
   {
    "file": "Chinatsu_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Chinatsu/Chinatsu_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Chinatsu/Chinatsu_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Chinatsu/Chinatsu_Title.ogg",
    "bytes": 13084,
    "studentId": 26000,
    "nameJp": "チナツ"
@@ -1685,7 +1701,7 @@
   {
    "file": "Chise_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Chise/Chise_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Chise/Chise_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Chise/Chise_Title.ogg",
    "bytes": 17738,
    "studentId": 13001,
    "nameJp": "チセ"
@@ -1693,7 +1709,7 @@
   {
    "file": "Eimi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Eimi/Eimi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Eimi/Eimi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Eimi/Eimi_Title.ogg",
    "bytes": 14370,
    "studentId": 10001,
    "nameJp": "エイミ"
@@ -1701,7 +1717,7 @@
   {
    "file": "Fuuka_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Fuuka/Fuuka_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Fuuka/Fuuka_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Fuuka/Fuuka_Title.ogg",
    "bytes": 16686,
    "studentId": 23001,
    "nameJp": "フウカ"
@@ -1709,7 +1725,7 @@
   {
    "file": "Hanae_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hanae/Hanae_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hanae/Hanae_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hanae/Hanae_Title.ogg",
    "bytes": 11963,
    "studentId": 23002,
    "nameJp": "ハナエ"
@@ -1717,7 +1733,7 @@
   {
    "file": "Hanako_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hanako/Hanako_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hanako/Hanako_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hanako/Hanako_Title.ogg",
    "bytes": 12199,
    "studentId": 23007,
    "nameJp": "ハナコ"
@@ -1725,7 +1741,7 @@
   {
    "file": "Hare_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hare/Hare_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hare/Hare_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hare/Hare_Title.ogg",
    "bytes": 15169,
    "studentId": 23003,
    "nameJp": "ハレ"
@@ -1733,7 +1749,7 @@
   {
    "file": "Haruka_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Haruka/Haruka_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Haruka/Haruka_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Haruka/Haruka_Title.ogg",
    "bytes": 21443,
    "studentId": 16000,
    "nameJp": "ハルカ"
@@ -1741,7 +1757,7 @@
   {
    "file": "Haruna_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Haruna/Haruna_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Haruna/Haruna_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Haruna/Haruna_Title.ogg",
    "bytes": 13651,
    "studentId": 10002,
    "nameJp": "ハルナ"
@@ -1749,7 +1765,7 @@
   {
    "file": "Hasumi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hasumi/Hasumi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hasumi/Hasumi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hasumi/Hasumi_Title.ogg",
    "bytes": 14418,
    "studentId": 13003,
    "nameJp": "ハスミ"
@@ -1757,7 +1773,7 @@
   {
    "file": "Hibiki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hibiki/Hibiki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hibiki/Hibiki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hibiki/Hibiki_Title.ogg",
    "bytes": 16001,
    "studentId": 20000,
    "nameJp": "ヒビキ"
@@ -1765,7 +1781,7 @@
   {
    "file": "Hihumi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hihumi/Hihumi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hihumi/Hihumi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hihumi/Hihumi_Title.ogg",
    "bytes": 12696,
    "studentId": 10003,
    "nameJp": "ヒフミ"
@@ -1773,7 +1789,7 @@
   {
    "file": "Hina_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hina/Hina_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hina/Hina_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hina/Hina_Title.ogg",
    "bytes": 13614,
    "studentId": 10004,
    "nameJp": "ヒナ"
@@ -1781,7 +1797,7 @@
   {
    "file": "Hinata_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hinata/Hinata_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hinata/Hinata_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hinata/Hinata_Title.ogg",
    "bytes": 25341,
    "studentId": 10036,
    "nameJp": "ヒナタ"
@@ -1789,7 +1805,7 @@
   {
    "file": "Hiyori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hiyori/Hiyori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hiyori/Hiyori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hiyori/Hiyori_Title.ogg",
    "bytes": 40522,
    "studentId": 20017,
    "nameJp": "ヒヨリ"
@@ -1797,7 +1813,7 @@
   {
    "file": "HoshinoSwimsuit_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_HoshinoSwimsuit/HoshinoSwimsuit_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_HoshinoSwimsuit/HoshinoSwimsuit_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_HoshinoSwimsuit/HoshinoSwimsuit_Title.ogg",
    "bytes": 21886,
    "studentId": 10045,
    "nameJp": "ホシノ（水着）"
@@ -1805,7 +1821,7 @@
   {
    "file": "Hoshino_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Hoshino/Hoshino_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Hoshino/Hoshino_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Hoshino/Hoshino_Title.ogg",
    "bytes": 16483,
    "studentId": 10005,
    "nameJp": "ホシノ"
@@ -1813,7 +1829,7 @@
   {
    "file": "Ibuki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Ibuki/Ibuki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Ibuki/Ibuki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Ibuki/Ibuki_Title.ogg",
    "bytes": 24659,
    "studentId": 16014,
    "nameJp": "イブキ"
@@ -1821,7 +1837,7 @@
   {
    "file": "Iori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Iori/Iori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Iori/Iori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Iori/Iori_Title.ogg",
    "bytes": 12269,
    "studentId": 10006,
    "nameJp": "イオリ"
@@ -1829,7 +1845,7 @@
   {
    "file": "IzumiSwimsuit_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_IzumiSwimsuit/IzumiSwimsuit_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_IzumiSwimsuit/IzumiSwimsuit_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_IzumiSwimsuit/IzumiSwimsuit_Title.ogg",
    "bytes": 16867,
    "studentId": 16006,
    "nameJp": "イズミ（水着）"
@@ -1837,7 +1853,7 @@
   {
    "file": "Izumi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Izumi/Izumi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Izumi/Izumi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Izumi/Izumi_Title.ogg",
    "bytes": 18663,
    "studentId": 10009,
    "nameJp": "イズミ"
@@ -1845,7 +1861,7 @@
   {
    "file": "Izuna_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Izuna/Izuna_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Izuna/Izuna_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Izuna/Izuna_Title.ogg",
    "bytes": 16550,
    "studentId": 10014,
    "nameJp": "イズナ"
@@ -1853,7 +1869,7 @@
   {
    "file": "Juri_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Juri/Juri_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Juri/Juri_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Juri/Juri_Title.ogg",
    "bytes": 16547,
    "studentId": 26002,
    "nameJp": "ジュリ"
@@ -1861,7 +1877,7 @@
   {
    "file": "Kaede_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kaede/Kaede_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kaede/Kaede_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kaede/Kaede_Title.ogg",
    "bytes": 21452,
    "studentId": 20015,
    "nameJp": "カエデ"
@@ -1869,7 +1885,7 @@
   {
    "file": "Karin_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Karin/Karin_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Karin/Karin_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Karin/Karin_Title.ogg",
    "bytes": 11602,
    "studentId": 20001,
    "nameJp": "カリン"
@@ -1877,7 +1893,7 @@
   {
    "file": "Kayoko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kayoko/Kayoko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kayoko/Kayoko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kayoko/Kayoko_Title.ogg",
    "bytes": 13318,
    "studentId": 13005,
    "nameJp": "カヨコ"
@@ -1885,7 +1901,7 @@
   {
    "file": "Kazusa_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kazusa/Kazusa_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kazusa/Kazusa_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kazusa/Kazusa_Title.ogg",
    "bytes": 14043,
    "studentId": 10049,
    "nameJp": "カズサ"
@@ -1893,7 +1909,7 @@
   {
    "file": "Kirara_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kirara/Kirara_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kirara/Kirara_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kirara/Kirara_Title.ogg",
    "bytes": 17079,
    "studentId": 10093,
    "nameJp": "キララ"
@@ -1901,7 +1917,7 @@
   {
    "file": "Kirino_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kirino/Kirino_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kirino/Kirino_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kirino/Kirino_Title.ogg",
    "bytes": 10918,
    "studentId": 13012,
    "nameJp": "キリノ"
@@ -1909,7 +1925,7 @@
   {
    "file": "Koharu_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Koharu/Koharu_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Koharu/Koharu_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Koharu/Koharu_Title.ogg",
    "bytes": 11988,
    "studentId": 10020,
    "nameJp": "コハル"
@@ -1917,7 +1933,7 @@
   {
    "file": "Kotama_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kotama/Kotama_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kotama/Kotama_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kotama/Kotama_Title.ogg",
    "bytes": 17119,
    "studentId": 26001,
    "nameJp": "コタマ"
@@ -1925,7 +1941,7 @@
   {
    "file": "Kotori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Kotori/Kotori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Kotori/Kotori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Kotori/Kotori_Title.ogg",
    "bytes": 21895,
    "studentId": 16002,
    "nameJp": "コトリ"
@@ -1933,7 +1949,7 @@
   {
    "file": "Maki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Maki/Maki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Maki/Maki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Maki/Maki_Title.ogg",
    "bytes": 13275,
    "studentId": 10007,
    "nameJp": "マキ"
@@ -1941,7 +1957,7 @@
   {
    "file": "Mari_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Mari/Mari_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Mari/Mari_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Mari/Mari_Title.ogg",
    "bytes": 12089,
    "studentId": 23008,
    "nameJp": "マリー"
@@ -1949,7 +1965,7 @@
   {
    "file": "Marina_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Marina/Marina_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Marina/Marina_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Marina/Marina_Title.ogg",
    "bytes": 12472,
    "studentId": 10037,
    "nameJp": "マリナ"
@@ -1957,7 +1973,7 @@
   {
    "file": "Mashiro_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Mashiro/Mashiro_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Mashiro/Mashiro_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Mashiro/Mashiro_Title.ogg",
    "bytes": 11437,
    "studentId": 20003,
    "nameJp": "マシロ"
@@ -1965,7 +1981,7 @@
   {
    "file": "Midori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Midori/Midori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Midori/Midori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Midori/Midori_Title.ogg",
    "bytes": 14853,
    "studentId": 10016,
    "nameJp": "ミドリ"
@@ -1973,7 +1989,7 @@
   {
    "file": "Mimori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Mimori/Mimori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Mimori/Mimori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Mimori/Mimori_Title.ogg",
    "bytes": 12897,
    "studentId": 10034,
    "nameJp": "ミモリ"
@@ -1981,7 +1997,7 @@
   {
    "file": "Misaki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Misaki/Misaki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Misaki/Misaki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Misaki/Misaki_Title.ogg",
    "bytes": 13639,
    "studentId": 10041,
    "nameJp": "ミサキ"
@@ -1989,7 +2005,7 @@
   {
    "file": "Miyako_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Miyako/Miyako_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Miyako/Miyako_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Miyako/Miyako_Title.ogg",
    "bytes": 12952,
    "studentId": 10038,
    "nameJp": "ミヤコ"
@@ -1997,7 +2013,7 @@
   {
    "file": "Moe_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Moe/Moe_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Moe/Moe_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Moe/Moe_Title.ogg",
    "bytes": 18686,
    "studentId": 20018,
    "nameJp": "モエ"
@@ -2005,7 +2021,7 @@
   {
    "file": "Momiji_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Momiji/Momiji_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Momiji/Momiji_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Momiji/Momiji_Title.ogg",
    "bytes": 14745,
    "studentId": 13013,
    "nameJp": "モミジ"
@@ -2013,7 +2029,7 @@
   {
    "file": "Momoi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Momoi/Momoi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Momoi/Momoi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Momoi/Momoi_Title.ogg",
    "bytes": 16485,
    "studentId": 13011,
    "nameJp": "モモイ"
@@ -2021,7 +2037,7 @@
   {
    "file": "MutsukiNewyear_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_MutsukiNewyear/MutsukiNewyear_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_MutsukiNewyear/MutsukiNewyear_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_MutsukiNewyear/MutsukiNewyear_Title.ogg",
    "bytes": 21457,
    "studentId": 10032,
    "nameJp": "ムツキ（正月）"
@@ -2029,7 +2045,7 @@
   {
    "file": "Mutsuki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Mutsuki/Mutsuki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Mutsuki/Mutsuki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Mutsuki/Mutsuki_Title.ogg",
    "bytes": 12522,
    "studentId": 13006,
    "nameJp": "ムツキ"
@@ -2037,7 +2053,7 @@
   {
    "file": "Nagisa_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Nagisa/Nagisa_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Nagisa/Nagisa_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Nagisa/Nagisa_Title.ogg",
    "bytes": 14291,
    "studentId": 20024,
    "nameJp": "ナギサ"
@@ -2045,7 +2061,7 @@
   {
    "file": "Neru_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Neru/Neru_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Neru/Neru_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Neru/Neru_Title.ogg",
    "bytes": 13933,
    "studentId": 10008,
    "nameJp": "ネル"
@@ -2053,7 +2069,7 @@
   {
    "file": "Nodoka_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Nodoka/Nodoka_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Nodoka/Nodoka_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Nodoka/Nodoka_Title.ogg",
    "bytes": 16685,
    "studentId": 26006,
    "nameJp": "ノドカ"
@@ -2061,7 +2077,7 @@
   {
    "file": "Nonomi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Nonomi/Nonomi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Nonomi/Nonomi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Nonomi/Nonomi_Title.ogg",
    "bytes": 18179,
    "studentId": 13004,
    "nameJp": "ノノミ"
@@ -2069,7 +2085,7 @@
   {
    "file": "Pina_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Pina/Pina_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Pina/Pina_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Pina/Pina_Title.ogg",
    "bytes": 17759,
    "studentId": 16004,
    "nameJp": "フィーナ"
@@ -2077,7 +2093,7 @@
   {
    "file": "Sakurako_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Sakurako/Sakurako_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Sakurako/Sakurako_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Sakurako/Sakurako_Title.ogg",
    "bytes": 12520,
    "studentId": 10061,
    "nameJp": "サクラコ"
@@ -2085,7 +2101,7 @@
   {
    "file": "Saori_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Saori/Saori_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Saori/Saori_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Saori/Saori_Title.ogg",
    "bytes": 12013,
    "studentId": 10048,
    "nameJp": "サオリ"
@@ -2093,7 +2109,7 @@
   {
    "file": "SayaCasual_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_SayaCasual/SayaCasual_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_SayaCasual/SayaCasual_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_SayaCasual/SayaCasual_Title.ogg",
    "bytes": 14798,
    "studentId": 20006,
    "nameJp": "サヤ（私服）"
@@ -2101,7 +2117,7 @@
   {
    "file": "Saya_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Saya/Saya_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Saya/Saya_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Saya/Saya_Title.ogg",
    "bytes": 13970,
    "studentId": 20002,
    "nameJp": "サヤ"
@@ -2109,7 +2125,7 @@
   {
    "file": "SerikaNewyear_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_SerikaNewyear/SerikaNewyear_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_SerikaNewyear/SerikaNewyear_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_SerikaNewyear/SerikaNewyear_Title.ogg",
    "bytes": 13872,
    "studentId": 20011,
    "nameJp": "セリカ（正月）"
@@ -2117,7 +2133,7 @@
   {
    "file": "Serika_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Serika/Serika_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Serika/Serika_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Serika/Serika_Title.ogg",
    "bytes": 12568,
    "studentId": 13008,
    "nameJp": "セリカ"
@@ -2125,7 +2141,7 @@
   {
    "file": "Serina_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Serina/Serina_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Serina/Serina_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Serina/Serina_Title.ogg",
    "bytes": 12669,
    "studentId": 26003,
    "nameJp": "セリナ"
@@ -2133,7 +2149,7 @@
   {
    "file": "Shigure_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Shigure/Shigure_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Shigure/Shigure_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Shigure/Shigure_Title.ogg",
    "bytes": 13803,
    "studentId": 10055,
    "nameJp": "シグレ"
@@ -2141,7 +2157,7 @@
   {
    "file": "Shimiko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Shimiko/Shimiko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Shimiko/Shimiko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Shimiko/Shimiko_Title.ogg",
    "bytes": 14350,
    "studentId": 26004,
    "nameJp": "シミコ"
@@ -2149,7 +2165,7 @@
   {
    "file": "ShirokoRidingSuit_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_ShirokoRidingSuit/ShirokoRidingSuit_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_ShirokoRidingSuit/ShirokoRidingSuit_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_ShirokoRidingSuit/ShirokoRidingSuit_Title.ogg",
    "bytes": 11461,
    "studentId": 10024,
    "nameJp": "シロコ（ライディング）"
@@ -2157,7 +2173,7 @@
   {
    "file": "Shiroko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Shiroko/Shiroko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Shiroko/Shiroko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Shiroko/Shiroko_Title.ogg",
    "bytes": 12296,
    "studentId": 10010,
    "nameJp": "シロコ"
@@ -2165,7 +2181,7 @@
   {
    "file": "Shizuko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Shizuko/Shizuko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Shizuko/Shizuko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Shizuko/Shizuko_Title.ogg",
    "bytes": 15290,
    "studentId": 23006,
    "nameJp": "シズコ"
@@ -2173,7 +2189,7 @@
   {
    "file": "Shun_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Shun/Shun_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Shun/Shun_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Shun/Shun_Title.ogg",
    "bytes": 18948,
    "studentId": 10011,
    "nameJp": "シュン"
@@ -2181,7 +2197,7 @@
   {
    "file": "Sumire_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Sumire/Sumire_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Sumire/Sumire_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Sumire/Sumire_Title.ogg",
    "bytes": 12167,
    "studentId": 10012,
    "nameJp": "スミレ"
@@ -2189,7 +2205,7 @@
   {
    "file": "Suzumi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Suzumi/Suzumi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Suzumi/Suzumi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Suzumi/Suzumi_Title.ogg",
    "bytes": 10891,
    "studentId": 16003,
    "nameJp": "スズミ"
@@ -2197,7 +2213,7 @@
   {
    "file": "Tomoe_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Tomoe/Tomoe_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Tomoe/Tomoe_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Tomoe/Tomoe_Title.ogg",
    "bytes": 12747,
    "studentId": 16007,
    "nameJp": "トモエ"
@@ -2205,7 +2221,7 @@
   {
    "file": "Tsubaki_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Tsubaki/Tsubaki_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Tsubaki/Tsubaki_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Tsubaki/Tsubaki_Title.ogg",
    "bytes": 27024,
    "studentId": 13009,
    "nameJp": "ツバキ"
@@ -2213,7 +2229,7 @@
   {
    "file": "Tsurugi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Tsurugi/Tsurugi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Tsurugi/Tsurugi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Tsurugi/Tsurugi_Title.ogg",
    "bytes": 24556,
    "studentId": 10013,
    "nameJp": "ツルギ"
@@ -2221,7 +2237,7 @@
   {
    "file": "Utaha_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Utaha/Utaha_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Utaha/Utaha_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Utaha/Utaha_Title.ogg",
    "bytes": 11769,
    "studentId": 23004,
    "nameJp": "ウタハ"
@@ -2229,7 +2245,7 @@
   {
    "file": "Wakamo_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Wakamo/Wakamo_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Wakamo/Wakamo_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Wakamo/Wakamo_Title.ogg",
    "bytes": 23758,
    "studentId": 10033,
    "nameJp": "ワカモ"
@@ -2237,7 +2253,7 @@
   {
    "file": "Yoshimi_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Yoshimi/Yoshimi_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Yoshimi/Yoshimi_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Yoshimi/Yoshimi_Title.ogg",
    "bytes": 12802,
    "studentId": 26005,
    "nameJp": "ヨシミ"
@@ -2245,7 +2261,7 @@
   {
    "file": "Yuuka_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Yuuka/Yuuka_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Yuuka/Yuuka_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Yuuka/Yuuka_Title.ogg",
    "bytes": 10628,
    "studentId": 13010,
    "nameJp": "ユウカ"
@@ -2253,7 +2269,7 @@
   {
    "file": "Yuzu_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Yuzu/Yuzu_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Yuzu/Yuzu_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Yuzu/Yuzu_Title.ogg",
    "bytes": 20442,
    "studentId": 10018,
    "nameJp": "ユズ"
@@ -2261,7 +2277,7 @@
   {
    "file": "Zunko_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_Zunko/Zunko_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_Zunko/Zunko_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_Zunko/Zunko_Title.ogg",
    "bytes": 17272,
    "studentId": 13007,
    "nameJp": "ジュンコ"
@@ -2269,7 +2285,7 @@
   {
    "file": "erika_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_erika/erika_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_erika/erika_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_erika/erika_Title.ogg",
    "bytes": 12966,
    "studentId": 20058,
    "nameJp": "エリカ"
@@ -2277,7 +2293,7 @@
   {
    "file": "reizyo_Title.ogg",
    "path": "Prologue/Audio/VOC_JP/JP_reizyo/reizyo_Title.ogg",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/Prologue/Audio/VOC_JP/JP_reizyo/reizyo_Title.ogg",
+   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Prologue/Audio/VOC_JP/JP_reizyo/reizyo_Title.ogg",
    "bytes": 17810,
    "studentId": 10104,
    "nameJp": "レイジョ"
