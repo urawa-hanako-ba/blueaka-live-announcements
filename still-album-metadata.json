@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:31:16+09:00",
+ "generatedAt": "2026-12-24T07:12:15+09:00",
  "sources": {
   "structure": "https://ba-l10n.cnfast.top/data/common/index_scenario_manifest_main.json / index_scenario_manifest_event.json",
   "scripts": "https://ba-l10n.cnfast.top/data/story/normal/{episodeId}.json",
@@ -8,7 +8,7 @@
   "eventLogos": "https://schaledb.com/images/eventlogo/Event_{eventId}.png",
   "videos": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/{Prologue|GameData}/Scenario/{Event|Main}/{groupId}_{Title|ED|MV|PV|SC}_Video.mp4 (official JP CDN, HEAD verified 2026-12-19)"
  },
- "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864. 【2026-12-22分類整理】絆ストーリー1,190話を抽出対象に追加し、参照popup/スチルを bondStills（生徒別）へ。スクリプト未参照BG_CSは同系列近傍番号の収録章が特定できる分を各章 unusedStills（章末・未使用/差分）へ振り分け、特定できない分のみ unclassified / extra-stills に残した。fileName/url/bytes は不変で再取得不要。 2026-12-23夜: catalogHash r98->r99（official-cdn URLのみ更新、bytes全件HEAD一致）。L10N manifest更新（event 866追加、15話）を受けイベント866「ENGAGE!」（正式タイトル未確認・暫定名、logoUrl=null）とpopup365/366/367、10060_Title_Video（帰属はmanifest実測）を追加。popup372/373/374はイベント脚本未参照のためextra-stillsに未分類のまま残置。bondStills/unusedStills/unclassified/手動追加分は不変。 2026-12-24: Schale DB更新（286名・イベント866）を受け、866正式名とロゴ（wiki Event Logo 866 Jp）を追補。",
+ "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864. 【2026-12-22分類整理】絆ストーリー1,190話を抽出対象に追加し、参照popup/スチルを bondStills（生徒別）へ。スクリプト未参照BG_CSは同系列近傍番号の収録章が特定できる分を各章 unusedStills（章末・未使用/差分）へ振り分け、特定できない分のみ unclassified / extra-stills に残した。fileName/url/bytes は不変で再取得不要。 2026-12-23夜: catalogHash r98->r99（official-cdn URLのみ更新、bytes全件HEAD一致）。L10N manifest更新（event 866追加、15話）を受けイベント866「ENGAGE!」（正式タイトル未確認・暫定名、logoUrl=null）とpopup365/366/367、10060_Title_Video（帰属はmanifest実測）を追加。popup372/373/374はイベント脚本未参照のためextra-stillsに未分類のまま残置。bondStills/unusedStills/unclassified/手動追加分は不変。 2026-12-24: Schale DB更新（286名・イベント866）を受け、866正式名とロゴ（wiki Event Logo 866 Jp）を追補。 【2026-12-24未分類再判定】最新脚本3,285話（メイン/イベント866含む2,087話＋絆1,198話、マミ/イクミ絆含む）を生テキスト＋bg Payload Idで再検索し、extra6件・unclassified18件の脚本参照は全件ゼロを確認。近傍番号と画像内容が一致する10件（popup334_6、Abydos_09〜11、Decagrammaton_01_Night、Event_31、Event_33、PR_04、PR_05、PV_19_2）を推定として各章unusedStillsへ移動（assignmentBasisに推定と明記）。残りextra5件・unclassified9件は候補が複数あるため未分類のまま。fileName/url/bytes不変、popup372はXMP除去版164,277 bytes維持。",
  "volumes": [
   {
    "id": "0",
@@ -359,6 +359,26 @@
        "urlSource": "svdex",
        "episodes": [],
        "assignmentBasis": "同系列・同番号 BG_CS_Gehenna_03_Letter.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PR_04.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_04.jpg",
+       "bytes": 163818,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: PR系列（プロローグ）のタブレット絵で、PR_00〜02,06〜13がプロローグ収録。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_PR_05.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_05.jpg",
+       "bytes": 232053,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: PR系列（プロローグ）のタブレット絵（起動画面）。脚本参照なし",
        "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
       }
      ]
@@ -816,7 +836,19 @@
       }
      ],
      "stillCount": 9,
-     "totalBytes": 2277562
+     "totalBytes": 2277562,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_PV_19_2.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_19_2.jpg",
+       "bytes": 356899,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: PV_19（シロコ自転車）の差分で、PV_19は当該章に収録。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     },
     {
      "id": "3",
@@ -2812,6 +2844,36 @@
        "urlSource": "svdex",
        "episodes": [],
        "assignmentBasis": "同系列・同番号 BG_CS_PV_23.jpg が当該章に収録",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_09.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_09.jpg",
+       "bytes": 203454,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: 同系列Abydos_12〜19が当該章（13は章末未使用）、09〜11はホシノ／写真立てで内容も連続。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_10.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_10.jpg",
+       "bytes": 197729,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: 同系列Abydos_12〜19が当該章、09〜11はホシノ／写真立てで内容も連続。脚本参照なし（Abydos_100系への部分一致は別ファイル）",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "BG_CS_Abydos_11.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_11.jpg",
+       "bytes": 163330,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: 同系列Abydos_12〜19が当該章、09〜11はホシノ／写真立てで内容も連続。脚本参照なし",
        "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
       }
      ]
@@ -12532,7 +12594,19 @@
       }
      ],
      "stillCount": 7,
-     "totalBytes": 2499071
+     "totalBytes": 2499071,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Decagrammaton_01_Night.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Decagrammaton_01_Night.jpg",
+       "bytes": 190595,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: Decagrammaton_01の夜差分で、01の初出が当該章。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     },
     {
      "id": "2",
@@ -16212,6 +16286,16 @@
        "urlSource": "official-cdn",
        "episodes": [],
        "assignmentBasis": "同系列の近傍番号が当該章に連続",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      },
+      {
+       "fileName": "popup334_6.png",
+       "type": "popup",
+       "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
+       "bytes": 384100,
+       "urlSource": "official-cdn",
+       "episodes": [],
+       "assignmentBasis": "推定: 同系列popup334_1〜5,7〜9が全て当該章に収録され、欠番の_6（シャム猫）。脚本参照なし",
        "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
       }
      ]
@@ -25236,7 +25320,19 @@
       }
      ],
      "stillCount": 2,
-     "totalBytes": 957262
+     "totalBytes": 957262,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Event_31.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_31.jpg",
+       "bytes": 439368,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: Event_30=837、Event_32=842の間。赤い中華風衣装の集合絵で、月華夢騒の内容と一致。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 2,
@@ -25964,7 +26060,19 @@
      ],
      "stills": [],
      "stillCount": 0,
-     "totalBytes": 0
+     "totalBytes": 0,
+     "unusedStills": [
+      {
+       "fileName": "BG_CS_Event_33.jpg",
+       "type": "still",
+       "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_33.jpg",
+       "bytes": 257419,
+       "urlSource": "svdex",
+       "episodes": [],
+       "assignmentBasis": "推定: Event_32=842、Event_34=844の連番で843に相当。脚本参照なし",
+       "note": "スクリプト未参照（差分・未使用カットと推測）。章末表示用"
+      }
+     ]
     }
    ],
    "stillCount": 0,
@@ -32049,66 +32157,10 @@
  ],
  "unclassified": [
   {
-   "fileName": "BG_CS_Abydos_09.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_09.jpg",
-   "bytes": 203454,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_10.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_10.jpg",
-   "bytes": 197729,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Abydos_11.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Abydos_11.jpg",
-   "bytes": 163330,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Decagrammaton_01_Night.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Decagrammaton_01_Night.jpg",
-   "bytes": 190595,
-   "urlSource": "svdex"
-  },
-  {
    "fileName": "BG_CS_Event_21.jpg",
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_Event_21.jpg",
    "bytes": 744678,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Event_31.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_31.jpg",
-   "bytes": 439368,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_Event_33.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_Event_33.jpg",
-   "bytes": 257419,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PR_04.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_04.jpg",
-   "bytes": 163818,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PR_05.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PR_05.jpg",
-   "bytes": 232053,
    "urlSource": "svdex"
   },
   {
@@ -32123,13 +32175,6 @@
    "type": "still",
    "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/CS/BG_CS_PV5_69.jpg",
    "bytes": 212665,
-   "urlSource": "svdex"
-  },
-  {
-   "fileName": "BG_CS_PV_19_2.jpg",
-   "type": "still",
-   "url": "https://ba.svdex.moe/data/jp/MediaResources/GameData/UIs/03_Scenario/01_Background/BG_CS_PV_19_2.jpg",
-   "bytes": 356899,
    "urlSource": "svdex"
   },
   {

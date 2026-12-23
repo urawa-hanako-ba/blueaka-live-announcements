@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:31:16+09:00",
+ "generatedAt": "2026-12-24T07:12:15+09:00",
  "catalogHash": "r99_avtjge578dl8bhnacer3",
  "category": "extra-stills",
  "source": {
@@ -12,23 +12,15 @@
   ]
  },
  "summary": {
-  "files": 6,
-  "totalBytes": 2432440,
+  "files": 5,
+  "totalBytes": 2048340,
   "headFailures": 0,
   "bgCs": 0,
-  "popup": 6,
-  "groupNull": 6,
-  "note": "2026-12-22整理後＋2026-12-23夜: 章・絆・イベント866（popup365/366/367）へ振り分け済み分を除いた残り。popup372/373/374は新規だがイベント脚本未参照（絆等由来か未確認）のため未分類のまま収録 2026-12-24: popup372.pngはXMP(iTXt)メタデータ除去版164,277 bytesを配布リポジトリassets/へ置きurl差し替え（画像同一、週次再生成でも維持）。"
+  "popup": 5,
+  "groupNull": 5,
+  "note": "2026-12-22整理後＋2026-12-23夜: 章・絆・イベント866（popup365/366/367）へ振り分け済み分を除いた残り。popup372/373/374は新規だがイベント脚本未参照（絆等由来か未確認）のため未分類のまま収録 2026-12-24: popup372.pngはXMP(iTXt)メタデータ除去版164,277 bytesを配布リポジトリassets/へ置きurl差し替え（画像同一、週次再生成でも維持）。 2026-12-24: popup334_6をVol.2オデュッセイア編章末unusedStillsへ推定移動し残り5件。popup372/373/374・popup340・popup363は脚本参照ゼロ・候補複数で未分類維持。"
  },
  "items": [
-  {
-   "file": "popup334_6.png",
-   "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
-   "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/UIs/03_Scenario/04_ScenarioImage/popup334_6.png",
-   "bytes": 384100,
-   "kind": "popup",
-   "group": null
-  },
   {
    "file": "popup340.png",
    "path": "GameData/UIs/03_Scenario/04_ScenarioImage/popup340.png",
