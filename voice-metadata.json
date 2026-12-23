@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23",
+ "generatedAt": "2026-12-24",
  "source": {
   "zipBase": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/VOC_JP/",
   "catalogHash": "r99_avtjge578dl8bhnacer3",
@@ -16,8 +16,8 @@
   "medianZipBytes": 3221451,
   "minZipBytes": 1439956,
   "maxZipBytes": 7671142,
-  "clips": 19379,
-  "transcribed": 18565,
+  "clips": 19557,
+  "transcribed": 18739,
   "sharedZips": [
    "JP_CH0258.zip (ホシノ臨戦 10098/10099)",
    "JP_CH0355.zip (シュン水着 10143/10144)"
@@ -55,7 +55,8 @@
     "ツルギ",
     "ユウカ"
    ],
-   "note": "2026-12-23実装モモコール。既存生徒zip内にvoicemailファイルとして追加済み（zip中央ディレクトリで実測）。台詞テキストはSchale voice.min.json未更新のためclips未収録。アプリは解凍後の一覧を正とすること。"
+   "note": "2026-12-23実装モモコール。既存生徒zip内にvoicemailファイルとして追加済み（zip中央ディレクトリで実測）。台詞テキストはSchale voice.min.json未更新のためclips未収録。アプリは解凍後の一覧を正とすること。",
+   "clipsText": "Schale DB voice.min.json 2026-12-24更新分にもvoicemail系台詞テキストなし（未収録）"
   },
   "notes": [
    "zip内にはvoice.min.json未収録のbattle/memoriallobby系oggも含まれる（サンプル2件で確認）。アプリは解凍後の一覧を正とし、メタデータのclipsは台詞テキスト表示用に使う。",
@@ -73419,9 +73420,556 @@
    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/VOC_JP/JP_CH0358.zip",
    "zipBytes": 5095060,
    "sharedZip": false,
-   "clipCount": 0,
-   "transcribedCount": 0,
-   "clips": []
+   "clipCount": 91,
+   "transcribedCount": 87,
+   "clips": [
+    {
+     "group": "UITitleIdle1",
+     "category": "Normal",
+     "file": "ch0358_title.ogg",
+     "text": "ブルーアーカイブ！うふふっ。"
+    },
+    {
+     "group": "CharacterGetIdle1",
+     "category": "Normal",
+     "file": "ch0358_gachaget.ogg",
+     "text": "こんにちはぁ～本日も良いお日柄ですねぇ。トリニティ総合学園、園芸部の部長、肥田イクミです～よろしくお願いいたしますね、先生。"
+    },
+    {
+     "group": "CafeIdle1",
+     "category": "Normal",
+     "file": "ch0358_cafe_monolog_1.ogg",
+     "text": "お肉が焼けるいい匂い……一体どこからしているのでしょう～？"
+    },
+    {
+     "group": "CafeIdle2",
+     "category": "Normal",
+     "file": "ch0358_cafe_monolog_2.ogg",
+     "text": "あら、この鉢植え……ちょっと元気がないみたいです。後でお手入れしてあげましょう～"
+    },
+    {
+     "group": "CafeIdle3",
+     "category": "Normal",
+     "file": "ch0358_cafe_monolog_3.ogg",
+     "text": "お野菜のジュース……うう……メニューからなくしてもらえないでしょうかぁ……。"
+    },
+    {
+     "group": "CafeIdle4",
+     "category": "Normal",
+     "file": "ch0358_cafe_monolog_4.ogg",
+     "text": "（ふかふかの場所があります……寝っ転がりたいです……）"
+    },
+    {
+     "group": "CafeIdle5",
+     "category": "Normal",
+     "file": "ch0358_cafe_monolog_5.ogg",
+     "text": "ニコライさんの新作グッズ……予約しないとですねぇ……。"
+    },
+    {
+     "group": "WeaponGetIdle1",
+     "category": "Normal",
+     "file": "ch0358_exweapon_get.ogg",
+     "text": "この子はわたくしの大切な相棒なんです。先代部長はわたくしによく仰っていました。 「裏切りには弾丸で応えなさい」、と。先生がわたくしにくださったのは信頼…… 誠心誠意、お応えしますねぇ♪ふふっ。"
+    },
+    {
+     "group": "Growup1",
+     "category": "Normal",
+     "file": "ch0358_growup_1.ogg",
+     "text": "ひゃっ……ふわぁ……。\n\rわたくしも、植物のようにすくすくと育っているのですねぇ～"
+    },
+    {
+     "group": "Growup2",
+     "category": "Normal",
+     "file": "ch0358_growup_2.ogg",
+     "text": "植物も生徒も、真心を込めたら応えてくれるもの。\n……先生、本当にありがとうございます。"
+    },
+    {
+     "group": "Growup3",
+     "category": "Normal",
+     "file": "ch0358_growup_3.ogg",
+     "text": "このご恩はいつか必ずお返しいたしますねぇ♪\n\rその……お肉でもいいでしょうかぁ？"
+    },
+    {
+     "group": "Growup4",
+     "category": "Normal",
+     "file": "ch0358_growup_4.ogg",
+     "text": "わたくし、一体どこまで成長してしまうのでしょうかぁ……？\n\rいえ、その……身長の話では、ありませんよぉ？"
+    },
+    {
+     "group": "RelationshipUp1",
+     "category": "Normal",
+     "file": "ch0358_relationship_up_1.ogg",
+     "text": "こちらにいらしてくださぁい、先生♪\n\rさあ、わたくしがぎゅーっとして差し上げます！"
+    },
+    {
+     "group": "RelationshipUp2",
+     "category": "Normal",
+     "file": "ch0358_relationship_up_2.ogg",
+     "text": "ふふ……先生のおそばは、とてもぽかぽかしますねぇ。\n日当たりの良い場所でのんびりしているお花の気持ちになります～"
+    },
+    {
+     "group": "RelationshipUp3",
+     "category": "Normal",
+     "file": "ch0358_relationship_up_3.ogg",
+     "text": "わたくしが甘えても……見捨てたりなんてしませんよねぇ？\nふふっ……そのお言葉を信じていますからねぇ？\nほら、ダラ～ッとしましょう？"
+    },
+    {
+     "group": "RelationshipUp4",
+     "category": "Normal",
+     "file": "ch0358_relationship_up_4.ogg",
+     "text": "先生はわたくしの太陽……\n\rな、なんでもありません！\n\r聞かなかったことにしてくださぁい……。"
+    },
+    {
+     "group": "BattleBuffed1",
+     "category": "Battle",
+     "file": "ch0358_battle_buffed_1.ogg",
+     "text": "ひゃっ！力が溢れてきます！"
+    },
+    {
+     "group": "BattleBuffSelf1",
+     "category": "Battle",
+     "file": "ch0358_battle_buffself_1.ogg",
+     "text": null
+    },
+    {
+     "group": "BattleDefense1",
+     "category": "Battle",
+     "file": "ch0358_battle_defense_1.ogg",
+     "text": "あら、危ない危ない♪"
+    },
+    {
+     "group": "BattleIn1",
+     "category": "Battle",
+     "file": "ch0358_battle_in_1.ogg",
+     "text": "皆さん！本日の作業を始めましょう～"
+    },
+    {
+     "group": "BattleIn2",
+     "category": "Battle",
+     "file": "ch0358_battle_in_2.ogg",
+     "text": "メリーちゃん、お仕事の時間ですよぉ～"
+    },
+    {
+     "group": "BattleMove1",
+     "category": "Battle",
+     "file": "ch0358_battle_move_1.ogg",
+     "text": "次へ行きますよぉ～ついてきてくださいねぇ。"
+    },
+    {
+     "group": "BattleMove2",
+     "category": "Battle",
+     "file": "ch0358_battle_move_2.ogg",
+     "text": "こっちの方が近道ですねぇ。"
+    },
+    {
+     "group": "BattleRecovery1",
+     "category": "Battle",
+     "file": "ch0358_battle_recovery_1.ogg",
+     "text": "ありがとうございます！"
+    },
+    {
+     "group": "BattleRetire",
+     "category": "Battle",
+     "file": "ch0358_battle_retire.ogg",
+     "text": null
+    },
+    {
+     "group": "BattleTacticalAction1",
+     "category": "Battle",
+     "file": "ch0358_battle_tacticalaction_1.ogg",
+     "text": "移動しますねぇ～足元にご注意くださぁい！"
+    },
+    {
+     "group": "BattleVictory1",
+     "category": "Battle",
+     "file": "ch0358_battle_victory_1.ogg",
+     "text": "ふぅ、本日はここまでですね♪\n\r皆さん、お疲れ様でしたぁ！お水をどうぞ～"
+    },
+    {
+     "group": "BattleVictory2",
+     "category": "Battle",
+     "file": "ch0358_battle_victory_2.ogg",
+     "text": "うんうん、綺麗に整えられましたね♪お疲れ様でしたぁ！"
+    },
+    {
+     "group": "CommonSkill",
+     "category": "Battle",
+     "file": "ch0358_commonskill.ogg",
+     "text": "さあ、ニコライさん！お願いします～"
+    },
+    {
+     "group": "ExSkill1",
+     "category": "Battle",
+     "file": "ch0358_exskill_1.ogg",
+     "text": "ふぅ……\n\rいかがですか？うふふっ。"
+    },
+    {
+     "group": "ExSkill2",
+     "category": "Battle",
+     "file": "ch0358_exskill_2.ogg",
+     "text": "トリニティの庭園は、わたくしにお任せあれ～！"
+    },
+    {
+     "group": "ExSkill3",
+     "category": "Battle",
+     "file": "ch0358_exskill_3.ogg",
+     "text": "肥料になる準備はいいですかぁ？"
+    },
+    {
+     "group": "ExSkillLevel1",
+     "category": "Battle",
+     "file": "ch0358_exskill_level_1.ogg",
+     "text": "さあ、綺麗にしましょうねぇ～"
+    },
+    {
+     "group": "ExSkillLevel2",
+     "category": "Battle",
+     "file": "ch0358_exskill_level_2.ogg",
+     "text": "雑草は、ないないしましょうね～！"
+    },
+    {
+     "group": "ExSkillLevel3",
+     "category": "Battle",
+     "file": "ch0358_exskill_level_3.ogg",
+     "text": "剪定の時間ですよぉ～"
+    },
+    {
+     "group": "FormationIn1",
+     "category": "Battle",
+     "file": "ch0358_formation_in_1.ogg",
+     "text": "ふふっ、わたくしにお任せくださぁい！"
+    },
+    {
+     "group": "FormationIn2",
+     "category": "Battle",
+     "file": "ch0358_formation_in_2.ogg",
+     "text": "はい、準備はバッチリですよぉ\n\rスコップもメリーちゃんもいつでもいけます♪"
+    },
+    {
+     "group": "FormationSelect",
+     "category": "Battle",
+     "file": "ch0358_formation_select.ogg",
+     "text": "んん～……ぎゅーってしてください……おんぶしてください♪"
+    },
+    {
+     "group": "TacticDefeat1",
+     "category": "Battle",
+     "file": "ch0358_tactic_defeat_1.ogg",
+     "text": null
+    },
+    {
+     "group": "TacticDefeat2",
+     "category": "Battle",
+     "file": "ch0358_tactic_defeat_2.ogg",
+     "text": null
+    },
+    {
+     "group": "TacticIn1",
+     "category": "Battle",
+     "file": "ch0358_tactic_in_1.ogg",
+     "text": "周辺の地形と植生はぜ～んぶ覚えてますよぉ。"
+    },
+    {
+     "group": "TacticIn2",
+     "category": "Battle",
+     "file": "ch0358_tactic_in_2.ogg",
+     "text": "さて、しっかりと耕していきましょうねぇ。\n\r……この戦場を♪"
+    },
+    {
+     "group": "TacticVictory1",
+     "category": "Battle",
+     "file": "ch0358_tactic_victory_1.ogg",
+     "text": "ふふっ、剪定完了、です！"
+    },
+    {
+     "group": "TacticVictory2",
+     "category": "Battle",
+     "file": "ch0358_tactic_victory_2.ogg",
+     "text": "次の区域へ行きましょう～"
+    },
+    {
+     "group": "UILobbyEnter1",
+     "category": "Lobby",
+     "file": "ch0358_login_1.ogg",
+     "text": "おかえりなさぁい、先生♪\n業務のスキルは、ガーデニングのようにコツコツと育てていくのが大切ですよぉ～\nもちろん……わたくしとの絆も。"
+    },
+    {
+     "group": "UILobbyEnter2",
+     "category": "Lobby",
+     "file": "ch0358_login_2.ogg",
+     "text": "ひゃっ！いらっしゃっていたんですねぇ～\nお待ちしておりましたぁ♪\nこのままでは、わたくし根が生えてしまうところでしたぁ～"
+    },
+    {
+     "group": "UILobbyIdle1",
+     "category": "Lobby",
+     "file": "ch0358_lobby_1.ogg",
+     "text": "お呼びでしょうかぁ？剪定が必要です？"
+    },
+    {
+     "group": "UILobbyIdle2",
+     "category": "Lobby",
+     "file": "ch0358_lobby_2_1.ogg",
+     "text": "先生、この後焼肉でもいかがでしょう～？\nわたくし、と～っても美味しいお店を知っているんです♪"
+    },
+    {
+     "group": "UILobbyIdle2",
+     "category": "Lobby",
+     "file": "ch0358_lobby_2_2.ogg",
+     "text": "へへっ……えへへ……。"
+    },
+    {
+     "group": "UILobbyIdle3",
+     "category": "Lobby",
+     "file": "ch0358_lobby_3.ogg",
+     "text": "お野菜……ですかぁ？わたくしは園芸部の部長ですからぁ……\nその……植物を愛しているので、食べることはできませぇん！"
+    },
+    {
+     "group": "UILobbyIdle4",
+     "category": "Lobby",
+     "file": "ch0358_lobby_4_1.ogg",
+     "text": "お掃除ですかぁ？え、えーっと……。"
+    },
+    {
+     "group": "UILobbyIdle4",
+     "category": "Lobby",
+     "file": "ch0358_lobby_4_2.ogg",
+     "text": "わたくし、ちょっと今日中に終わらせないといけない作業があるので失礼致します！"
+    },
+    {
+     "group": "UILobbyIdle5",
+     "category": "Lobby",
+     "file": "ch0358_lobby_5_1.ogg",
+     "text": "先生の肩は、ニコライさんの限定枕に引けをとりません～♪"
+    },
+    {
+     "group": "UILobbyIdle5",
+     "category": "Lobby",
+     "file": "ch0358_lobby_5_2.ogg",
+     "text": "……わたくし的に、最上級の褒め言葉ですよぉ！"
+    },
+    {
+     "group": "UILobbyUserBDay",
+     "category": "Lobby",
+     "file": "ch0358_season_birthday_player_1.ogg",
+     "text": "先生、お誕生日おめでとうございます！\n記念樹を植えておきましたよぉ～"
+    },
+    {
+     "group": "UILobbyUserBDay",
+     "category": "Lobby",
+     "file": "ch0358_season_birthday_player_2.ogg",
+     "text": "先生に似て、まっすぐ優しく育つことでしょう。"
+    },
+    {
+     "group": "UILobbyStudentBDay",
+     "category": "Lobby",
+     "file": "ch0358_season_birthday_1.ogg",
+     "text": "わたくしの誕生日を覚えていてくださったのですかぁ？わぁ……。"
+    },
+    {
+     "group": "UILobbyStudentBDay",
+     "category": "Lobby",
+     "file": "ch0358_season_birthday_2.ogg",
+     "text": "と～っても嬉しいですぅ♪\n本日は、い～っぱい、甘えさせてくださいねぇ。"
+    },
+    {
+     "group": "UILobbyNewYear",
+     "category": "Lobby",
+     "file": "ch0358_season_newyear.ogg",
+     "text": "先生、謹んで新春のお慶びを申し上げますぅ。\n本年もわたくしと共に、実り多き一年となりますように！"
+    },
+    {
+     "group": "UILobbyXmas",
+     "category": "Lobby",
+     "file": "ch0358_season_xmas_1.ogg",
+     "text": "先生、メリー・クリスマスです！\n……うちのメリーが栗になっているわけではありませんよぉ！"
+    },
+    {
+     "group": "UILobbyXmas",
+     "category": "Lobby",
+     "file": "ch0358_season_xmas_2.ogg",
+     "text": "クリスマスツリーの飾り付けは園芸部にお任せくださぁい！"
+    },
+    {
+     "group": "UILobbyHalloween",
+     "category": "Lobby",
+     "file": "ch0358_season_halloween.ogg",
+     "text": "トリック・オア・トリートです～！\nお菓子をくださらないなら……雑草を植えちゃいますよぉ～！"
+    },
+    {
+     "group": "UIEventLobbyEnter1",
+     "category": "Event",
+     "file": "ch0358_eventlogin_1.ogg",
+     "text": "こんにちはぁ、先生♪\nトリニティ園芸部にお越し下さり、ありがとうございますぅ♪"
+    },
+    {
+     "group": "UIEventLobbyEnter2",
+     "category": "Event",
+     "file": "ch0358_eventlogin_2.ogg",
+     "text": "ふふっ、園芸部への移籍を……\nずぅっと、お待ちしておりますねぇ♪"
+    },
+    {
+     "group": "UIEventLobbyEnter3",
+     "category": "Event",
+     "file": "ch0358_eventlogin_season_1.ogg",
+     "text": "部員が増えた園芸部……わたくし、まだ夢でも見ているのでしょうか？"
+    },
+    {
+     "group": "UIEventLobbyEnter4",
+     "category": "Event",
+     "file": "ch0358_eventlogin_season_2.ogg",
+     "text": "ふふ、先生にもシルクウッドの香りが届いたら嬉しいです～"
+    },
+    {
+     "group": "UIEventLobbyEnter5",
+     "category": "Event",
+     "file": "ch0358_eventlogin_season_end.ogg",
+     "text": "わたくしたちの日常はこれからも続いていきます……。\nふふっ、いつでもお待ちしていますよぉ、先生？"
+    },
+    {
+     "group": "UIEventLobbyIdle1",
+     "category": "Event",
+     "file": "ch0358_eventlobby_1.ogg",
+     "text": "あっ、先生！いいところにいらっしゃいましたぁ。\nこの苗木を一緒に運んでいただけませんかぁ？"
+    },
+    {
+     "group": "UIEventLobbyIdle2",
+     "category": "Event",
+     "file": "ch0358_eventlobby_2_1.ogg",
+     "text": "マミさんですか？ふふっ、帳簿の整理を頑張ってくれてますよぉ～"
+    },
+    {
+     "group": "UIEventLobbyIdle2",
+     "category": "Event",
+     "file": "ch0358_eventlobby_2_2.ogg",
+     "text": "……本当に、びっくりしちゃうくらい。"
+    },
+    {
+     "group": "UIEventLobbyIdle3",
+     "category": "Event",
+     "file": "ch0358_eventlobby_3_1.ogg",
+     "text": "うひゃあ……くすぐったいです～！"
+    },
+    {
+     "group": "UIEventLobbyIdle3",
+     "category": "Event",
+     "file": "ch0358_eventlobby_3_2.ogg",
+     "text": "ふふっ、新芽になった気分です。"
+    },
+    {
+     "group": "UIEventLobbyIdle4",
+     "category": "Event",
+     "file": "ch0358_eventlobby_4_1.ogg",
+     "text": "部室、ですかぁ？\nその……ちゃんとこれでも、意味のある配置なんですよぉ？"
+    },
+    {
+     "group": "UIEventLobbyIdle4",
+     "category": "Event",
+     "file": "ch0358_eventlobby_4_2.ogg",
+     "text": "それに、ニコライさんもこう仰っています\n「混沌の中に秩序あり」と……！"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter1",
+     "category": "Event",
+     "file": "ch0358_boxshop_login_1.ogg",
+     "text": "いらっしゃいませぇ～！園芸部の特設ショップですぅ！\n何が出てくるのかは、わたくしも知らないのですが……。"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter2",
+     "category": "Event",
+     "file": "ch0358_boxshop_login_2.ogg",
+     "text": "種は芽吹いてみなければ、どんな品質に育つかはわかりません。\n何事もまずは挑戦してみるのが大事、ですよぉ～"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter3",
+     "category": "Event",
+     "file": "ch0358_boxshop_end_1.ogg",
+     "text": "ごめんなさい、閉店しちゃったんですぅ～\nご来店くださり、ありがとうございます！"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter3",
+     "category": "Event",
+     "file": "ch0358_boxshop_end_2.ogg",
+     "text": "……またお会いできるのを楽しみにしていますねぇ～"
+    },
+    {
+     "group": "UIEventBoxGachaShopIdle1",
+     "category": "Event",
+     "file": "ch0358_boxshop_1.ogg",
+     "text": "ドキドキしますねぇ……わたくしもやってみたいものですぅ。"
+    },
+    {
+     "group": "UIEventBoxGachaShopIdle2",
+     "category": "Event",
+     "file": "ch0358_boxshop_2.ogg",
+     "text": "ニコライさんのブラインドグッズに比べたら……\nこのくらい可愛いものですぅ～"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize1",
+     "category": "Event",
+     "file": "ch0358_boxshop_spbuy_1.ogg",
+     "text": "わぁ！特別賞です～！おめでとうございますぅ～！"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize2",
+     "category": "Event",
+     "file": "ch0358_boxshop_spbuy_2.ogg",
+     "text": "すごい幸運ですぅ！先生は持っている人、なんですねぇ～！"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize3",
+     "category": "Event",
+     "file": "ch0358_boxshop_spbuy_3.ogg",
+     "text": "先生、おめでとうございますぅ～！\n……わたくしが当たったわけではないのに、どうしてこんなに嬉しいのでしょう？"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaFinish1",
+     "category": "Event",
+     "file": "ch0358_boxshop_300_1.ogg",
+     "text": "素晴らしい根気です……\n大樹も、こうした粘り強さの積み重ねで大きく育ったのですよぉ～"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaFinish1",
+     "category": "Event",
+     "file": "ch0358_boxshop_300_2.ogg",
+     "text": "……少し、おやすみしても良いかもしれませんねぇ。"
+    },
+    {
+     "group": "UIEventMissionEnter1",
+     "category": "Event",
+     "file": "ch0358_eventmission_login_1.ogg",
+     "text": "本日の作業リストです～！\n造園も園芸も、小さなことからコツコツと、ですよぉ～"
+    },
+    {
+     "group": "UIEventMissionEnter2",
+     "category": "Event",
+     "file": "ch0358_eventmission_login_2.ogg",
+     "text": "一つずつ順番に片づけていきましょうねぇ。\n発芽には時間がかかるものですから。"
+    },
+    {
+     "group": "UIEventMissionIdle1",
+     "category": "Event",
+     "file": "ch0358_eventmission_1.ogg",
+     "text": "無理は禁物ですよぉ。\nいつかぷっつり身体にくる日がきちゃうんですから……。"
+    },
+    {
+     "group": "UIEventMissionIdle2",
+     "category": "Event",
+     "file": "ch0358_eventmission_2.ogg",
+     "text": "やる気が出ない日ってありますよねぇ～\nわたくしもそういう日があります～"
+    },
+    {
+     "group": "UIEventMissionBuy1",
+     "category": "Event",
+     "file": "ch0358_eventmission_get_1.ogg",
+     "text": "はい、ご褒美です♪収穫はいつでも楽しいですねぇ～"
+    },
+    {
+     "group": "UIEventMissionBuy2",
+     "category": "Event",
+     "file": "ch0358_eventmission_get_2.ogg",
+     "text": "ひゃぁ！豊作ですねぇ～\n丁寧にお手入れした甲斐がありましたねぇ、先生♪"
+    }
+   ]
   },
   {
    "studentId": 13000,
@@ -112034,9 +112582,532 @@
    "zipUrl": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/VOC_JP/JP_CH0359.zip",
    "zipBytes": 4145891,
    "sharedZip": false,
-   "clipCount": 0,
-   "transcribedCount": 0,
-   "clips": []
+   "clipCount": 87,
+   "transcribedCount": 87,
+   "clips": [
+    {
+     "group": "UITitleIdle1",
+     "category": "Normal",
+     "file": "ch0359_title.ogg",
+     "text": "ブルーアーカイブ。"
+    },
+    {
+     "group": "CharacterGetIdle1",
+     "category": "Normal",
+     "file": "ch0359_gachaget.ogg",
+     "text": "トリニティ総合学園、園芸部の真壁マミ、よろしく……じゃなくて、よろしくお願い、します。"
+    },
+    {
+     "group": "CafeIdle1",
+     "category": "Normal",
+     "file": "ch0359_cafe_monolog_1.ogg",
+     "text": "何、この値段……正気？一番安いの、水じゃん。"
+    },
+    {
+     "group": "CafeIdle2",
+     "category": "Normal",
+     "file": "ch0359_cafe_monolog_2.ogg",
+     "text": "部長、どっかでこぼしたりしてないよなぁ……。"
+    },
+    {
+     "group": "CafeIdle3",
+     "category": "Normal",
+     "file": "ch0359_cafe_monolog_3.ogg",
+     "text": "スッキリしてて悪くないんじゃない？"
+    },
+    {
+     "group": "CafeIdle4",
+     "category": "Normal",
+     "file": "ch0359_cafe_monolog_4.ogg",
+     "text": "ポイント……貯めれるかな、ここ。"
+    },
+    {
+     "group": "CafeIdle5",
+     "category": "Normal",
+     "file": "ch0359_cafe_monolog_5.ogg",
+     "text": "何だ、あたし以外にも結構人いるじゃん。"
+    },
+    {
+     "group": "WeaponGetIdle1",
+     "category": "Normal",
+     "file": "ch0359_exweapon_get.ogg",
+     "text": "この銃、すぐ故障するし、手間もかかる。ほんと、扱いに困るんだよね。……でも、なんか愛着湧いちゃってさ。ま、最後まで面倒見ようと思ってるよ。ありがとね、センセー。"
+    },
+    {
+     "group": "Growup1",
+     "category": "Normal",
+     "file": "ch0359_growup_1.ogg",
+     "text": "ん……あたし、ちょっと強くなったかも？\n\rふふっ、やった♪"
+    },
+    {
+     "group": "Growup2",
+     "category": "Normal",
+     "file": "ch0359_growup_2.ogg",
+     "text": "目をかけてもらった分は、きっちり返すよ。\n\rそれがあたしの信条だから。"
+    },
+    {
+     "group": "Growup3",
+     "category": "Normal",
+     "file": "ch0359_growup_3.ogg",
+     "text": "ここまでしてくれてるってことは……それだけあたしのこと、\n\r買ってくれてるってことだよね？\n\r……べ、別に今のは質問じゃないから。"
+    },
+    {
+     "group": "Growup4",
+     "category": "Normal",
+     "file": "ch0359_growup_4.ogg",
+     "text": "ありがと……いや、今日はちゃんと言わせて。\n\rありがとうございます、センセー。"
+    },
+    {
+     "group": "RelationshipUp1",
+     "category": "Normal",
+     "file": "ch0359_relationship_up_1.ogg",
+     "text": "何、これ……あたしに？\n\r……へへっ、そっか、ありがと。"
+    },
+    {
+     "group": "RelationshipUp2",
+     "category": "Normal",
+     "file": "ch0359_relationship_up_2.ogg",
+     "text": "前は、タダより怪しいものはないって思ってたけど……。\n\rセンセーからもらうのは……なんか、普通に嬉しい。"
+    },
+    {
+     "group": "RelationshipUp3",
+     "category": "Normal",
+     "file": "ch0359_relationship_up_3.ogg",
+     "text": "次はあたしが出すからね。\n\rもらってばっかは性に合わない。"
+    },
+    {
+     "group": "RelationshipUp4",
+     "category": "Normal",
+     "file": "ch0359_relationship_up_4.ogg",
+     "text": "……そんなにあたしのこと知りたいの？\n\rふーん……まあ、あたしもセンセーのこと知ってくの、\n\r嫌いじゃないし、\n\rんじゃ、じゃあお互い様ってことで。"
+    },
+    {
+     "group": "CommonSkill",
+     "category": "Battle",
+     "file": "ch0359_commonskill.ogg",
+     "text": "みんな、ちょっとは掃除しなね"
+    },
+    {
+     "group": "ExSkill1",
+     "category": "Battle",
+     "file": "ch0359_exskill_1.ogg",
+     "text": "なんでこんな中で生活できるわけ？\n\rは？やんの？"
+    },
+    {
+     "group": "ExSkill2",
+     "category": "Battle",
+     "file": "ch0359_exskill_2.ogg",
+     "text": "ほんと、しょうがないんだから……\n\rちっ……舐めんなよ……！！"
+    },
+    {
+     "group": "ExSkill3",
+     "category": "Battle",
+     "file": "ch0359_exskill_3.ogg",
+     "text": "次から次へと……はぁ。\n\r落とし前はつけないとね……？"
+    },
+    {
+     "group": "ExSkillLevel1",
+     "category": "Battle",
+     "file": "ch0359_exskill_level_1.ogg",
+     "text": "そこ！"
+    },
+    {
+     "group": "ExSkillLevel2",
+     "category": "Battle",
+     "file": "ch0359_exskill_level_2.ogg",
+     "text": "ぶっ潰してやる！"
+    },
+    {
+     "group": "ExSkillLevel3",
+     "category": "Battle",
+     "file": "ch0359_exskill_level_3.ogg",
+     "text": "覚悟、できてんだよねぇ？"
+    },
+    {
+     "group": "FormationIn1",
+     "category": "Battle",
+     "file": "ch0359_formation_in_1.ogg",
+     "text": "これ、ちゃんと手当出んの？"
+    },
+    {
+     "group": "FormationIn2",
+     "category": "Battle",
+     "file": "ch0359_formation_in_2.ogg",
+     "text": "オッケー、引き受けた。\n\r弾薬代は経費で落とせるよね？"
+    },
+    {
+     "group": "FormationSelect",
+     "category": "Battle",
+     "file": "ch0359_formation_select.ogg",
+     "text": "は？……もういいでしょ、下ろして。"
+    },
+    {
+     "group": "UILobbyEnter1",
+     "category": "Lobby",
+     "file": "ch0359_login_1_1.ogg",
+     "text": "来た？……じゃなくて、いらしてたんですね、センセー。"
+    },
+    {
+     "group": "UILobbyEnter1",
+     "category": "Lobby",
+     "file": "ch0359_login_1_2.ogg",
+     "text": "あー……もういっか。\nとにかく、いらっしゃい。"
+    },
+    {
+     "group": "UILobbyEnter2",
+     "category": "Lobby",
+     "file": "ch0359_login_2_1.ogg",
+     "text": "センセー、遅刻だよ、遅刻。"
+    },
+    {
+     "group": "UILobbyEnter2",
+     "category": "Lobby",
+     "file": "ch0359_login_2_2.ogg",
+     "text": "まあ、あたしも今来たところだけど。ほら、仕事。始めるんでしょ？"
+    },
+    {
+     "group": "UILobbyIdle1",
+     "category": "Lobby",
+     "file": "ch0359_lobby_1_1.ogg",
+     "text": "何……いや、どうしたの。"
+    },
+    {
+     "group": "UILobbyIdle1",
+     "category": "Lobby",
+     "file": "ch0359_lobby_1_2.ogg",
+     "text": "……言い方、キツかった？ごめん。"
+    },
+    {
+     "group": "UILobbyIdle2",
+     "category": "Lobby",
+     "file": "ch0359_lobby_2.ogg",
+     "text": "部長？掃除してもらってるよ。\nちゃんとした生活を送ってもらわないとね。"
+    },
+    {
+     "group": "UILobbyIdle3",
+     "category": "Lobby",
+     "file": "ch0359_lobby_3_1.ogg",
+     "text": "帳簿？完璧につけてあるけど。"
+    },
+    {
+     "group": "UILobbyIdle3",
+     "category": "Lobby",
+     "file": "ch0359_lobby_3_2.ogg",
+     "text": "……横領？しないってば！今はもう！"
+    },
+    {
+     "group": "UILobbyIdle4",
+     "category": "Lobby",
+     "file": "ch0359_lobby_4_1.ogg",
+     "text": "ラブ？友達だよ。そう、結構長い付き合い。"
+    },
+    {
+     "group": "UILobbyIdle4",
+     "category": "Lobby",
+     "file": "ch0359_lobby_4_2.ogg",
+     "text": "……ネットの友達とかじゃなくて普通にリアルの友達。"
+    },
+    {
+     "group": "UILobbyIdle5",
+     "category": "Lobby",
+     "file": "ch0359_lobby_5.ogg",
+     "text": "暇なら声かけてよ。おしゃべりくらいなら付き合ったげる。\n……別に、待ってたわけじゃないから。"
+    },
+    {
+     "group": "UILobbyUserBDay",
+     "category": "Lobby",
+     "file": "ch0359_season_birthday_player_1.ogg",
+     "text": "お誕生日おめでとう、センセー。"
+    },
+    {
+     "group": "UILobbyUserBDay",
+     "category": "Lobby",
+     "file": "ch0359_season_birthday_player_2.ogg",
+     "text": "プレゼントは……その、用意してない！"
+    },
+    {
+     "group": "UILobbyUserBDay",
+     "category": "Lobby",
+     "file": "ch0359_season_birthday_player_3.ogg",
+     "text": "その代わり、今日は一日付き合ってあげる。\nあたしの一日……安くないんだからね？"
+    },
+    {
+     "group": "UILobbyStudentBDay",
+     "category": "Lobby",
+     "file": "ch0359_season_birthday_1.ogg",
+     "text": "なんであたしの誕生日、知ってるの？"
+    },
+    {
+     "group": "UILobbyStudentBDay",
+     "category": "Lobby",
+     "file": "ch0359_season_birthday_2.ogg",
+     "text": "……覚えててくれたの？……そう。\n…………\n……ケーキ、\n一緒に食べる？"
+    },
+    {
+     "group": "UILobbyNewYear",
+     "category": "Lobby",
+     "file": "ch0359_season_newyear.ogg",
+     "text": "あけおめ～\n……別にお年玉はいらないけど。\nくれるなら、ありがたくいただき、ます。"
+    },
+    {
+     "group": "UILobbyXmas",
+     "category": "Lobby",
+     "file": "ch0359_season_xmas.ogg",
+     "text": "メリークリスマス。サンタ？信じてない。\n……\n……プレゼントは別腹。"
+    },
+    {
+     "group": "UILobbyHalloween",
+     "category": "Lobby",
+     "file": "ch0359_season_halloween_1.ogg",
+     "text": "トリック・オア・トリート。お菓子ちょうだい。"
+    },
+    {
+     "group": "UILobbyHalloween",
+     "category": "Lobby",
+     "file": "ch0359_season_halloween_2.ogg",
+     "text": "……え？本当に用意してたの？\nえっと……あ、ありがとうございます。"
+    },
+    {
+     "group": "UIEventLobbyEnter1",
+     "category": "Event",
+     "file": "ch0359_eventlogin_1_1.ogg",
+     "text": "はぁ……こんなことになるなんて……ダル。"
+    },
+    {
+     "group": "UIEventLobbyEnter1",
+     "category": "Event",
+     "file": "ch0359_eventlogin_1_2.ogg",
+     "text": "なんすか……何見てるんすか。"
+    },
+    {
+     "group": "UIEventLobbyEnter2",
+     "category": "Event",
+     "file": "ch0359_eventlogin_2_1.ogg",
+     "text": "ここまでやるつもりはなかったんだけど……はぁ。"
+    },
+    {
+     "group": "UIEventLobbyEnter2",
+     "category": "Event",
+     "file": "ch0359_eventlogin_2_2.ogg",
+     "text": "つか、ほっとくわけにもいかなくない？\nうう……ほんと、割に合わない。"
+    },
+    {
+     "group": "UIEventLobbyEnter3",
+     "category": "Event",
+     "file": "ch0359_eventlogin_season_1_1.ogg",
+     "text": "この仕事も慣れてきたかも。"
+    },
+    {
+     "group": "UIEventLobbyEnter3",
+     "category": "Event",
+     "file": "ch0359_eventlogin_season_1_2.ogg",
+     "text": "……何、その顔。あたし、そんなに楽しそうだった？"
+    },
+    {
+     "group": "UIEventLobbyEnter4",
+     "category": "Event",
+     "file": "ch0359_eventlogin_season_2.ogg",
+     "text": "道、けっこー綺麗になったっしょ？\nふふっ、誰が手入れしてると思ってんの。"
+    },
+    {
+     "group": "UIEventLobbyEnter5",
+     "category": "Event",
+     "file": "ch0359_eventlogin_season_end_1.ogg",
+     "text": "もう終わりなんだ。\n時間が経つのって、ほんとあっという間だね。"
+    },
+    {
+     "group": "UIEventLobbyEnter5",
+     "category": "Event",
+     "file": "ch0359_eventlogin_season_end_2.ogg",
+     "text": "……まあ、園芸部はいつでもやってるから。\n気が向いたら、また来てよ。"
+    },
+    {
+     "group": "UIEventLobbyIdle1",
+     "category": "Event",
+     "file": "ch0359_eventlobby_1.ogg",
+     "text": "何？あたしいま、帳簿の整理してるんだけど。"
+    },
+    {
+     "group": "UIEventLobbyIdle2",
+     "category": "Event",
+     "file": "ch0359_eventlobby_2_1.ogg",
+     "text": "部長？森のどっかにいるでしょ。\n心配しなくても、ご飯はちゃんと食べてるから。"
+    },
+    {
+     "group": "UIEventLobbyIdle2",
+     "category": "Event",
+     "file": "ch0359_eventlobby_2_2.ogg",
+     "text": "……食べすぎてるのが問題なくらいかな。"
+    },
+    {
+     "group": "UIEventLobbyIdle3",
+     "category": "Event",
+     "file": "ch0359_eventlobby_3_1.ogg",
+     "text": "ちょっと、くすぐったいってば。"
+    },
+    {
+     "group": "UIEventLobbyIdle3",
+     "category": "Event",
+     "file": "ch0359_eventlobby_3_2.ogg",
+     "text": "……やっていいのは、やり返される覚悟があるヤツだけだけど？"
+    },
+    {
+     "group": "UIEventLobbyIdle4",
+     "category": "Event",
+     "file": "ch0359_eventlobby_4.ogg",
+     "text": "仕事サボって、何してるの？\n……まあ、センセーと遊ぶのもいいけどさ。"
+    },
+    {
+     "group": "UIEventShopEnter1",
+     "category": "Event",
+     "file": "ch0359_eventshop_login_1_1.ogg",
+     "text": "っしゃっせー……いらっしゃいませ～"
+    },
+    {
+     "group": "UIEventShopEnter1",
+     "category": "Event",
+     "file": "ch0359_eventshop_login_1_2.ogg",
+     "text": "……って言えって、部長が。"
+    },
+    {
+     "group": "UIEventShopEnter2",
+     "category": "Event",
+     "file": "ch0359_eventshop_login_2.ogg",
+     "text": "安心していーよ。ちゃんと定価だから。\nぼったくってないってば。"
+    },
+    {
+     "group": "UIEventShopEnter3",
+     "category": "Event",
+     "file": "ch0359_eventshop_end.ogg",
+     "text": "はい、営業終了～精算もぴったり。\n……センセーも、お疲れさま。"
+    },
+    {
+     "group": "UIEventShopIdle1",
+     "category": "Event",
+     "file": "ch0359_eventshop_1.ogg",
+     "text": "在庫は全然あるからゆっくり選びな。\n……在庫管理してるの、あたしだし。"
+    },
+    {
+     "group": "UIEventShopIdle2",
+     "category": "Event",
+     "file": "ch0359_eventshop_2.ogg",
+     "text": "買う気がないなら、冷やかしはやめてくれる？\n……まあ、暇だし今はいいけど。"
+    },
+    {
+     "group": "UIEventShopBuy1",
+     "category": "Event",
+     "file": "ch0359_eventshop_buy_1.ogg",
+     "text": "あざっした、っと……。領収証、いる？"
+    },
+    {
+     "group": "UIEventShopBuy2",
+     "category": "Event",
+     "file": "ch0359_eventshop_buy_2.ogg",
+     "text": "それ結構コスパいいよ。"
+    },
+    {
+     "group": "UIEventShopBuy3",
+     "category": "Event",
+     "file": "ch0359_eventshop_buy_3.ogg",
+     "text": "ラッピングはやってないよ。自分でやって。"
+    },
+    {
+     "group": "UIEventShopBuy4",
+     "category": "Event",
+     "file": "ch0359_eventshop_buy_4.ogg",
+     "text": "買いすぎじゃない？まぁ、助かるからいいけど。"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter1",
+     "category": "Event",
+     "file": "ch0359_boxshop_login_1.ogg",
+     "text": "欲しいものが出るといーね。"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter2",
+     "category": "Event",
+     "file": "ch0359_boxshop_login_2.ogg",
+     "text": "まぁ回してたら全部揃うんじゃない？"
+    },
+    {
+     "group": "UIEventBoxGachaShopEnter3",
+     "category": "Event",
+     "file": "ch0359_boxshop_end.ogg",
+     "text": "店じまいだけど、取り残しはない？\n最後の最後まできっちり回収。それが真壁マミ流、てね。"
+    },
+    {
+     "group": "UIEventBoxGachaShopIdle1",
+     "category": "Event",
+     "file": "ch0359_boxshop_1.ogg",
+     "text": "回すも回さないもセンセーが自由にしなよ。"
+    },
+    {
+     "group": "UIEventBoxGachaShopIdle2",
+     "category": "Event",
+     "file": "ch0359_boxshop_2.ogg",
+     "text": "深呼吸してみるとかいいかもね。いいものでるかもよ？"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize1",
+     "category": "Event",
+     "file": "ch0359_boxshop_spbuy_1.ogg",
+     "text": "えっ、特別賞!?……ほんと、持ってるね。"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize2",
+     "category": "Event",
+     "file": "ch0359_boxshop_spbuy_2.ogg",
+     "text": "かなりツイてるんじゃない？宝くじあたるかもよ？"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaPrize3",
+     "category": "Event",
+     "file": "ch0359_boxshop_spbuy_3.ogg",
+     "text": "すご。大当たりじゃん！\n……ってなんであたしが喜んでんだか。"
+    },
+    {
+     "group": "UIEventBoxGachaShopBoxGachaFinish1",
+     "category": "Event",
+     "file": "ch0359_boxshop_300.ogg",
+     "text": "その根気は認めるよ。\nお疲れ。残りも全部もってきな～"
+    },
+    {
+     "group": "UIEventMissionEnter1",
+     "category": "Event",
+     "file": "ch0359_eventmission_login_1.ogg",
+     "text": "ミッション？いいじゃん。報酬はきっちり回収してきなよ。"
+    },
+    {
+     "group": "UIEventMissionEnter2",
+     "category": "Event",
+     "file": "ch0359_eventmission_login_2.ogg",
+     "text": "はい、やることリスト。効率よく回ってくよ。無駄なくね。"
+    },
+    {
+     "group": "UIEventMissionIdle1",
+     "category": "Event",
+     "file": "ch0359_eventmission_1.ogg",
+     "text": "見落としてるミッションはない？\nもらえるもんは全部もらっときなよ。"
+    },
+    {
+     "group": "UIEventMissionIdle2",
+     "category": "Event",
+     "file": "ch0359_eventmission_2.ogg",
+     "text": "あんまり詰め込みすぎないで、\n遊ぶときくらい、ちゃんと遊びなよ。"
+    },
+    {
+     "group": "UIEventMissionBuy1",
+     "category": "Event",
+     "file": "ch0359_eventmission_get_1.ogg",
+     "text": "お、報酬ゲット。これ全部タダなの？いい時代になったね。"
+    },
+    {
+     "group": "UIEventMissionBuy2",
+     "category": "Event",
+     "file": "ch0359_eventmission_get_2.ogg",
+     "text": "もらえるものは、もらってきなよ。遠慮する理由ないでしょ。"
+    }
+   ]
   },
   {
    "studentId": 23000,

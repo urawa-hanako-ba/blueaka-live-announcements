@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:50:09.212152+09:00",
+ "generatedAt": "2026-12-24T07:04:49.561171+09:00",
  "category": "event-kv",
  "source": {
   "events": "Schale DB https://schaledb.com/data/jp/events.min.json + localization.min.json (EventName)",
@@ -7,16 +7,16 @@
   "note": "寸法・bytesはwiki imageinfo値。サンプルHEADで一致確認済み。"
  },
  "summary": {
-  "events": 66,
-  "eventsWithKeyVisual": 55,
-  "keyVisuals": 69,
-  "keyVisualBytes": 110698683,
-  "logos": 64,
-  "logoBytes": 11359847,
-  "eventBanners": 62,
-  "eventBannerBytes": 20326994,
-  "pickupBanners": 213,
-  "pickupBannerBytes": 184905216,
+  "events": 67,
+  "eventsWithKeyVisual": 56,
+  "keyVisuals": 70,
+  "keyVisualBytes": 114111488,
+  "logos": 65,
+  "logoBytes": 11552737,
+  "eventBanners": 63,
+  "eventBannerBytes": 20578522,
+  "pickupBanners": 218,
+  "pickupBannerBytes": 188153677,
   "fankit": 91,
   "fankitBytes": 230446178,
   "nulls": {
@@ -25,14 +25,14 @@
    "keyVisualsEmpty": 11,
    "logo": 2,
    "banner": 4,
-   "pickupStudentId": 213,
-   "pickupEventId": 213,
+   "pickupStudentId": 218,
+   "pickupEventId": 218,
    "fankitSubjectsEn": 91
   },
   "kvUnmatchedFiles": [
    "File:Event F.SCT Battle Operation.png"
   ],
-  "totalBytes": 557736918
+  "totalBytes": 564842602
  },
  "events": [
   {
@@ -2905,6 +2905,45 @@
     "height": 288,
     "bytes": 243526
    }
+  },
+  {
+   "id": 866,
+   "nameJp": "ENGAGE!　～トリニティ・フォレストに潜む謎～",
+   "nameEn": "ENGAGE! ～The Mystery of Trinity Forest～",
+   "periods": {
+    "original": {
+     "openJp": 1797991200,
+     "closeJp": 1799200800
+    }
+   },
+   "keyVisuals": [
+    {
+     "file": "Event_ENGAGE!_～The_Mystery_of_Trinity_Forest～.png",
+     "url": "https://static.wikitide.net/bluearchivewiki/3/35/Event_ENGAGE%21_%EF%BD%9EThe_Mystery_of_Trinity_Forest%EF%BD%9E.png",
+     "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/3/35/Event_ENGAGE%21_%EF%BD%9EThe_Mystery_of_Trinity_Forest%EF%BD%9E.png/320px-Event_ENGAGE%21_%EF%BD%9EThe_Mystery_of_Trinity_Forest%EF%BD%9E.png",
+     "width": 1920,
+     "height": 1080,
+     "bytes": 3412805,
+     "variant": "main",
+     "titleEn": "ENGAGE! ～The Mystery of Trinity Forest～"
+    }
+   ],
+   "logo": {
+    "file": "Event_Logo_866_Jp.png",
+    "url": "https://static.wikitide.net/bluearchivewiki/c/c4/Event_Logo_866_Jp.png",
+    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/c/c4/Event_Logo_866_Jp.png/320px-Event_Logo_866_Jp.png",
+    "width": 768,
+    "height": 256,
+    "bytes": 192890
+   },
+   "banner": {
+    "file": "Event_Banner_866_Jp.png",
+    "url": "https://static.wikitide.net/bluearchivewiki/5/5a/Event_Banner_866_Jp.png",
+    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/5a/Event_Banner_866_Jp.png/320px-Event_Banner_866_Jp.png",
+    "width": 612,
+    "height": 288,
+    "bytes": 251528
+   }
   }
  ],
  "pickupBanners": [
@@ -2993,6 +3032,17 @@
    "height": 720,
    "bytes": 1256423,
    "studentEn": "Arisu (Maid)",
+   "studentId": null,
+   "eventId": null
+  },
+  {
+   "file": "Banner_Jp_Aru.jpg",
+   "url": "https://static.wikitide.net/bluearchivewiki/8/8e/Banner_Jp_Aru.jpg",
+   "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/8/8e/Banner_Jp_Aru.jpg/320px-Banner_Jp_Aru.jpg",
+   "width": 1280,
+   "height": 720,
+   "bytes": 194651,
+   "studentEn": "Aru",
    "studentId": null,
    "eventId": null
   },
@@ -3305,6 +3355,17 @@
    "eventId": null
   },
   {
+   "file": "Banner_Jp_Haruna.jpg",
+   "url": "https://static.wikitide.net/bluearchivewiki/e/e8/Banner_Jp_Haruna.jpg",
+   "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/e/e8/Banner_Jp_Haruna.jpg/320px-Banner_Jp_Haruna.jpg",
+   "width": 1280,
+   "height": 720,
+   "bytes": 200867,
+   "studentEn": "Haruna",
+   "studentId": null,
+   "eventId": null
+  },
+  {
    "file": "Banner_Jp_Haruna_(New_Year).png",
    "url": "https://static.wikitide.net/bluearchivewiki/4/44/Banner_Jp_Haruna_%28New_Year%29.png",
    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/4/44/Banner_Jp_Haruna_%28New_Year%29.png/320px-Banner_Jp_Haruna_%28New_Year%29.png",
@@ -3558,6 +3619,17 @@
    "eventId": null
   },
   {
+   "file": "Banner_Jp_Ikumi.png",
+   "url": "https://static.wikitide.net/bluearchivewiki/9/99/Banner_Jp_Ikumi.png",
+   "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/9/99/Banner_Jp_Ikumi.png/320px-Banner_Jp_Ikumi.png",
+   "width": 1280,
+   "height": 720,
+   "bytes": 1261044,
+   "studentEn": "Ikumi",
+   "studentId": null,
+   "eventId": null
+  },
+  {
    "file": "Banner_Jp_Iori.png",
    "url": "https://static.wikitide.net/bluearchivewiki/6/66/Banner_Jp_Iori.png",
    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/66/Banner_Jp_Iori.png/320px-Banner_Jp_Iori.png",
@@ -3697,6 +3769,17 @@
    "height": 720,
    "bytes": 912153,
    "studentEn": "Kanoe",
+   "studentId": null,
+   "eventId": null
+  },
+  {
+   "file": "Banner_Jp_Karin.jpg",
+   "url": "https://static.wikitide.net/bluearchivewiki/5/58/Banner_Jp_Karin.jpg",
+   "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/5/58/Banner_Jp_Karin.jpg/320px-Banner_Jp_Karin.jpg",
+   "width": 1280,
+   "height": 720,
+   "bytes": 221151,
+   "studentEn": "Karin",
    "studentId": null,
    "eventId": null
   },
@@ -3994,6 +4077,17 @@
    "height": 720,
    "bytes": 1024520,
    "studentEn": "Makoto (Swimsuit)",
+   "studentId": null,
+   "eventId": null
+  },
+  {
+   "file": "Banner_Jp_Mami.png",
+   "url": "https://static.wikitide.net/bluearchivewiki/8/8d/Banner_Jp_Mami.png",
+   "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/8/8d/Banner_Jp_Mami.png/320px-Banner_Jp_Mami.png",
+   "width": 1280,
+   "height": 720,
+   "bytes": 1370748,
+   "studentEn": "Mami",
    "studentId": null,
    "eventId": null
   },

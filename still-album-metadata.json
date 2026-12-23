@@ -8,7 +8,7 @@
   "eventLogos": "https://schaledb.com/images/eventlogo/Event_{eventId}.png",
   "videos": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/{Prologue|GameData}/Scenario/{Event|Main}/{groupId}_{Title|ED|MV|PV|SC}_Video.mp4 (official JP CDN, HEAD verified 2026-12-19)"
  },
- "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864. 【2026-12-22分類整理】絆ストーリー1,190話を抽出対象に追加し、参照popup/スチルを bondStills（生徒別）へ。スクリプト未参照BG_CSは同系列近傍番号の収録章が特定できる分を各章 unusedStills（章末・未使用/差分）へ振り分け、特定できない分のみ unclassified / extra-stills に残した。fileName/url/bytes は不変で再取得不要。 2026-12-23夜: catalogHash r98->r99（official-cdn URLのみ更新、bytes全件HEAD一致）。L10N manifest更新（event 866追加、15話）を受けイベント866「ENGAGE!」（正式タイトル未確認・暫定名、logoUrl=null）とpopup365/366/367、10060_Title_Video（帰属はmanifest実測）を追加。popup372/373/374はイベント脚本未参照のためextra-stillsに未分類のまま残置。bondStills/unusedStills/unclassified/手動追加分は不変。",
+ "notes": "stills are deduplicated per chapter (main) / per event, in first-appearance order; episodes[] lists episode IDs where the still appears. url=null means referenced in script but not found in image catalog. Download images per volume/event to device storage; metadata itself is for bundling. urlSource=balv-r2 means image not in svdex catalog (newer content) and URL points to BA L10N Viewer R2 storage; bytes from HEAD Content-Length. videos[] added 2026-12-19: per event/volume plus top-level index (deduplicated by fileName; 10009_Title_Video.mp4 is shared by events 810/811). videoBytes is separate from totalBytes (stills only). kind: title/ed/mv/pv/sc. Cafe PV and gacha videos excluded. Main-video volume/chapter mapping is inferred from episode ID ranges, unverified. CDN catalog hash in URL may change with game updates; downloaded files on device are unaffected. 2026-12-22 fix: re-extracted all scripts including Payload popup/sound_popup (previously only bg + PopupFileName); inserted missing stills at first-appearance position; BG_CS_Event_51*4 (Gehenna Cup group photo, script-unreferenced) manually added to event 864. 【2026-12-22分類整理】絆ストーリー1,190話を抽出対象に追加し、参照popup/スチルを bondStills（生徒別）へ。スクリプト未参照BG_CSは同系列近傍番号の収録章が特定できる分を各章 unusedStills（章末・未使用/差分）へ振り分け、特定できない分のみ unclassified / extra-stills に残した。fileName/url/bytes は不変で再取得不要。 2026-12-23夜: catalogHash r98->r99（official-cdn URLのみ更新、bytes全件HEAD一致）。L10N manifest更新（event 866追加、15話）を受けイベント866「ENGAGE!」（正式タイトル未確認・暫定名、logoUrl=null）とpopup365/366/367、10060_Title_Video（帰属はmanifest実測）を追加。popup372/373/374はイベント脚本未参照のためextra-stillsに未分類のまま残置。bondStills/unusedStills/unclassified/手動追加分は不変。 2026-12-24: Schale DB更新（286名・イベント866）を受け、866正式名とロゴ（wiki Event Logo 866 Jp）を追補。",
  "volumes": [
   {
    "id": "0",
@@ -29863,7 +29863,7 @@
   },
   {
    "id": "866",
-   "name": "ENGAGE!",
+   "name": "ENGAGE!　～トリニティ・フォレストに潜む謎～",
    "chapters": [
     {
      "id": "866",
@@ -29970,7 +29970,7 @@
    ],
    "stillCount": 3,
    "totalBytes": 2087404,
-   "logoUrl": null,
+   "logoUrl": "https://static.wikitide.net/bluearchivewiki/c/c4/Event_Logo_866_Jp.png",
    "videos": [
     {
      "fileName": "10060_Title_Video.mp4",
@@ -29988,8 +29988,7 @@
    "videoCount": 1,
    "videoBytes": 2109445,
    "videoGroupId": "10060",
-   "videoSoundBytes": 84062,
-   "nameNote": "正式な日本語タイトル未確認（i18n/Schale未更新）のため短縮名を暫定表示。logoUrlはSchale未更新のためnull（推測で埋めない）"
+   "videoSoundBytes": 84062
   },
   {
    "id": "701",
