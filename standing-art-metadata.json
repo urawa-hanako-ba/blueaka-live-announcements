@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T20:56:37.279119+09:00",
+ "generatedAt": "2026-12-24T20:57:23.379311+09:00",
  "category": "standing-art",
- "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。 除外（2026-12-24ユーザー指示）: Kanna UN / Yukari UN はベータ版/unusedキャラ（Kanna (unused) はワイルドハント／ノスフェラトゥ同盟の別キャラで、現行の尾刃カンナの衣装ではない）の立ち絵のため除外。週次再生成でも復活させないこと。現行カンナの Kanna (Wounded) 等は対象外。",
+ "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。 除外（2026-12-24ユーザー指示）: Kanna UN / Yukari UN はベータ版/unusedキャラ（Kanna (unused) はワイルドハント／ノスフェラトゥ同盟の別キャラで、現行の尾刃カンナの衣装ではない）の立ち絵のため除外。週次再生成でも復活させないこと。現行カンナの Kanna (Wounded) 等は対象外。 除外（2026-12-24ユーザー指示）: Marina (Pre-release design) 等プレリリース版デザインの立ち絵（Kazusa/Kirara/Kirino/Mari/Marina/Minori/Miyako/Nagisa/Neru/Umika の Pre-release design 計10件）は本編未登場の旧デザインのため除外。週次再生成でも復活させないこと。現行マリナ（池倉マリナ）等の通常衣装・ストーリー衣装は対象外。Kei (Prototype) は作中形態の可能性があるため残置。",
  "source": {
   "students": "Schale DB https://schaledb.com/data/jp/students.min.json + data/en/students.min.json",
   "images": "bluearchive.wiki Category:Character sprites (MediaWiki API, imageinfo)"
@@ -9,8 +9,8 @@
  "unimplementedBasis": "bluearchive.wiki NPC一覧(2026-12-22確認)で学校所属のある名前付き生徒NPC。Schale DB生徒284名に含まれない。Arona/Plana/Sora・Gematria・Decagrammaton等はnpc側。",
  "summary": {
   "storyCostumes": {
-   "groups": 230,
-   "bytes": 217218985
+   "groups": 220,
+   "bytes": 210698208
   },
   "unimplemented": {
    "persons": 47,
@@ -21,8 +21,8 @@
    "groups": 141,
    "bytes": 96544875
   },
-  "totalGroups": 441,
-  "totalBytes": 369015976
+  "totalGroups": 431,
+  "totalBytes": 362495199
  },
  "storyCostumes": [
   {
@@ -1753,26 +1753,6 @@
    ]
   },
   {
-   "wikiLabel": "Kazusa (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Kazusa_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/1/1b/Kazusa_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/1/1b/Kazusa_%28Pre-release_design%29_00.png/320px-Kazusa_%28Pre-release_design%29_00.png",
-    "width": 730,
-    "height": 1168,
-    "bytes": 522303
-   },
-   "baseNameEn": "Kazusa",
-   "studentIds": [
-    10049,
-    10091
-   ]
-  },
-  {
    "wikiLabel": "Kazusa (School Festival)",
    "variantEn": "School Festival",
    "isS2": false,
@@ -1850,25 +1830,6 @@
    ]
   },
   {
-   "wikiLabel": "Kirara (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Kirara_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/f/f5/Kirara_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/f/f5/Kirara_%28Pre-release_design%29_00.png/320px-Kirara_%28Pre-release_design%29_00.png",
-    "width": 785,
-    "height": 1280,
-    "bytes": 676475
-   },
-   "baseNameEn": "Kirara",
-   "studentIds": [
-    10093
-   ]
-  },
-  {
    "wikiLabel": "Kirino (Idol)",
    "variantEn": "Idol",
    "isS2": false,
@@ -1881,26 +1842,6 @@
     "width": 1174,
     "height": 2560,
     "bytes": 974193
-   },
-   "baseNameEn": "Kirino",
-   "studentIds": [
-    13012,
-    26012
-   ]
-  },
-  {
-   "wikiLabel": "Kirino (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Kirino_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/6/6c/Kirino_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/6c/Kirino_%28Pre-release_design%29_00.png/320px-Kirino_%28Pre-release_design%29_00.png",
-    "width": 545,
-    "height": 1280,
-    "bytes": 483510
    },
    "baseNameEn": "Kirino",
    "studentIds": [
@@ -2225,27 +2166,6 @@
    ]
   },
   {
-   "wikiLabel": "Mari (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Mari_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/0/07/Mari_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/0/07/Mari_%28Pre-release_design%29_00.png/320px-Mari_%28Pre-release_design%29_00.png",
-    "width": 461,
-    "height": 1323,
-    "bytes": 497188
-   },
-   "baseNameEn": "Mari",
-   "studentIds": [
-    23008,
-    10054,
-    10105
-   ]
-  },
-  {
    "wikiLabel": "Mari (Idol) S2",
    "variantEn": null,
    "isS2": true,
@@ -2264,26 +2184,6 @@
     23008,
     10054,
     10105
-   ]
-  },
-  {
-   "wikiLabel": "Marina (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Marina_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/2/28/Marina_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/28/Marina_%28Pre-release_design%29_00.png/320px-Marina_%28Pre-release_design%29_00.png",
-    "width": 723,
-    "height": 1382,
-    "bytes": 739383
-   },
-   "baseNameEn": "Marina",
-   "studentIds": [
-    10037,
-    10103
    ]
   },
   {
@@ -2505,25 +2405,6 @@
    ]
   },
   {
-   "wikiLabel": "Minori (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Minori_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/3/3f/Minori_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/3/3f/Minori_%28Pre-release_design%29_00.png/320px-Minori_%28Pre-release_design%29_00.png",
-    "width": 760,
-    "height": 1280,
-    "bytes": 681174
-   },
-   "baseNameEn": "Minori",
-   "studentIds": [
-    20026
-   ]
-  },
-  {
    "wikiLabel": "Misaki S2",
    "variantEn": null,
    "isS2": true,
@@ -2542,26 +2423,6 @@
     10041,
     10080,
     20049
-   ]
-  },
-  {
-   "wikiLabel": "Miyako (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Miyako_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/3/3f/Miyako_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/3/3f/Miyako_%28Pre-release_design%29_00.png/320px-Miyako_%28Pre-release_design%29_00.png",
-    "width": 850,
-    "height": 1320,
-    "bytes": 750828
-   },
-   "baseNameEn": "Miyako",
-   "studentIds": [
-    10038,
-    10071
    ]
   },
   {
@@ -2766,26 +2627,6 @@
    ]
   },
   {
-   "wikiLabel": "Nagisa (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Nagisa_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/f/f0/Nagisa_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/f/f0/Nagisa_%28Pre-release_design%29_00.png/320px-Nagisa_%28Pre-release_design%29_00.png",
-    "width": 869,
-    "height": 1280,
-    "bytes": 958407
-   },
-   "baseNameEn": "Nagisa",
-   "studentIds": [
-    20024,
-    20048
-   ]
-  },
-  {
    "wikiLabel": "Nagisa (Standing)",
    "variantEn": "Standing",
    "isS2": false,
@@ -2943,27 +2784,6 @@
    "studentIds": [
     10029,
     10120
-   ]
-  },
-  {
-   "wikiLabel": "Neru (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Neru_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/8/8b/Neru_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/8/8b/Neru_%28Pre-release_design%29_00.png/320px-Neru_%28Pre-release_design%29_00.png",
-    "width": 699,
-    "height": 1007,
-    "bytes": 718427
-   },
-   "baseNameEn": "Neru",
-   "studentIds": [
-    10008,
-    10026,
-    10111
    ]
   },
   {
@@ -4286,25 +4106,6 @@
    "studentIds": [
     10013,
     16005
-   ]
-  },
-  {
-   "wikiLabel": "Umika (Pre-release design)",
-   "variantEn": "Pre-release design",
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Umika_(Pre-release_design)_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/6/6c/Umika_%28Pre-release_design%29_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/6c/Umika_%28Pre-release_design%29_00.png/320px-Umika_%28Pre-release_design%29_00.png",
-    "width": 605,
-    "height": 1280,
-    "bytes": 493082
-   },
-   "baseNameEn": "Umika",
-   "studentIds": [
-    10090
    ]
   },
   {
