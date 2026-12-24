@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T11:51:30.269831+00:00",
+ "generatedAt": "2026-12-24T20:53:47+09:00",
  "category": "standing-art",
- "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。",
+ "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。",
  "source": {
   "students": "Schale DB https://schaledb.com/data/jp/students.min.json + data/en/students.min.json",
   "images": "bluearchive.wiki Category:Character sprites (MediaWiki API, imageinfo)"
@@ -13,16 +13,16 @@
    "bytes": 218632384
   },
   "unimplemented": {
-   "persons": 50,
-   "groups": 75,
-   "bytes": 57992694
+   "persons": 47,
+   "groups": 70,
+   "bytes": 55252116
   },
   "npc": {
    "groups": 141,
    "bytes": 96544875
   },
-  "totalGroups": 448,
-  "totalBytes": 373169953
+  "totalGroups": 443,
+  "totalBytes": 370429375
  },
  "storyCostumes": [
   {
@@ -5496,44 +5496,6 @@
    ]
   },
   {
-   "nameEn": "Miria",
-   "nameJp": "ミリア",
-   "schoolEn": "Wildhunt",
-   "affiliationEn": "Nosferatu Union",
-   "costumes": [
-    {
-     "wikiLabel": "Miria",
-     "variantEn": null,
-     "isS2": false,
-     "isDiorama": false,
-     "image": {
-      "index": 0,
-      "file": "Miria_00.png",
-      "url": "https://static.wikitide.net/bluearchivewiki/0/00/Miria_00.png",
-      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/0/00/Miria_00.png/320px-Miria_00.png",
-      "width": 824,
-      "height": 939,
-      "bytes": 518898
-     }
-    },
-    {
-     "wikiLabel": "Miria (unused)",
-     "variantEn": "unused",
-     "isS2": false,
-     "isDiorama": false,
-     "image": {
-      "index": 0,
-      "file": "Miria_(unused)_00.png",
-      "url": "https://static.wikitide.net/bluearchivewiki/a/ac/Miria_%28unused%29_00.png",
-      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/a/ac/Miria_%28unused%29_00.png/320px-Miria_%28unused%29_00.png",
-      "width": 824,
-      "height": 939,
-      "bytes": 518898
-     }
-    }
-   ]
-  },
-  {
    "nameEn": "Misuzu",
    "nameJp": "監原ミスズ",
    "schoolEn": "Valkyrie",
@@ -5664,44 +5626,6 @@
    ]
   },
   {
-   "nameEn": "Nao",
-   "nameJp": "ナオ",
-   "schoolEn": "Trinity",
-   "affiliationEn": "Go-Home Club",
-   "costumes": [
-    {
-     "wikiLabel": "Nao",
-     "variantEn": null,
-     "isS2": false,
-     "isDiorama": false,
-     "image": {
-      "index": 0,
-      "file": "Nao_00.png",
-      "url": "https://static.wikitide.net/bluearchivewiki/1/1c/Nao_00.png",
-      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/1/1c/Nao_00.png/320px-Nao_00.png",
-      "width": 757,
-      "height": 1280,
-      "bytes": 697548
-     }
-    },
-    {
-     "wikiLabel": "Nao S2",
-     "variantEn": null,
-     "isS2": true,
-     "isDiorama": false,
-     "image": {
-      "index": 1,
-      "file": "Nao_S2_01.png",
-      "url": "https://static.wikitide.net/bluearchivewiki/6/60/Nao_S2_01.png",
-      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/6/60/Nao_S2_01.png/320px-Nao_S2_01.png",
-      "width": 717,
-      "height": 1280,
-      "bytes": 570299
-     }
-    }
-   ]
-  },
-  {
    "nameEn": "Natsuki",
    "nameJp": "浅草ナツキ",
    "schoolEn": "Hyakkiyako",
@@ -5788,29 +5712,6 @@
       "width": 1137,
       "height": 2560,
       "bytes": 1538413
-     }
-    }
-   ]
-  },
-  {
-   "nameEn": "Rone",
-   "nameJp": "ロネ",
-   "schoolEn": "Wildhunt",
-   "affiliationEn": "Nosferatu Union",
-   "costumes": [
-    {
-     "wikiLabel": "Rone",
-     "variantEn": null,
-     "isS2": false,
-     "isDiorama": false,
-     "image": {
-      "index": 0,
-      "file": "Rone_00.png",
-      "url": "https://static.wikitide.net/bluearchivewiki/3/31/Rone_00.png",
-      "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/3/31/Rone_00.png/320px-Rone_00.png",
-      "width": 684,
-      "height": 1280,
-      "bytes": 434935
      }
     }
    ]

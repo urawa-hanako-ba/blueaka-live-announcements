@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-23T12:57:29.752153+00:00",
+ "generatedAt": "2026-12-24T20:53:47+09:00",
  "category": "unimplemented-profiles",
- "note": "未実装生徒50名のプロフィール+ボイス。出典に無い項目はnull。学年・趣味はwikiテンプレートに値が無く全員null。",
+ "note": "未実装生徒47名のプロフィール+ボイス。出典に無い項目はnull。学年・趣味はwikiテンプレートに値が無く全員null。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。",
  "source": {
   "profile": "bluearchive.wiki 各ページ {{NPC}} テンプレート+CharacterBackground (MediaWiki API、2026-12-23再取得)",
   "voiceZip": "公式JP CDN https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9/MediaResources/GameData/Audio/VOC_JP/ (HEAD実測 2026-12-22/23、catalogHash r98_nzbtmfbfyrvgb29on4l9)",
   "voiceClips": "bluearchive.wiki <Name>/audio ページ",
-  "roster": "standing-art-metadata.json unimplemented区分 (50名)"
+  "roster": "standing-art-metadata.json unimplemented区分 (47名)"
  },
  "summary": {
-  "students": 50,
+  "students": 47,
   "profileCoverage": {
-   "nameJp": 46,
+   "nameJp": 43,
    "familyNameJp": 39,
-   "personalNameJp": 44,
+   "personalNameJp": 42,
    "familyNameEn": 40,
-   "schoolEn": 46,
-   "affiliationEn": 41,
+   "schoolEn": 43,
+   "affiliationEn": 38,
    "grade": 0,
    "age": 2,
    "birthday": 3,
@@ -24,8 +24,8 @@
    "hobbies": 0,
    "voiceActorEn": 7,
    "weaponType": 29,
-   "designer": 16,
-   "illustrator": 16,
+   "designer": 14,
+   "illustrator": 14,
    "introJp": 3,
    "introEn": 4
   },
@@ -38,7 +38,7 @@
   "voiceWikiClipsOnly": [
    "Shinon"
   ],
-  "voiceNotFound": 45
+  "voiceNotFound": 42
  },
  "students": [
   {
@@ -1476,41 +1476,6 @@
    }
   },
   {
-   "nameEn": "Miria",
-   "profile": {
-    "nameJp": "ミリア",
-    "familyNameJp": null,
-    "personalNameJp": null,
-    "familyNameEn": null,
-    "schoolEn": "Wildhunt",
-    "affiliationEn": "Nosferatu Union",
-    "grade": null,
-    "age": null,
-    "birthday": null,
-    "height": null,
-    "hobbies": null,
-    "voiceActorEn": null,
-    "weaponType": null,
-    "designer": null,
-    "illustrator": null,
-    "introJp": null,
-    "introEn": null
-   },
-   "profileSourceUrl": null,
-   "profileNote": "wikiページは Akira へリダイレクトのためプロフィール未収録。standing-art-metadata.json の日本語名・学校・所属のみ保持。",
-   "profileUnknownFields": [],
-   "voice": {
-    "status": "not-found",
-    "zipFile": null,
-    "zipUrl": null,
-    "zipBytes": null,
-    "clipCount": 0,
-    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
-    "clips": [],
-    "clipsNote": null
-   }
-  },
-  {
    "nameEn": "Misuzu",
    "profile": {
     "nameJp": "監原ミスズ",
@@ -2002,41 +1967,6 @@
    }
   },
   {
-   "nameEn": "Nao",
-   "profile": {
-    "nameJp": "ナオ",
-    "familyNameJp": null,
-    "personalNameJp": "ナオ",
-    "familyNameEn": null,
-    "schoolEn": "Trinity",
-    "affiliationEn": "Go-Home Club",
-    "grade": null,
-    "age": null,
-    "birthday": null,
-    "height": null,
-    "hobbies": null,
-    "voiceActorEn": null,
-    "weaponType": null,
-    "designer": "日下雲 (''Kusaka Kumo'')",
-    "illustrator": "日下雲 (''Kusaka Kumo'')",
-    "introJp": null,
-    "introEn": null
-   },
-   "profileSourceUrl": "https://bluearchive.wiki/wiki/Nao",
-   "profileNote": null,
-   "profileUnknownFields": [],
-   "voice": {
-    "status": "not-found",
-    "zipFile": null,
-    "zipUrl": null,
-    "zipBytes": null,
-    "clipCount": 0,
-    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
-    "clips": [],
-    "clipsNote": null
-   }
-  },
-  {
    "nameEn": "Natsuki",
    "profile": {
     "nameJp": "浅草ナツキ",
@@ -2511,41 +2441,6 @@
      }
     ],
     "clipsNote": "台詞テキストはwiki audioページ収録分のみ。zip内ogg一覧を正とすること。"
-   }
-  },
-  {
-   "nameEn": "Rone",
-   "profile": {
-    "nameJp": "ロネ",
-    "familyNameJp": null,
-    "personalNameJp": "ロネ",
-    "familyNameEn": null,
-    "schoolEn": "Wildhunt",
-    "affiliationEn": "Nosferatu Union",
-    "grade": null,
-    "age": null,
-    "birthday": null,
-    "height": null,
-    "hobbies": null,
-    "voiceActorEn": null,
-    "weaponType": null,
-    "designer": "Vinoker",
-    "illustrator": "Vinoker",
-    "introJp": null,
-    "introEn": null
-   },
-   "profileSourceUrl": "https://bluearchive.wiki/wiki/Rone",
-   "profileNote": null,
-   "profileUnknownFields": [],
-   "voice": {
-    "status": "not-found",
-    "zipFile": null,
-    "zipUrl": null,
-    "zipBytes": null,
-    "clipCount": 0,
-    "basis": "公式CDNに JP_<NameEn>.zip / JP_<DevName>.zip 無し (HEAD 403、2026-12-22実測)。wiki audioページも無し。コード名zip (NP/CH等) への帰属は未特定のため断定しない。",
-    "clips": [],
-    "clipsNote": null
    }
   },
   {
