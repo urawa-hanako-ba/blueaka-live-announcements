@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:57:16.574942+00:00",
+ "generatedAt": "2026-12-24T11:51:30.269831+00:00",
  "category": "standing-art",
  "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。",
  "source": {
@@ -10,7 +10,7 @@
  "summary": {
   "storyCostumes": {
    "groups": 232,
-   "bytes": 218277553
+   "bytes": 218632384
   },
   "unimplemented": {
    "persons": 50,
@@ -19,10 +19,10 @@
   },
   "npc": {
    "groups": 141,
-   "bytes": 96247712
+   "bytes": 96544875
   },
   "totalGroups": 448,
-  "totalBytes": 372517959
+  "totalBytes": 373169953
  },
  "storyCostumes": [
   {
@@ -2079,7 +2079,7 @@
     "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/2a/Kotone_S2_00.png/320px-Kotone_S2_00.png",
     "width": 924,
     "height": 1920,
-    "bytes": 535971
+    "bytes": 688163
    },
    "baseNameEn": "Kotone S2",
    "studentIds": [
@@ -4178,7 +4178,7 @@
     "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/e/ea/Toki_%28School_Uniform%29_00.png/320px-Toki_%28School_Uniform%29_00.png",
     "width": 603,
     "height": 1920,
-    "bytes": 588480
+    "bytes": 791119
    },
    "baseNameEn": "Toki",
    "studentIds": [
@@ -6808,7 +6808,7 @@
     "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/2/27/Descartes_00.png/320px-Descartes_00.png",
     "width": 932,
     "height": 1920,
-    "bytes": 995838
+    "bytes": 1293001
    },
    "baseNameEn": "Descartes"
   },
