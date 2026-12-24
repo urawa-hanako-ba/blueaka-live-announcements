@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-24T22:12:24.664061+09:00",
-  "note": "Schale DB students.min.json には実装日フィールドが無い（IsReleased/DefaultOrderのみ）。実装日は公式発表で確認できた新規生徒分を補完する。部活はSchale Club値＋localization Club訳を正とし、アプリ内蔵の部活名マッピングに無い新部活（GardeningClub=園芸部等）もここで補う。週次再生成時はSchale localizationからclubsを更新し、新規生徒の実装日は公式発表で確認して追記すること（推測で埋めない）。",
+  "generatedAt": "2026-12-24T22:21:13.944362+09:00",
+  "note": "Schale DB students.min.json には実装日フィールドが無い（IsReleased/DefaultOrderのみ）。実装日は公式発表で確認できた新規生徒分を補完する。部活はSchale Club値＋localization Club訳を正とし、アプリ内蔵の部活名マッピングに無い新部活（GardeningClub=園芸部等）もここで補う。週次再生成時はSchale localizationからclubsを更新し、新規生徒の実装日は公式発表で確認して追記すること（推測で埋めない）。 メモロビ: Schale MemoryLobby=[絆ランク,0,0]（JP）で有無を判定でき、マミ・イクミとも[6,0,0]で実在（公式ボイスzip内memoriallobby台詞でも確認）。ただしwikiの大判画像 Memorial Lobby <Name>.png は2026-12-24時点で未アップロードのため、アプリがwikiファイル名推定だけで判定すると「ない」になる。memorialLobby.wikiImageFile の実在を再試行し、無い間は thumbUrl（wiki Lobbyillust 304x240）か schaleLobbyThumbUrl（182x144）を代替表示すること。週次再生成時はwikiへの大判画像アップロードを確認して wikiImageUrl/bytes を埋めること。",
   "source": {
     "students": "Schale DB data/jp/students.min.json (schaledb.com) 2026-12-24取得、286人",
     "clubs": "Schale DB data/jp/localization.min.json Club",
-    "releaseDates": "公式発表（Yostarプレスリリース転載: GameWith/Gamer 2026-12-24記事）ピックアップ募集 2026-12-23メンテナンス後開始"
+    "releaseDates": "公式発表（Yostarプレスリリース転載: GameWith/Gamer 2026-12-24記事）ピックアップ募集 2026-12-23メンテナンス後開始",
+    "memorialLobby": "Schale DB students.min.json MemoryLobby/MemoryLobbyBGM、bluearchive.wiki File:Lobbyillust <Name>.png、公式CDN JP_CH0358.zip/JP_CH0359.zip内 memoriallobby台詞（2026-12-24確認）"
   },
   "clubs": {
     "Kohshinjo68": "便利屋68",
@@ -70,7 +71,23 @@
       "club": "GardeningClub",
       "clubJp": "園芸部",
       "releaseDateJp": "2026-12-23",
-      "defaultOrder": 284
+      "defaultOrder": 284,
+      "memorialLobby": {
+        "exists": true,
+        "unlockBondRankJp": 6,
+        "bgmThemeNo": 268,
+        "devName": "CH0358",
+        "wikiImageFile": "Memorial Lobby Ikumi.png",
+        "wikiImageUrl": null,
+        "wikiImageNote": "2026-12-24時点でwiki未アップロード（直近生徒は6024x4520 PNG）。ファイル名は既存規則からの推定で、実在確認後にURLを埋めること。",
+        "thumbUrl": "https://static.wikitide.net/bluearchivewiki/3/3f/Lobbyillust_Ikumi.png",
+        "thumbWidth": 304,
+        "thumbHeight": 240,
+        "thumbBytes": 93867,
+        "schaleLobbyThumbUrl": "https://schaledb.com/images/student/lobby/10156.webp",
+        "schaleLobbyThumbWidth": 182,
+        "schaleLobbyThumbHeight": 144
+      }
     },
     {
       "studentId": 20065,
@@ -79,7 +96,23 @@
       "club": "GardeningClub",
       "clubJp": "園芸部",
       "releaseDateJp": "2026-12-23",
-      "defaultOrder": 285
+      "defaultOrder": 285,
+      "memorialLobby": {
+        "exists": true,
+        "unlockBondRankJp": 6,
+        "bgmThemeNo": 351,
+        "devName": "CH0359",
+        "wikiImageFile": "Memorial Lobby Mami.png",
+        "wikiImageUrl": null,
+        "wikiImageNote": "2026-12-24時点でwiki未アップロード（直近生徒は6024x4520 PNG）。ファイル名は既存規則からの推定で、実在確認後にURLを埋めること。",
+        "thumbUrl": "https://static.wikitide.net/bluearchivewiki/0/02/Lobbyillust_Mami.png",
+        "thumbWidth": 304,
+        "thumbHeight": 240,
+        "thumbBytes": 89401,
+        "schaleLobbyThumbUrl": "https://schaledb.com/images/student/lobby/20065.webp",
+        "schaleLobbyThumbWidth": 182,
+        "schaleLobbyThumbHeight": 144
+      }
     }
   ]
 }
