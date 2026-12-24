@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T20:53:47+09:00",
+ "generatedAt": "2026-12-24T20:56:37.279119+09:00",
  "category": "standing-art",
- "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。",
+ "note": "代表1枚/グループのみ(表情差分なし)。代表は番号最小の画像(index 0、無い場合は最小index)。 除外（2026-12-24ユーザー指示）: ミリア(Miria)/ナオ(Nao)/ロネ(Rone) はベータ版（CBT期クライアント内部データ）のみに存在し本編未登場のため、未実装生徒から除外。週次再生成でも復活させないこと。なお現行ゲームの「ミリア」（清澄アキラの表の顔、Akira (Miria) 衣装）は本編登場キャラなので対象外。 除外（2026-12-24ユーザー指示）: Kanna UN / Yukari UN はベータ版/unusedキャラ（Kanna (unused) はワイルドハント／ノスフェラトゥ同盟の別キャラで、現行の尾刃カンナの衣装ではない）の立ち絵のため除外。週次再生成でも復活させないこと。現行カンナの Kanna (Wounded) 等は対象外。",
  "source": {
   "students": "Schale DB https://schaledb.com/data/jp/students.min.json + data/en/students.min.json",
   "images": "bluearchive.wiki Category:Character sprites (MediaWiki API, imageinfo)"
@@ -9,8 +9,8 @@
  "unimplementedBasis": "bluearchive.wiki NPC一覧(2026-12-22確認)で学校所属のある名前付き生徒NPC。Schale DB生徒284名に含まれない。Arona/Plana/Sora・Gematria・Decagrammaton等はnpc側。",
  "summary": {
   "storyCostumes": {
-   "groups": 232,
-   "bytes": 218632384
+   "groups": 230,
+   "bytes": 217218985
   },
   "unimplemented": {
    "persons": 47,
@@ -21,8 +21,8 @@
    "groups": 141,
    "bytes": 96544875
   },
-  "totalGroups": 443,
-  "totalBytes": 370429375
+  "totalGroups": 441,
+  "totalBytes": 369015976
  },
  "storyCostumes": [
   {
@@ -1686,26 +1686,6 @@
     "bytes": 743809
    },
    "baseNameEn": "Kanna",
-   "studentIds": [
-    20023,
-    10096
-   ]
-  },
-  {
-   "wikiLabel": "Kanna UN",
-   "variantEn": null,
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Kanna_UN_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/b/bb/Kanna_UN_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/b/bb/Kanna_UN_00.png/320px-Kanna_UN_00.png",
-    "width": 859,
-    "height": 1280,
-    "bytes": 735616
-   },
-   "baseNameEn": "Kanna UN",
    "studentIds": [
     20023,
     10096
@@ -4502,26 +4482,6 @@
     "bytes": 827715
    },
    "baseNameEn": "Yukari",
-   "studentIds": [
-    10081,
-    10121
-   ]
-  },
-  {
-   "wikiLabel": "Yukari UN",
-   "variantEn": null,
-   "isS2": false,
-   "isDiorama": false,
-   "image": {
-    "index": 0,
-    "file": "Yukari_UN_00.png",
-    "url": "https://static.wikitide.net/bluearchivewiki/a/a5/Yukari_UN_00.png",
-    "thumbUrl": "https://static.wikitide.net/bluearchivewiki/thumb/a/a5/Yukari_UN_00.png/320px-Yukari_UN_00.png",
-    "width": 840,
-    "height": 1280,
-    "bytes": 677783
-   },
-   "baseNameEn": "Yukari UN",
    "studentIds": [
     10081,
     10121
