@@ -11,7 +11,7 @@
    "ost-jacket"
   ],
   "dedupeMethod": "dHash(16x16, 全体+中央正方形) ハミング距離<=25 を同一絵として除外",
-  "note": "寸法は原寸。url配信は同寸法WebP変換版で bytes はHEAD実測の実配信値、originalBytes が原寸PNG値。thumbUrlは幅320px。一覧用、拡大はurlを使うこと。"
+  "note": "寸法は原寸。urlはformat=webp指定で同寸法WebP変換版を配信し、bytesはその実配信値、originalBytesが原寸PNG値。format指定なしだとPNGが返りサイズ不一致になるため、urlのformat=webpを外さないこと。thumbUrlは幅320px。一覧用、拡大はurlを使うこと。"
  },
  "summary": {
   "sourceFiles": 450,
@@ -48,7 +48,7 @@
   {
    "title": "1.5th Anniversary Illustration 1",
    "file": "1.5th_Anniversary_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/1.5th_Anniversary_Illustration_1.png/revision/latest?cb=20220718121148",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/1.5th_Anniversary_Illustration_1.png/revision/latest?cb=20220718121148&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/1.5th_Anniversary_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20220718121148",
    "width": 1225,
    "height": 912,
@@ -85,7 +85,7 @@
   {
    "title": "2nd Anniversary Illustration 1",
    "file": "2nd_Anniversary_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/2nd_Anniversary_Illustration_1.png/revision/latest?cb=20240316045142",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/2nd_Anniversary_Illustration_1.png/revision/latest?cb=20240316045142&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/2nd_Anniversary_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20240316045142",
    "width": 4860,
    "height": 2733,
@@ -118,7 +118,7 @@
   {
    "title": "3rd Anniversary Illustration 1",
    "file": "3rd_Anniversary_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/3rd_Anniversary_Illustration_1.png/revision/latest?cb=20240316045144",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/3rd_Anniversary_Illustration_1.png/revision/latest?cb=20240316045144&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/54/3rd_Anniversary_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20240316045144",
    "width": 3635,
    "height": 2048,
@@ -150,7 +150,7 @@
   {
    "title": "3rd Anniversary Illustration 2",
    "file": "3rd_Anniversary_Illustration_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/63/3rd_Anniversary_Illustration_2.png/revision/latest?cb=20240316045145",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/63/3rd_Anniversary_Illustration_2.png/revision/latest?cb=20240316045145&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/63/3rd_Anniversary_Illustration_2.png/revision/latest/scale-to-width-down/320?cb=20240316045145",
    "width": 1366,
    "height": 747,
@@ -181,7 +181,7 @@
   {
    "title": "Global 1st Anniversary Illustration 1",
    "file": "Global_1st_Anniversary_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_1st_Anniversary_Illustration_1.png/revision/latest?cb=20221028130332",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_1st_Anniversary_Illustration_1.png/revision/latest?cb=20221028130332&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_1st_Anniversary_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20221028130332",
    "width": 1200,
    "height": 814,
@@ -212,7 +212,7 @@
   {
    "title": "Global 1st Anniversary Illustration 2",
    "file": "Global_1st_Anniversary_Illustration_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_1st_Anniversary_Illustration_2.png/revision/latest?cb=20221028130610",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_1st_Anniversary_Illustration_2.png/revision/latest?cb=20221028130610&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_1st_Anniversary_Illustration_2.png/revision/latest/scale-to-width-down/320?cb=20221028130610",
    "width": 479,
    "height": 630,
@@ -235,7 +235,7 @@
   {
    "title": "A2V1C1 Full",
    "file": "A2V1C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/39/A2V1C1_Full.png/revision/latest?cb=20260808132806",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/39/A2V1C1_Full.png/revision/latest?cb=20260808132806&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/39/A2V1C1_Full.png/revision/latest/scale-to-width-down/320?cb=20260808132806",
    "width": 1355,
    "height": 762,
@@ -259,7 +259,7 @@
   {
    "title": "A2V1C2 Full",
    "file": "A2V1C2_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/A2V1C2_Full.png/revision/latest?cb=20260808132943",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/A2V1C2_Full.png/revision/latest?cb=20260808132943&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/A2V1C2_Full.png/revision/latest/scale-to-width-down/320?cb=20260808132943",
    "width": 1355,
    "height": 762,
@@ -285,7 +285,7 @@
   {
    "title": "A2V2C1 First Half",
    "file": "A2V2C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c1/A2V2C1_First_Half.png/revision/latest?cb=20260824133932",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c1/A2V2C1_First_Half.png/revision/latest?cb=20260824133932&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c1/A2V2C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20260824133932",
    "width": 1427,
    "height": 803,
@@ -308,7 +308,7 @@
   {
    "title": "A2V2C1 Second Half",
    "file": "A2V2C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/07/A2V2C1_Second_Half.png/revision/latest?cb=20260907164331",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/07/A2V2C1_Second_Half.png/revision/latest?cb=20260907164331&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/07/A2V2C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20260907164331",
    "width": 1280,
    "height": 720,
@@ -330,7 +330,7 @@
   {
    "title": "CN V2C1 Full",
    "file": "CN_V2C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/CN_V2C1_Full.png/revision/latest?cb=20240603104508",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/CN_V2C1_Full.png/revision/latest?cb=20240603104508&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/80/CN_V2C1_Full.png/revision/latest/scale-to-width-down/320?cb=20240603104508",
    "width": 1259,
    "height": 708,
@@ -361,7 +361,7 @@
   {
    "title": "CN V3C1 First Half",
    "file": "CN_V3C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4a/CN_V3C1_First_Half.png/revision/latest?cb=20240604131103",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4a/CN_V3C1_First_Half.png/revision/latest?cb=20240604131103&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4a/CN_V3C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20240604131103",
    "width": 1259,
    "height": 708,
@@ -393,7 +393,7 @@
   {
    "title": "CN V3C1 Second Half",
    "file": "CN_V3C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/CN_V3C1_Second_Half.png/revision/latest?cb=20240604132125",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/CN_V3C1_Second_Half.png/revision/latest?cb=20240604132125&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/CN_V3C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20240604132125",
    "width": 1920,
    "height": 1080,
@@ -425,7 +425,7 @@
   {
    "title": "CN V3C2 First Half",
    "file": "CN_V3C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/CN_V3C2_First_Half.png/revision/latest?cb=20240604132559",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/CN_V3C2_First_Half.png/revision/latest?cb=20240604132559&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/36/CN_V3C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20240604132559",
    "width": 1920,
    "height": 1080,
@@ -445,7 +445,7 @@
   {
    "title": "CN V3C2 Second Half",
    "file": "CN_V3C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/CN_V3C2_Second_Half.png/revision/latest?cb=20240604133910",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/CN_V3C2_Second_Half.png/revision/latest?cb=20240604133910&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/CN_V3C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20240604133910",
    "width": 1259,
    "height": 708,
@@ -473,7 +473,7 @@
   {
    "title": "CN V3C3 First Half",
    "file": "CN_V3C3_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/CN_V3C3_First_Half.png/revision/latest?cb=20240604134122",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/CN_V3C3_First_Half.png/revision/latest?cb=20240604134122&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/CN_V3C3_First_Half.png/revision/latest/scale-to-width-down/320?cb=20240604134122",
    "width": 1258,
    "height": 708,
@@ -496,7 +496,7 @@
   {
    "title": "CN V3C3 Second Half",
    "file": "CN_V3C3_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/CN_V3C3_Second_Half.png/revision/latest?cb=20240604134908",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/CN_V3C3_Second_Half.png/revision/latest?cb=20240604134908&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/CN_V3C3_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20240604134908",
    "width": 1259,
    "height": 708,
@@ -521,7 +521,7 @@
   {
    "title": "CN V3C4 Full",
    "file": "CN_V3C4_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/af/CN_V3C4_Full.png/revision/latest?cb=20240604135134",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/af/CN_V3C4_Full.png/revision/latest?cb=20240604135134&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/af/CN_V3C4_Full.png/revision/latest/scale-to-width-down/320?cb=20240604135134",
    "width": 1259,
    "height": 708,
@@ -547,7 +547,7 @@
   {
    "title": "Global V1C3 First Half",
    "file": "Global_V1C3_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Global_V1C3_First_Half.png/revision/latest?cb=20241204175355",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Global_V1C3_First_Half.png/revision/latest?cb=20241204175355&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Global_V1C3_First_Half.png/revision/latest/scale-to-width-down/320?cb=20241204175355",
    "width": 1280,
    "height": 720,
@@ -573,7 +573,7 @@
   {
    "title": "Global V1C3 Fourth Half",
    "file": "Global_V1C3_Fourth_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_V1C3_Fourth_Half.png/revision/latest?cb=20250116060230",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_V1C3_Fourth_Half.png/revision/latest?cb=20250116060230&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_V1C3_Fourth_Half.png/revision/latest/scale-to-width-down/320?cb=20250116060230",
    "width": 1200,
    "height": 675,
@@ -599,7 +599,7 @@
   {
    "title": "Global V1C3 Prologue",
    "file": "Global_V1C3_Prologue.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/Global_V1C3_Prologue.png/revision/latest?cb=20240802134959",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/Global_V1C3_Prologue.png/revision/latest?cb=20240802134959&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/20/Global_V1C3_Prologue.png/revision/latest/scale-to-width-down/320?cb=20240802134959",
    "width": 1200,
    "height": 675,
@@ -623,7 +623,7 @@
   {
    "title": "Global V1C3 Second Half",
    "file": "Global_V1C3_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V1C3_Second_Half.png/revision/latest?cb=20241204175334",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V1C3_Second_Half.png/revision/latest?cb=20241204175334&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V1C3_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20241204175334",
    "width": 1280,
    "height": 720,
@@ -649,7 +649,7 @@
   {
    "title": "Global V1C3 Third Half",
    "file": "Global_V1C3_Third_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/Global_V1C3_Third_Half.png/revision/latest?cb=20250116060210",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/Global_V1C3_Third_Half.png/revision/latest?cb=20250116060210&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/Global_V1C3_Third_Half.png/revision/latest/scale-to-width-down/320?cb=20250116060210",
    "width": 1280,
    "height": 720,
@@ -671,7 +671,7 @@
   {
    "title": "Global V2C1 Full",
    "file": "Global_V2C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V2C1_Full.png/revision/latest?cb=20231212102548",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V2C1_Full.png/revision/latest?cb=20231212102548&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/36/Global_V2C1_Full.png/revision/latest/scale-to-width-down/320?cb=20231212102548",
    "width": 1200,
    "height": 675,
@@ -695,7 +695,7 @@
   {
    "title": "Global V2C2 First Half",
    "file": "Global_V2C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Global_V2C2_First_Half.png/revision/latest?cb=20230620123252",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Global_V2C2_First_Half.png/revision/latest?cb=20230620123252&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Global_V2C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230620123252",
    "width": 1280,
    "height": 720,
@@ -724,7 +724,7 @@
   {
    "title": "Global V2C2 Second Half",
    "file": "Global_V2C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Global_V2C2_Second_Half.png/revision/latest?cb=20230620123254",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Global_V2C2_Second_Half.png/revision/latest?cb=20230620123254&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Global_V2C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230620123254",
    "width": 1280,
    "height": 720,
@@ -753,7 +753,7 @@
   {
    "title": "Global V3C1 First Half",
    "file": "Global_V3C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Global_V3C1_First_Half.png/revision/latest?cb=20231212105742",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Global_V3C1_First_Half.png/revision/latest?cb=20231212105742&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Global_V3C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20231212105742",
    "width": 1200,
    "height": 675,
@@ -780,7 +780,7 @@
   {
    "title": "Global V3C1 Second Half",
    "file": "Global_V3C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/83/Global_V3C1_Second_Half.png/revision/latest?cb=20231212105818",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/83/Global_V3C1_Second_Half.png/revision/latest?cb=20231212105818&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/83/Global_V3C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20231212105818",
    "width": 1280,
    "height": 720,
@@ -813,7 +813,7 @@
   {
    "title": "Global V3C2 First Half",
    "file": "Global_V3C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b8/Global_V3C2_First_Half.png/revision/latest?cb=20230310113115",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b8/Global_V3C2_First_Half.png/revision/latest?cb=20230310113115&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b8/Global_V3C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113115",
    "width": 680,
    "height": 383,
@@ -842,7 +842,7 @@
   {
    "title": "Global V3C2 Second Half",
    "file": "Global_V3C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/da/Global_V3C2_Second_Half.png/revision/latest?cb=20230310115538",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/da/Global_V3C2_Second_Half.png/revision/latest?cb=20230310115538&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/da/Global_V3C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230310115538",
    "width": 680,
    "height": 383,
@@ -871,7 +871,7 @@
   {
    "title": "Global V3C3 First Half",
    "file": "Global_V3C3_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Global_V3C3_First_Half.png/revision/latest?cb=20230310113113",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Global_V3C3_First_Half.png/revision/latest?cb=20230310113113&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Global_V3C3_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113113",
    "width": 680,
    "height": 383,
@@ -904,7 +904,7 @@
   {
    "title": "Global V3C3 Second Half",
    "file": "Global_V3C3_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_V3C3_Second_Half.png/revision/latest?cb=20230310113111",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_V3C3_Second_Half.png/revision/latest?cb=20230310113111&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_V3C3_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113111",
    "width": 680,
    "height": 383,
@@ -931,7 +931,7 @@
   {
    "title": "Global V3C4 First Half",
    "file": "Global_V3C4_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a2/Global_V3C4_First_Half.png/revision/latest?cb=20230310113106",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a2/Global_V3C4_First_Half.png/revision/latest?cb=20230310113106&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a2/Global_V3C4_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113106",
    "width": 680,
    "height": 383,
@@ -958,7 +958,7 @@
   {
    "title": "Global V3C4 Second Half",
    "file": "Global_V3C4_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/86/Global_V3C4_Second_Half.png/revision/latest?cb=20230310113104",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/86/Global_V3C4_Second_Half.png/revision/latest?cb=20230310113104&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/86/Global_V3C4_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113104",
    "width": 680,
    "height": 383,
@@ -982,7 +982,7 @@
   {
    "title": "Global V3C4 Third Half",
    "file": "Global_V3C4_Third_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Global_V3C4_Third_Half.png/revision/latest?cb=20230310113103",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Global_V3C4_Third_Half.png/revision/latest?cb=20230310113103&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Global_V3C4_Third_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113103",
    "width": 680,
    "height": 383,
@@ -1014,7 +1014,7 @@
   {
    "title": "Global V4C1 First Half",
    "file": "Global_V4C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Global_V4C1_First_Half.png/revision/latest?cb=20230310113110",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Global_V4C1_First_Half.png/revision/latest?cb=20230310113110&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Global_V4C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113110",
    "width": 680,
    "height": 383,
@@ -1040,7 +1040,7 @@
   {
    "title": "Global V4C1 Second Half",
    "file": "Global_V4C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Global_V4C1_Second_Half.png/revision/latest?cb=20230310113108",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Global_V4C1_Second_Half.png/revision/latest?cb=20230310113108&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Global_V4C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230310113108",
    "width": 680,
    "height": 383,
@@ -1068,7 +1068,7 @@
   {
    "title": "Global V4C2 First Half",
    "file": "Global_V4C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_V4C2_First_Half.png/revision/latest?cb=20231212093047",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_V4C2_First_Half.png/revision/latest?cb=20231212093047&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Global_V4C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20231212093047",
    "width": 1280,
    "height": 720,
@@ -1090,7 +1090,7 @@
   {
    "title": "Global V4C2 Second Half",
    "file": "Global_V4C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a0/Global_V4C2_Second_Half.png/revision/latest?cb=20231217031618",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a0/Global_V4C2_Second_Half.png/revision/latest?cb=20231217031618&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a0/Global_V4C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20231217031618",
    "width": 1280,
    "height": 720,
@@ -1116,7 +1116,7 @@
   {
    "title": "Global V5C1 First Half",
    "file": "Global_V5C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/Global_V5C1_First_Half.png/revision/latest?cb=20240511082825",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/Global_V5C1_First_Half.png/revision/latest?cb=20240511082825&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/Global_V5C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20240511082825",
    "width": 1280,
    "height": 720,
@@ -1140,7 +1140,7 @@
   {
    "title": "Global V5C1 Second Half",
    "file": "Global_V5C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Global_V5C1_Second_Half.png/revision/latest?cb=20240524104238",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Global_V5C1_Second_Half.png/revision/latest?cb=20240524104238&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Global_V5C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20240524104238",
    "width": 1280,
    "height": 720,
@@ -1166,7 +1166,7 @@
   {
    "title": "Global VFC1 Full",
    "file": "Global_VFC1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Global_VFC1_Full.png/revision/latest?cb=20231212113630",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Global_VFC1_Full.png/revision/latest?cb=20231212113630&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Global_VFC1_Full.png/revision/latest/scale-to-width-down/320?cb=20231212113630",
    "width": 1280,
    "height": 720,
@@ -1188,7 +1188,7 @@
   {
    "title": "Global VFC2 Full",
    "file": "Global_VFC2_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_VFC2_Full.png/revision/latest?cb=20231212113646",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_VFC2_Full.png/revision/latest?cb=20231212113646&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Global_VFC2_Full.png/revision/latest/scale-to-width-down/320?cb=20231212113646",
    "width": 1280,
    "height": 720,
@@ -1212,7 +1212,7 @@
   {
    "title": "Global VFC3 Full",
    "file": "Global_VFC3_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_VFC3_Full.png/revision/latest?cb=20231212113703",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_VFC3_Full.png/revision/latest?cb=20231212113703&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Global_VFC3_Full.png/revision/latest/scale-to-width-down/320?cb=20231212113703",
    "width": 1280,
    "height": 720,
@@ -1234,7 +1234,7 @@
   {
    "title": "Global VFC4 Full",
    "file": "Global_VFC4_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/35/Global_VFC4_Full.png/revision/latest?cb=20231212113719",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/35/Global_VFC4_Full.png/revision/latest?cb=20231212113719&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/35/Global_VFC4_Full.png/revision/latest/scale-to-width-down/320?cb=20231212113719",
    "width": 1280,
    "height": 720,
@@ -1256,7 +1256,7 @@
   {
    "title": "Part 2 Prologue Full",
    "file": "Part_2_Prologue_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d9/Part_2_Prologue_Full.png/revision/latest?cb=20260422005203",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d9/Part_2_Prologue_Full.png/revision/latest?cb=20260422005203&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d9/Part_2_Prologue_Full.png/revision/latest/scale-to-width-down/320?cb=20260422005203",
    "width": 1920,
    "height": 1080,
@@ -1278,7 +1278,7 @@
   {
    "title": "V0C1 Full",
    "file": "V0C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/67/V0C1_Full.png/revision/latest?cb=20260422005239",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/67/V0C1_Full.png/revision/latest?cb=20260422005239&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/67/V0C1_Full.png/revision/latest/scale-to-width-down/320?cb=20260422005239",
    "width": 1920,
    "height": 1080,
@@ -1301,7 +1301,7 @@
   {
    "title": "V1C2 First Half",
    "file": "V1C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V1C2_First_Half.png/revision/latest?cb=20220611071511",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V1C2_First_Half.png/revision/latest?cb=20220611071511&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V1C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220611071511",
    "width": 1920,
    "height": 1080,
@@ -1321,7 +1321,7 @@
   {
    "title": "V1C2 Second Half",
    "file": "V1C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/58/V1C2_Second_Half.png/revision/latest?cb=20220611071513",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/58/V1C2_Second_Half.png/revision/latest?cb=20220611071513&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/58/V1C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220611071513",
    "width": 1920,
    "height": 1080,
@@ -1344,7 +1344,7 @@
   {
    "title": "V1C3 Fifth Half",
    "file": "V1C3_Fifth_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/V1C3_Fifth_Half.png/revision/latest?cb=20240722130509",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/V1C3_Fifth_Half.png/revision/latest?cb=20240722130509&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/V1C3_Fifth_Half.png/revision/latest/scale-to-width-down/320?cb=20240722130509",
    "width": 1920,
    "height": 1080,
@@ -1367,7 +1367,7 @@
   {
    "title": "V1C3 Fourth Half",
    "file": "V1C3_Fourth_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/19/V1C3_Fourth_Half.png/revision/latest?cb=20240624043450",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/19/V1C3_Fourth_Half.png/revision/latest?cb=20240624043450&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/19/V1C3_Fourth_Half.png/revision/latest/scale-to-width-down/320?cb=20240624043450",
    "width": 1920,
    "height": 1080,
@@ -1392,7 +1392,7 @@
   {
    "title": "V1C3 Prologue",
    "file": "V1C3_Prologue.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0f/V1C3_Prologue.png/revision/latest?cb=20240213171802",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0f/V1C3_Prologue.png/revision/latest?cb=20240213171802&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/0f/V1C3_Prologue.png/revision/latest/scale-to-width-down/320?cb=20240213171802",
    "width": 1200,
    "height": 675,
@@ -1416,7 +1416,7 @@
   {
    "title": "V1C3 Second Half",
    "file": "V1C3_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V1C3_Second_Half.png/revision/latest?cb=20240530123907",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V1C3_Second_Half.png/revision/latest?cb=20240530123907&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V1C3_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20240530123907",
    "width": 1280,
    "height": 720,
@@ -1441,7 +1441,7 @@
   {
    "title": "V1C3 Third Half",
    "file": "V1C3_Third_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dd/V1C3_Third_Half.png/revision/latest?cb=20240614140030",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dd/V1C3_Third_Half.png/revision/latest?cb=20240614140030&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/dd/V1C3_Third_Half.png/revision/latest/scale-to-width-down/320?cb=20240614140030",
    "width": 1280,
    "height": 720,
@@ -1462,7 +1462,7 @@
   {
    "title": "V2C1 Full",
    "file": "V2C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/V2C1_Full.png/revision/latest?cb=20220611071515",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/V2C1_Full.png/revision/latest?cb=20220611071515&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/V2C1_Full.png/revision/latest/scale-to-width-down/320?cb=20220611071515",
    "width": 1280,
    "height": 720,
@@ -1485,7 +1485,7 @@
   {
    "title": "V2C2 First Half",
    "file": "V2C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2b/V2C2_First_Half.png/revision/latest?cb=20230310133245",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2b/V2C2_First_Half.png/revision/latest?cb=20230310133245&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2b/V2C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230310133245",
    "width": 680,
    "height": 383,
@@ -1513,7 +1513,7 @@
   {
    "title": "V2C2 Second Half",
    "file": "V2C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/V2C2_Second_Half.png/revision/latest?cb=20230310133247",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/V2C2_Second_Half.png/revision/latest?cb=20230310133247&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/V2C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230310133247",
    "width": 510,
    "height": 680,
@@ -1541,7 +1541,7 @@
   {
    "title": "V3C1 First Half",
    "file": "V3C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/V3C1_First_Half.png/revision/latest?cb=20220517042319",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/V3C1_First_Half.png/revision/latest?cb=20220517042319&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/V3C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042319",
    "width": 1280,
    "height": 720,
@@ -1573,7 +1573,7 @@
   {
    "title": "V3C1 Second Half",
    "file": "V3C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/V3C1_Second_Half.png/revision/latest?cb=20220517042322",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/V3C1_Second_Half.png/revision/latest?cb=20220517042322&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/V3C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042322",
    "width": 1280,
    "height": 720,
@@ -1605,7 +1605,7 @@
   {
    "title": "V3C2 First Half",
    "file": "V3C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/V3C2_First_Half.png/revision/latest?cb=20220517042325",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/V3C2_First_Half.png/revision/latest?cb=20220517042325&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/V3C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042325",
    "width": 1920,
    "height": 1080,
@@ -1628,7 +1628,7 @@
   {
    "title": "V3C2 Second Half",
    "file": "V3C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/V3C2_Second_Half.png/revision/latest?cb=20220517042327",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/V3C2_Second_Half.png/revision/latest?cb=20220517042327&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/V3C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042327",
    "width": 1280,
    "height": 720,
@@ -1656,7 +1656,7 @@
   {
    "title": "V3C3 First Half",
    "file": "V3C3_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V3C3_First_Half.png/revision/latest?cb=20220517042329",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V3C3_First_Half.png/revision/latest?cb=20220517042329&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/V3C3_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042329",
    "width": 1280,
    "height": 720,
@@ -1688,7 +1688,7 @@
   {
    "title": "V3C3 Second Half",
    "file": "V3C3_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V3C3_Second_Half.png/revision/latest?cb=20220517042332",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V3C3_Second_Half.png/revision/latest?cb=20220517042332&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/V3C3_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042332",
    "width": 1554,
    "height": 874,
@@ -1714,7 +1714,7 @@
   {
    "title": "V3C4 First Half",
    "file": "V3C4_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/34/V3C4_First_Half.png/revision/latest?cb=20220517042335",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/34/V3C4_First_Half.png/revision/latest?cb=20220517042335&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/34/V3C4_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220517042335",
    "width": 1280,
    "height": 720,
@@ -1740,7 +1740,7 @@
   {
    "title": "V3C4 Second Half",
    "file": "V3C4_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/da/V3C4_Second_Half.png/revision/latest?cb=20220610203339",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/da/V3C4_Second_Half.png/revision/latest?cb=20220610203339&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/da/V3C4_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220610203339",
    "width": 1280,
    "height": 720,
@@ -1763,7 +1763,7 @@
   {
    "title": "V3C4 Third Half",
    "file": "V3C4_Third_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3d/V3C4_Third_Half.png/revision/latest?cb=20220810002306",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3d/V3C4_Third_Half.png/revision/latest?cb=20220810002306&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3d/V3C4_Third_Half.png/revision/latest/scale-to-width-down/320?cb=20220810002306",
    "width": 1554,
    "height": 874,
@@ -1794,7 +1794,7 @@
   {
    "title": "V4C1 First Half",
    "file": "V4C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/V4C1_First_Half.png/revision/latest?cb=20220613132445",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/V4C1_First_Half.png/revision/latest?cb=20220613132445&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/20/V4C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20220613132445",
    "width": 1920,
    "height": 1080,
@@ -1824,7 +1824,7 @@
   {
    "title": "V4C1 Second Half",
    "file": "V4C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/V4C1_Second_Half.png/revision/latest?cb=20220613132446",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/V4C1_Second_Half.png/revision/latest?cb=20220613132446&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/V4C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20220613132446",
    "width": 1920,
    "height": 1080,
@@ -1855,7 +1855,7 @@
   {
    "title": "V4C2 First Half",
    "file": "V4C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fa/V4C2_First_Half.png/revision/latest?cb=20230615031538",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fa/V4C2_First_Half.png/revision/latest?cb=20230615031538&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/fa/V4C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20230615031538",
    "width": 1280,
    "height": 720,
@@ -1877,7 +1877,7 @@
   {
    "title": "V4C2 Second Half",
    "file": "V4C2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/V4C2_Second_Half.png/revision/latest?cb=20230615031539",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/V4C2_Second_Half.png/revision/latest?cb=20230615031539&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/V4C2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20230615031539",
    "width": 1280,
    "height": 720,
@@ -1902,7 +1902,7 @@
   {
    "title": "V5C1 First Half",
    "file": "V5C1_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/09/V5C1_First_Half.png/revision/latest?cb=20231104064033",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/09/V5C1_First_Half.png/revision/latest?cb=20231104064033&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/09/V5C1_First_Half.png/revision/latest/scale-to-width-down/320?cb=20231104064033",
    "width": 1518,
    "height": 854,
@@ -1928,7 +1928,7 @@
   {
    "title": "V5C1 Second Half",
    "file": "V5C1_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/V5C1_Second_Half.png/revision/latest?cb=20231118060013",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/V5C1_Second_Half.png/revision/latest?cb=20231118060013&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/V5C1_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20231118060013",
    "width": 1280,
    "height": 720,
@@ -1956,7 +1956,7 @@
   {
    "title": "V5C2 First Half",
    "file": "V5C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/18/V5C2_First_Half.png/revision/latest?cb=20250520163132",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/18/V5C2_First_Half.png/revision/latest?cb=20250520163132&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/18/V5C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20250520163132",
    "width": 1920,
    "height": 1080,
@@ -1988,7 +1988,7 @@
   {
    "title": "V6C1 Full",
    "file": "V6C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/V6C1_Full.png/revision/latest?cb=20250818002149",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/V6C1_Full.png/revision/latest?cb=20250818002149&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/V6C1_Full.png/revision/latest/scale-to-width-down/320?cb=20250818002149",
    "width": 1920,
    "height": 1080,
@@ -2014,7 +2014,7 @@
   {
    "title": "V6C2 First Half",
    "file": "V6C2_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/V6C2_First_Half.png/revision/latest?cb=20250920131045",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/V6C2_First_Half.png/revision/latest?cb=20250920131045&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/V6C2_First_Half.png/revision/latest/scale-to-width-down/320?cb=20250920131045",
    "width": 1379,
    "height": 776,
@@ -2040,7 +2040,7 @@
   {
    "title": "VEX2C1 Full",
    "file": "VEX2C1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/VEX2C1_Full.png/revision/latest?cb=20260422005336",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/VEX2C1_Full.png/revision/latest?cb=20260422005336&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/VEX2C1_Full.png/revision/latest/scale-to-width-down/320?cb=20260422005336",
    "width": 1920,
    "height": 1080,
@@ -2069,7 +2069,7 @@
   {
    "title": "VEX2C2 Full",
    "file": "VEX2C2_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/VEX2C2_Full.png/revision/latest?cb=20260524053155",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/VEX2C2_Full.png/revision/latest?cb=20260524053155&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/VEX2C2_Full.png/revision/latest/scale-to-width-down/320?cb=20260524053155",
    "width": 1200,
    "height": 675,
@@ -2098,7 +2098,7 @@
   {
    "title": "VEXC2 Second Half",
    "file": "VEXC2_Second_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/VEXC2_Second_Half.png/revision/latest?cb=20250420161926",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/VEXC2_Second_Half.png/revision/latest?cb=20250420161926&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/85/VEXC2_Second_Half.png/revision/latest/scale-to-width-down/320?cb=20250420161926",
    "width": 1200,
    "height": 675,
@@ -2129,7 +2129,7 @@
   {
    "title": "VEXC2 Third Half",
    "file": "VEXC2_Third_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/93/VEXC2_Third_Half.png/revision/latest?cb=20250420162037",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/93/VEXC2_Third_Half.png/revision/latest?cb=20250420162037&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/93/VEXC2_Third_Half.png/revision/latest/scale-to-width-down/320?cb=20250420162037",
    "width": 1617,
    "height": 910,
@@ -2154,7 +2154,7 @@
   {
    "title": "VEXC3 First Half",
    "file": "VEXC3_First_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/VEXC3_First_Half.png/revision/latest?cb=20260123162616",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/VEXC3_First_Half.png/revision/latest?cb=20260123162616&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/VEXC3_First_Half.png/revision/latest/scale-to-width-down/320?cb=20260123162616",
    "width": 1427,
    "height": 803,
@@ -2177,7 +2177,7 @@
   {
    "title": "VEXC3 Fourth Half",
    "file": "VEXC3_Fourth_Half.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/74/VEXC3_Fourth_Half.png/revision/latest?cb=20260214055628",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/74/VEXC3_Fourth_Half.png/revision/latest?cb=20260214055628&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/74/VEXC3_Fourth_Half.png/revision/latest/scale-to-width-down/320?cb=20260214055628",
    "width": 1280,
    "height": 720,
@@ -2202,7 +2202,7 @@
   {
    "title": "VFC1 Full",
    "file": "VFC1_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/VFC1_Full.png/revision/latest?cb=20230313082347",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/VFC1_Full.png/revision/latest?cb=20230313082347&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/VFC1_Full.png/revision/latest/scale-to-width-down/320?cb=20230313082347",
    "width": 680,
    "height": 383,
@@ -2224,7 +2224,7 @@
   {
    "title": "VFC2 Full",
    "file": "VFC2_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/VFC2_Full.png/revision/latest?cb=20230313082349",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/VFC2_Full.png/revision/latest?cb=20230313082349&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e7/VFC2_Full.png/revision/latest/scale-to-width-down/320?cb=20230313082349",
    "width": 680,
    "height": 383,
@@ -2248,7 +2248,7 @@
   {
    "title": "VFC3 Full",
    "file": "VFC3_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/90/VFC3_Full.png/revision/latest?cb=20230313082351",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/90/VFC3_Full.png/revision/latest?cb=20230313082351&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/90/VFC3_Full.png/revision/latest/scale-to-width-down/320?cb=20230313082351",
    "width": 680,
    "height": 383,
@@ -2270,7 +2270,7 @@
   {
    "title": "VFC4 Full",
    "file": "VFC4_Full.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/VFC4_Full.png/revision/latest?cb=20230313082354",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/VFC4_Full.png/revision/latest?cb=20230313082354&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/VFC4_Full.png/revision/latest/scale-to-width-down/320?cb=20230313082354",
    "width": 680,
    "height": 383,
@@ -2292,7 +2292,7 @@
   {
    "title": "Volume 1 - Title",
    "file": "Volume_1_-_Title.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/Volume_1_-_Title.png/revision/latest?cb=20220616133325",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/Volume_1_-_Title.png/revision/latest?cb=20220616133325&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/Volume_1_-_Title.png/revision/latest/scale-to-width-down/320?cb=20220616133325",
    "width": 1230,
    "height": 1028,
@@ -2326,7 +2326,7 @@
   {
    "title": "Volume 2 - Title",
    "file": "Volume_2_-_Title.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Volume_2_-_Title.png/revision/latest?cb=20220616133326",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Volume_2_-_Title.png/revision/latest?cb=20220616133326&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/22/Volume_2_-_Title.png/revision/latest/scale-to-width-down/320?cb=20220616133326",
    "width": 1230,
    "height": 1028,
@@ -2346,7 +2346,7 @@
   {
    "title": "Volume 3 - Title",
    "file": "Volume_3_-_Title.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/64/Volume_3_-_Title.png/revision/latest?cb=20220616133328",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/64/Volume_3_-_Title.png/revision/latest?cb=20220616133328&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/64/Volume_3_-_Title.png/revision/latest/scale-to-width-down/320?cb=20220616133328",
    "width": 1230,
    "height": 1028,
@@ -2366,7 +2366,7 @@
   {
    "title": "Volume 4 - Title",
    "file": "Volume_4_-_Title.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Volume_4_-_Title.png/revision/latest?cb=20220616133331",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Volume_4_-_Title.png/revision/latest?cb=20220616133331&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Volume_4_-_Title.png/revision/latest/scale-to-width-down/320?cb=20220616133331",
    "width": 1230,
    "height": 1028,
@@ -2386,7 +2386,7 @@
   {
    "title": "Volume F - Title",
    "file": "Volume_F_-_Title.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6c/Volume_F_-_Title.png/revision/latest?cb=20230308154104",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6c/Volume_F_-_Title.png/revision/latest?cb=20230308154104&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/6c/Volume_F_-_Title.png/revision/latest/scale-to-width-down/320?cb=20230308154104",
    "width": 1230,
    "height": 1028,
@@ -2419,7 +2419,7 @@
   {
    "title": "Event 03 - Illustration 1",
    "file": "Event_03_-_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/Event_03_-_Illustration_1.png/revision/latest?cb=20210711061354",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/Event_03_-_Illustration_1.png/revision/latest?cb=20210711061354&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/54/Event_03_-_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20210711061354",
    "width": 1524,
    "height": 1016,
@@ -2450,7 +2450,7 @@
   {
    "title": "Event 03 - Illustration 10",
    "file": "Event_03_-_Illustration_10.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8d/Event_03_-_Illustration_10.png/revision/latest?cb=20210711061408",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8d/Event_03_-_Illustration_10.png/revision/latest?cb=20210711061408&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/8d/Event_03_-_Illustration_10.png/revision/latest/scale-to-width-down/320?cb=20210711061408",
    "width": 1524,
    "height": 1016,
@@ -2484,7 +2484,7 @@
   {
    "title": "Event 03 - Illustration 2",
    "file": "Event_03_-_Illustration_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Event_03_-_Illustration_2.png/revision/latest?cb=20210711061356",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Event_03_-_Illustration_2.png/revision/latest?cb=20210711061356&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/23/Event_03_-_Illustration_2.png/revision/latest/scale-to-width-down/320?cb=20210711061356",
    "width": 1524,
    "height": 1016,
@@ -2516,7 +2516,7 @@
   {
    "title": "Event 03 - Illustration 3",
    "file": "Event_03_-_Illustration_3.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/78/Event_03_-_Illustration_3.png/revision/latest?cb=20210711061357",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/78/Event_03_-_Illustration_3.png/revision/latest?cb=20210711061357&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/78/Event_03_-_Illustration_3.png/revision/latest/scale-to-width-down/320?cb=20210711061357",
    "width": 1524,
    "height": 1016,
@@ -2545,7 +2545,7 @@
   {
    "title": "Event 03 - Illustration 4",
    "file": "Event_03_-_Illustration_4.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/Event_03_-_Illustration_4.png/revision/latest?cb=20210711061359",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/Event_03_-_Illustration_4.png/revision/latest?cb=20210711061359&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/Event_03_-_Illustration_4.png/revision/latest/scale-to-width-down/320?cb=20210711061359",
    "width": 1524,
    "height": 1016,
@@ -2573,7 +2573,7 @@
   {
    "title": "Event 03 - Illustration 5",
    "file": "Event_03_-_Illustration_5.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/Event_03_-_Illustration_5.png/revision/latest?cb=20210711061400",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/Event_03_-_Illustration_5.png/revision/latest?cb=20210711061400&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1b/Event_03_-_Illustration_5.png/revision/latest/scale-to-width-down/320?cb=20210711061400",
    "width": 1524,
    "height": 1016,
@@ -2606,7 +2606,7 @@
   {
    "title": "Event 03 - Illustration 7",
    "file": "Event_03_-_Illustration_7.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/84/Event_03_-_Illustration_7.png/revision/latest?cb=20210711061403",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/84/Event_03_-_Illustration_7.png/revision/latest?cb=20210711061403&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/84/Event_03_-_Illustration_7.png/revision/latest/scale-to-width-down/320?cb=20210711061403",
    "width": 734,
    "height": 1100,
@@ -2633,7 +2633,7 @@
   {
    "title": "Event 03 - Illustration 8",
    "file": "Event_03_-_Illustration_8.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Event_03_-_Illustration_8.png/revision/latest?cb=20210711061405",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Event_03_-_Illustration_8.png/revision/latest?cb=20210711061405&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Event_03_-_Illustration_8.png/revision/latest/scale-to-width-down/320?cb=20210711061405",
    "width": 734,
    "height": 1100,
@@ -2660,7 +2660,7 @@
   {
    "title": "Event 03 - Illustration 9",
    "file": "Event_03_-_Illustration_9.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/39/Event_03_-_Illustration_9.png/revision/latest?cb=20210711061406",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/39/Event_03_-_Illustration_9.png/revision/latest?cb=20210711061406&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/39/Event_03_-_Illustration_9.png/revision/latest/scale-to-width-down/320?cb=20210711061406",
    "width": 1524,
    "height": 1016,
@@ -2682,7 +2682,7 @@
   {
    "title": "Art is Now Cover",
    "file": "Art_is_Now_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Art_is_Now_Cover.png/revision/latest?cb=20261125082522",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Art_is_Now_Cover.png/revision/latest?cb=20261125082522&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/04/Art_is_Now_Cover.png/revision/latest/scale-to-width-down/320?cb=20261125082522",
    "width": 512,
    "height": 512,
@@ -2714,7 +2714,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 1",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/Blue_Archive_Kizuna_Dialogue_Vol_1.png/revision/latest?cb=20250301045937",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/Blue_Archive_Kizuna_Dialogue_Vol_1.png/revision/latest?cb=20250301045937&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/Blue_Archive_Kizuna_Dialogue_Vol_1.png/revision/latest/scale-to-width-down/320?cb=20250301045937",
    "width": 885,
    "height": 885,
@@ -2738,7 +2738,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 10",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_10.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9f/Blue_Archive_Kizuna_Dialogue_Vol_10.png/revision/latest?cb=20250421180931",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9f/Blue_Archive_Kizuna_Dialogue_Vol_10.png/revision/latest?cb=20250421180931&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9f/Blue_Archive_Kizuna_Dialogue_Vol_10.png/revision/latest/scale-to-width-down/320?cb=20250421180931",
    "width": 885,
    "height": 885,
@@ -2762,7 +2762,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 11",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_11.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2f/Blue_Archive_Kizuna_Dialogue_Vol_11.png/revision/latest?cb=20250421180934",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2f/Blue_Archive_Kizuna_Dialogue_Vol_11.png/revision/latest?cb=20250421180934&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2f/Blue_Archive_Kizuna_Dialogue_Vol_11.png/revision/latest/scale-to-width-down/320?cb=20250421180934",
    "width": 885,
    "height": 885,
@@ -2786,7 +2786,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 12",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_12.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Blue_Archive_Kizuna_Dialogue_Vol_12.png/revision/latest?cb=20250623165506",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Blue_Archive_Kizuna_Dialogue_Vol_12.png/revision/latest?cb=20250623165506&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Blue_Archive_Kizuna_Dialogue_Vol_12.png/revision/latest/scale-to-width-down/320?cb=20250623165506",
    "width": 885,
    "height": 885,
@@ -2810,7 +2810,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 13",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_13.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Blue_Archive_Kizuna_Dialogue_Vol_13.png/revision/latest?cb=20250623165519",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Blue_Archive_Kizuna_Dialogue_Vol_13.png/revision/latest?cb=20250623165519&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Blue_Archive_Kizuna_Dialogue_Vol_13.png/revision/latest/scale-to-width-down/320?cb=20250623165519",
    "width": 885,
    "height": 885,
@@ -2834,7 +2834,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 14",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_14.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/df/Blue_Archive_Kizuna_Dialogue_Vol_14.png/revision/latest?cb=20250720043715",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/df/Blue_Archive_Kizuna_Dialogue_Vol_14.png/revision/latest?cb=20250720043715&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/df/Blue_Archive_Kizuna_Dialogue_Vol_14.png/revision/latest/scale-to-width-down/320?cb=20250720043715",
    "width": 885,
    "height": 885,
@@ -2858,7 +2858,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 15",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_15.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/Blue_Archive_Kizuna_Dialogue_Vol_15.png/revision/latest?cb=20250720043736",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/Blue_Archive_Kizuna_Dialogue_Vol_15.png/revision/latest?cb=20250720043736&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/Blue_Archive_Kizuna_Dialogue_Vol_15.png/revision/latest/scale-to-width-down/320?cb=20250720043736",
    "width": 885,
    "height": 885,
@@ -2882,7 +2882,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 16",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_16.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Blue_Archive_Kizuna_Dialogue_Vol_16.png/revision/latest?cb=20251215044652",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Blue_Archive_Kizuna_Dialogue_Vol_16.png/revision/latest?cb=20251215044652&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/Blue_Archive_Kizuna_Dialogue_Vol_16.png/revision/latest/scale-to-width-down/320?cb=20251215044652",
    "width": 885,
    "height": 885,
@@ -2906,7 +2906,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 17",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_17.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Blue_Archive_Kizuna_Dialogue_Vol_17.png/revision/latest?cb=20251215045453",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Blue_Archive_Kizuna_Dialogue_Vol_17.png/revision/latest?cb=20251215045453&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Blue_Archive_Kizuna_Dialogue_Vol_17.png/revision/latest/scale-to-width-down/320?cb=20251215045453",
    "width": 885,
    "height": 885,
@@ -2930,7 +2930,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 18",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_18.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/Blue_Archive_Kizuna_Dialogue_Vol_18.png/revision/latest?cb=20251224091827",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/Blue_Archive_Kizuna_Dialogue_Vol_18.png/revision/latest?cb=20251224091827&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d1/Blue_Archive_Kizuna_Dialogue_Vol_18.png/revision/latest/scale-to-width-down/320?cb=20251224091827",
    "width": 885,
    "height": 885,
@@ -2954,7 +2954,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 19",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_19.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Blue_Archive_Kizuna_Dialogue_Vol_19.png/revision/latest?cb=20251224091840",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Blue_Archive_Kizuna_Dialogue_Vol_19.png/revision/latest?cb=20251224091840&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/70/Blue_Archive_Kizuna_Dialogue_Vol_19.png/revision/latest/scale-to-width-down/320?cb=20251224091840",
    "width": 885,
    "height": 885,
@@ -2978,7 +2978,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 2",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_2.png/revision/latest?cb=20250301045940",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_2.png/revision/latest?cb=20250301045940&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_2.png/revision/latest/scale-to-width-down/320?cb=20250301045940",
    "width": 885,
    "height": 885,
@@ -3002,7 +3002,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 20",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_20.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/60/Blue_Archive_Kizuna_Dialogue_Vol_20.png/revision/latest?cb=20260119083602",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/60/Blue_Archive_Kizuna_Dialogue_Vol_20.png/revision/latest?cb=20260119083602&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/60/Blue_Archive_Kizuna_Dialogue_Vol_20.png/revision/latest/scale-to-width-down/320?cb=20260119083602",
    "width": 885,
    "height": 885,
@@ -3026,7 +3026,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 21",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_21.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Blue_Archive_Kizuna_Dialogue_Vol_21.png/revision/latest?cb=20260119083614",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Blue_Archive_Kizuna_Dialogue_Vol_21.png/revision/latest?cb=20260119083614&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Blue_Archive_Kizuna_Dialogue_Vol_21.png/revision/latest/scale-to-width-down/320?cb=20260119083614",
    "width": 885,
    "height": 885,
@@ -3050,7 +3050,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 22",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_22.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fb/Blue_Archive_Kizuna_Dialogue_Vol_22.png/revision/latest?cb=20260424071039",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fb/Blue_Archive_Kizuna_Dialogue_Vol_22.png/revision/latest?cb=20260424071039&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/fb/Blue_Archive_Kizuna_Dialogue_Vol_22.png/revision/latest/scale-to-width-down/320?cb=20260424071039",
    "width": 885,
    "height": 885,
@@ -3074,7 +3074,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 23",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_23.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/Blue_Archive_Kizuna_Dialogue_Vol_23.png/revision/latest?cb=20260424071100",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/Blue_Archive_Kizuna_Dialogue_Vol_23.png/revision/latest?cb=20260424071100&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/Blue_Archive_Kizuna_Dialogue_Vol_23.png/revision/latest/scale-to-width-down/320?cb=20260424071100",
    "width": 885,
    "height": 885,
@@ -3098,7 +3098,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 28",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_28.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/69/Blue_Archive_Kizuna_Dialogue_Vol_28.png/revision/latest?cb=20261122070230",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/69/Blue_Archive_Kizuna_Dialogue_Vol_28.png/revision/latest?cb=20261122070230&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/69/Blue_Archive_Kizuna_Dialogue_Vol_28.png/revision/latest/scale-to-width-down/320?cb=20261122070230",
    "width": 885,
    "height": 885,
@@ -3122,7 +3122,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 29",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_29.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Blue_Archive_Kizuna_Dialogue_Vol_29.png/revision/latest?cb=20261122070249",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Blue_Archive_Kizuna_Dialogue_Vol_29.png/revision/latest?cb=20261122070249&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Blue_Archive_Kizuna_Dialogue_Vol_29.png/revision/latest/scale-to-width-down/320?cb=20261122070249",
    "width": 885,
    "height": 885,
@@ -3146,7 +3146,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 3",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_3.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Blue_Archive_Kizuna_Dialogue_Vol_3.png/revision/latest?cb=20250301045943",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Blue_Archive_Kizuna_Dialogue_Vol_3.png/revision/latest?cb=20250301045943&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Blue_Archive_Kizuna_Dialogue_Vol_3.png/revision/latest/scale-to-width-down/320?cb=20250301045943",
    "width": 885,
    "height": 885,
@@ -3170,7 +3170,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 30",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_30.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/Blue_Archive_Kizuna_Dialogue_Vol_30.png/revision/latest?cb=20261220062311",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/Blue_Archive_Kizuna_Dialogue_Vol_30.png/revision/latest?cb=20261220062311&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/Blue_Archive_Kizuna_Dialogue_Vol_30.png/revision/latest/scale-to-width-down/320?cb=20261220062311",
    "width": 885,
    "height": 885,
@@ -3194,7 +3194,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 31",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_31.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_31.png/revision/latest?cb=20261220062329",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_31.png/revision/latest?cb=20261220062329&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bb/Blue_Archive_Kizuna_Dialogue_Vol_31.png/revision/latest/scale-to-width-down/320?cb=20261220062329",
    "width": 885,
    "height": 885,
@@ -3218,7 +3218,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 4",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_4.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a6/Blue_Archive_Kizuna_Dialogue_Vol_4.png/revision/latest?cb=20250301045945",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a6/Blue_Archive_Kizuna_Dialogue_Vol_4.png/revision/latest?cb=20250301045945&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a6/Blue_Archive_Kizuna_Dialogue_Vol_4.png/revision/latest/scale-to-width-down/320?cb=20250301045945",
    "width": 885,
    "height": 885,
@@ -3242,7 +3242,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 5",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_5.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/Blue_Archive_Kizuna_Dialogue_Vol_5.png/revision/latest?cb=20241020184340",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/Blue_Archive_Kizuna_Dialogue_Vol_5.png/revision/latest?cb=20241020184340&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/61/Blue_Archive_Kizuna_Dialogue_Vol_5.png/revision/latest/scale-to-width-down/320?cb=20241020184340",
    "width": 885,
    "height": 885,
@@ -3266,7 +3266,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 6",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_6.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Kizuna_Dialogue_Vol_6.png/revision/latest?cb=20241020184313",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Kizuna_Dialogue_Vol_6.png/revision/latest?cb=20241020184313&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Kizuna_Dialogue_Vol_6.png/revision/latest/scale-to-width-down/320?cb=20241020184313",
    "width": 885,
    "height": 885,
@@ -3290,7 +3290,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 7",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_7.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6b/Blue_Archive_Kizuna_Dialogue_Vol_7.png/revision/latest?cb=20250222023825",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6b/Blue_Archive_Kizuna_Dialogue_Vol_7.png/revision/latest?cb=20250222023825&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/6b/Blue_Archive_Kizuna_Dialogue_Vol_7.png/revision/latest/scale-to-width-down/320?cb=20250222023825",
    "width": 885,
    "height": 885,
@@ -3314,7 +3314,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 8",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_8.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/Blue_Archive_Kizuna_Dialogue_Vol_8.png/revision/latest?cb=20250222023756",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/Blue_Archive_Kizuna_Dialogue_Vol_8.png/revision/latest?cb=20250222023756&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/Blue_Archive_Kizuna_Dialogue_Vol_8.png/revision/latest/scale-to-width-down/320?cb=20250222023756",
    "width": 885,
    "height": 885,
@@ -3338,7 +3338,7 @@
   {
    "title": "Blue Archive Kizuna Dialogue Vol 9",
    "file": "Blue_Archive_Kizuna_Dialogue_Vol_9.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Blue_Archive_Kizuna_Dialogue_Vol_9.png/revision/latest?cb=20250221145803",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Blue_Archive_Kizuna_Dialogue_Vol_9.png/revision/latest?cb=20250221145803&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/Blue_Archive_Kizuna_Dialogue_Vol_9.png/revision/latest/scale-to-width-down/320?cb=20250221145803",
    "width": 885,
    "height": 885,
@@ -3362,7 +3362,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 11",
    "file": "Blue_Archive_Youth_Ensemble_Vol_11.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Blue_Archive_Youth_Ensemble_Vol_11.png/revision/latest?cb=20250421180940",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Blue_Archive_Youth_Ensemble_Vol_11.png/revision/latest?cb=20250421180940&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1a/Blue_Archive_Youth_Ensemble_Vol_11.png/revision/latest/scale-to-width-down/320?cb=20250421180940",
    "width": 885,
    "height": 885,
@@ -3390,7 +3390,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 12",
    "file": "Blue_Archive_Youth_Ensemble_Vol_12.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_12.png/revision/latest?cb=20250623165450",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_12.png/revision/latest?cb=20250623165450&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_12.png/revision/latest/scale-to-width-down/320?cb=20250623165450",
    "width": 885,
    "height": 885,
@@ -3418,7 +3418,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 13",
    "file": "Blue_Archive_Youth_Ensemble_Vol_13.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Blue_Archive_Youth_Ensemble_Vol_13.png/revision/latest?cb=20250720043655",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Blue_Archive_Youth_Ensemble_Vol_13.png/revision/latest?cb=20250720043655&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Blue_Archive_Youth_Ensemble_Vol_13.png/revision/latest/scale-to-width-down/320?cb=20250720043655",
    "width": 885,
    "height": 885,
@@ -3444,7 +3444,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 14",
    "file": "Blue_Archive_Youth_Ensemble_Vol_14.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Youth_Ensemble_Vol_14.png/revision/latest?cb=20251215043525",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Youth_Ensemble_Vol_14.png/revision/latest?cb=20251215043525&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a9/Blue_Archive_Youth_Ensemble_Vol_14.png/revision/latest/scale-to-width-down/320?cb=20251215043525",
    "width": 885,
    "height": 885,
@@ -3472,7 +3472,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 15",
    "file": "Blue_Archive_Youth_Ensemble_Vol_15.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Blue_Archive_Youth_Ensemble_Vol_15.png/revision/latest?cb=20251224091813",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Blue_Archive_Youth_Ensemble_Vol_15.png/revision/latest?cb=20251224091813&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Blue_Archive_Youth_Ensemble_Vol_15.png/revision/latest/scale-to-width-down/320?cb=20251224091813",
    "width": 885,
    "height": 885,
@@ -3502,7 +3502,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 16",
    "file": "Blue_Archive_Youth_Ensemble_Vol_16.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Archive_Youth_Ensemble_Vol_16.png/revision/latest?cb=20260118060329",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Archive_Youth_Ensemble_Vol_16.png/revision/latest?cb=20260118060329&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Archive_Youth_Ensemble_Vol_16.png/revision/latest/scale-to-width-down/320?cb=20260118060329",
    "width": 885,
    "height": 885,
@@ -3530,7 +3530,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 17",
    "file": "Blue_Archive_Youth_Ensemble_Vol_17.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/Blue_Archive_Youth_Ensemble_Vol_17.png/revision/latest?cb=20260424071128",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/Blue_Archive_Youth_Ensemble_Vol_17.png/revision/latest?cb=20260424071128&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/Blue_Archive_Youth_Ensemble_Vol_17.png/revision/latest/scale-to-width-down/320?cb=20260424071128",
    "width": 885,
    "height": 885,
@@ -3556,7 +3556,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 20",
    "file": "Blue_Archive_Youth_Ensemble_Vol_20.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/55/Blue_Archive_Youth_Ensemble_Vol_20.png/revision/latest?cb=20261122070333",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/55/Blue_Archive_Youth_Ensemble_Vol_20.png/revision/latest?cb=20261122070333&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/55/Blue_Archive_Youth_Ensemble_Vol_20.png/revision/latest/scale-to-width-down/320?cb=20261122070333",
    "width": 885,
    "height": 884,
@@ -3586,7 +3586,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 21",
    "file": "Blue_Archive_Youth_Ensemble_Vol_21.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Blue_Archive_Youth_Ensemble_Vol_21.png/revision/latest?cb=20261220061053",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Blue_Archive_Youth_Ensemble_Vol_21.png/revision/latest?cb=20261220061053&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Blue_Archive_Youth_Ensemble_Vol_21.png/revision/latest/scale-to-width-down/320?cb=20261220061053",
    "width": 885,
    "height": 885,
@@ -3616,7 +3616,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 5",
    "file": "Blue_Archive_Youth_Ensemble_Vol_5.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/de/Blue_Archive_Youth_Ensemble_Vol_5.png/revision/latest?cb=20240421124750",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/de/Blue_Archive_Youth_Ensemble_Vol_5.png/revision/latest?cb=20240421124750&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/de/Blue_Archive_Youth_Ensemble_Vol_5.png/revision/latest/scale-to-width-down/320?cb=20240421124750",
    "width": 1500,
    "height": 1500,
@@ -3646,7 +3646,7 @@
   {
    "title": "Blue Archive Youth Ensemble Vol 6",
    "file": "Blue_Archive_Youth_Ensemble_Vol_6.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_6.png/revision/latest?cb=20241031143711",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_6.png/revision/latest?cb=20241031143711&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Blue_Archive_Youth_Ensemble_Vol_6.png/revision/latest/scale-to-width-down/320?cb=20241031143711",
    "width": 885,
    "height": 885,
@@ -3676,7 +3676,7 @@
   {
    "title": "Blue Archive, The Animation Cover",
    "file": "Blue_Archive,_The_Animation_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/Blue_Archive%2C_The_Animation_Cover.png/revision/latest?cb=20250309165146",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/Blue_Archive%2C_The_Animation_Cover.png/revision/latest?cb=20250309165146&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/Blue_Archive%2C_The_Animation_Cover.png/revision/latest/scale-to-width-down/320?cb=20250309165146",
    "width": 1600,
    "height": 1600,
@@ -3708,7 +3708,7 @@
   {
    "title": "Blue Canvas",
    "file": "Blue_Canvas.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Canvas.png/revision/latest?cb=20250311170625",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Canvas.png/revision/latest?cb=20250311170625&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b1/Blue_Canvas.png/revision/latest/scale-to-width-down/320?cb=20250311170625",
    "width": 1417,
    "height": 1417,
@@ -3740,7 +3740,7 @@
   {
    "title": "Do you wanna kiss angel",
    "file": "Do_you_wanna_kiss_angel.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/Do_you_wanna_kiss_angel.png/revision/latest?cb=20260822101133",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/Do_you_wanna_kiss_angel.png/revision/latest?cb=20260822101133&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/Do_you_wanna_kiss_angel.png/revision/latest/scale-to-width-down/320?cb=20260822101133",
    "width": 3000,
    "height": 3000,
@@ -3764,7 +3764,7 @@
   {
    "title": "Flower, Wind, and You",
    "file": "Flower,_Wind,_and_You.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5e/Flower%2C_Wind%2C_and_You.png/revision/latest?cb=20250510081018",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5e/Flower%2C_Wind%2C_and_You.png/revision/latest?cb=20250510081018&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5e/Flower%2C_Wind%2C_and_You.png/revision/latest/scale-to-width-down/320?cb=20250510081018",
    "width": 512,
    "height": 512,
@@ -3804,7 +3804,7 @@
   {
    "title": "Following Petals Cover",
    "file": "Following_Petals_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Following_Petals_Cover.png/revision/latest?cb=20261126034304",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Following_Petals_Cover.png/revision/latest?cb=20261126034304&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Following_Petals_Cover.png/revision/latest/scale-to-width-down/320?cb=20261126034304",
    "width": 512,
    "height": 512,
@@ -3828,7 +3828,7 @@
   {
    "title": "Heartwarming Happy Liefe",
    "file": "Heartwarming_Happy_Liefe.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Heartwarming_Happy_Liefe.png/revision/latest?cb=20260402083701",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Heartwarming_Happy_Liefe.png/revision/latest?cb=20260402083701&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/Heartwarming_Happy_Liefe.png/revision/latest/scale-to-width-down/320?cb=20260402083701",
    "width": 885,
    "height": 885,
@@ -3850,7 +3850,7 @@
   {
    "title": "Irodori Canvas",
    "file": "Irodori_Canvas.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Irodori_Canvas.png/revision/latest?cb=20260314031812",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Irodori_Canvas.png/revision/latest?cb=20260314031812&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cf/Irodori_Canvas.png/revision/latest/scale-to-width-down/320?cb=20260314031812",
    "width": 512,
    "height": 512,
@@ -3880,7 +3880,7 @@
   {
    "title": "It Will Be Alright",
    "file": "It_Will_Be_Alright.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d0/It_Will_Be_Alright.png/revision/latest?cb=20250510161456",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d0/It_Will_Be_Alright.png/revision/latest?cb=20250510161456&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d0/It_Will_Be_Alright.png/revision/latest/scale-to-width-down/320?cb=20250510161456",
    "width": 512,
    "height": 512,
@@ -3904,7 +3904,7 @@
   {
    "title": "KAGEROU Cover",
    "file": "KAGEROU_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1e/KAGEROU_Cover.png/revision/latest?cb=20261122070408",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1e/KAGEROU_Cover.png/revision/latest?cb=20261122070408&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1e/KAGEROU_Cover.png/revision/latest/scale-to-width-down/320?cb=20261122070408",
    "width": 885,
    "height": 885,
@@ -3925,7 +3925,7 @@
   {
    "title": "Kokoro Gradation",
    "file": "Kokoro_Gradation.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/Kokoro_Gradation.png/revision/latest?cb=20251215033532",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/Kokoro_Gradation.png/revision/latest?cb=20251215033532&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7c/Kokoro_Gradation.png/revision/latest/scale-to-width-down/320?cb=20251215033532",
    "width": 512,
    "height": 512,
@@ -3955,7 +3955,7 @@
   {
    "title": "LA LA RUN!",
    "file": "LA_LA_RUN!.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/LA_LA_RUN%21.png/revision/latest?cb=20250310035917",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/LA_LA_RUN%21.png/revision/latest?cb=20250310035917&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/23/LA_LA_RUN%21.png/revision/latest/scale-to-width-down/320?cb=20250310035917",
    "width": 700,
    "height": 700,
@@ -3983,7 +3983,7 @@
   {
    "title": "Let's Go With...",
    "file": "Let's_Go_With....png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/Let%27s_Go_With....png/revision/latest?cb=20251224090011",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/Let%27s_Go_With....png/revision/latest?cb=20251224090011&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/28/Let%27s_Go_With....png/revision/latest/scale-to-width-down/320?cb=20251224090011",
    "width": 885,
    "height": 885,
@@ -4017,7 +4017,7 @@
   {
    "title": "Love Parade",
    "file": "Love_Parade.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/37/Love_Parade.png/revision/latest?cb=20251212061720",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/37/Love_Parade.png/revision/latest?cb=20251212061720&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/37/Love_Parade.png/revision/latest/scale-to-width-down/320?cb=20251212061720",
    "width": 512,
    "height": 512,
@@ -4049,7 +4049,7 @@
   {
    "title": "Mint Choco Days",
    "file": "Mint_Choco_Days.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/Mint_Choco_Days.png/revision/latest?cb=20250510081033",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/Mint_Choco_Days.png/revision/latest?cb=20250510081033&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/Mint_Choco_Days.png/revision/latest/scale-to-width-down/320?cb=20250510081033",
    "width": 512,
    "height": 512,
@@ -4073,7 +4073,7 @@
   {
    "title": "PAINT IT NOW Cover",
    "file": "PAINT_IT_NOW_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ef/PAINT_IT_NOW_Cover.png/revision/latest?cb=20241020170700",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ef/PAINT_IT_NOW_Cover.png/revision/latest?cb=20241020170700&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/ef/PAINT_IT_NOW_Cover.png/revision/latest/scale-to-width-down/320?cb=20241020170700",
    "width": 885,
    "height": 885,
@@ -4097,7 +4097,7 @@
   {
    "title": "Protocol SUPERNOVA Cover",
    "file": "Protocol_SUPERNOVA_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/Protocol_SUPERNOVA_Cover.png/revision/latest?cb=20261126024626",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/Protocol_SUPERNOVA_Cover.png/revision/latest?cb=20261126024626&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9e/Protocol_SUPERNOVA_Cover.png/revision/latest/scale-to-width-down/320?cb=20261126024626",
    "width": 512,
    "height": 512,
@@ -4123,7 +4123,7 @@
   {
    "title": "Remember Again Cover",
    "file": "Remember_Again_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f9/Remember_Again_Cover.png/revision/latest?cb=20261122070426",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f9/Remember_Again_Cover.png/revision/latest?cb=20261122070426&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f9/Remember_Again_Cover.png/revision/latest/scale-to-width-down/320?cb=20261122070426",
    "width": 885,
    "height": 885,
@@ -4147,7 +4147,7 @@
   {
    "title": "Romantic Seaside 1",
    "file": "Romantic_Seaside_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/Romantic_Seaside_1.png/revision/latest?cb=20260311080923",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/Romantic_Seaside_1.png/revision/latest?cb=20260311080923&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f4/Romantic_Seaside_1.png/revision/latest/scale-to-width-down/320?cb=20260311080923",
    "width": 885,
    "height": 885,
@@ -4175,7 +4175,7 @@
   {
    "title": "Romantic Seaside 2",
    "file": "Romantic_Seaside_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Romantic_Seaside_2.png/revision/latest?cb=20260311080925",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Romantic_Seaside_2.png/revision/latest?cb=20260311080925&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Romantic_Seaside_2.png/revision/latest/scale-to-width-down/320?cb=20260311080925",
    "width": 1080,
    "height": 1080,
@@ -4203,7 +4203,7 @@
   {
    "title": "Someday Certainly",
    "file": "Someday_Certainly.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/Someday_Certainly.png/revision/latest?cb=20251224091905",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/Someday_Certainly.png/revision/latest?cb=20251224091905&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/Someday_Certainly.png/revision/latest/scale-to-width-down/320?cb=20251224091905",
    "width": 885,
    "height": 885,
@@ -4233,7 +4233,7 @@
   {
    "title": "Sparkle Express",
    "file": "Sparkle_Express.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/Sparkle_Express.png/revision/latest?cb=20251215024222",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/Sparkle_Express.png/revision/latest?cb=20251215024222&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/Sparkle_Express.png/revision/latest/scale-to-width-down/320?cb=20251215024222",
    "width": 512,
    "height": 512,
@@ -4261,7 +4261,7 @@
   {
    "title": "Starlight Connect Cover",
    "file": "Starlight_Connect_Cover.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/65/Starlight_Connect_Cover.png/revision/latest?cb=20261125085928",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/65/Starlight_Connect_Cover.png/revision/latest?cb=20261125085928&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/65/Starlight_Connect_Cover.png/revision/latest/scale-to-width-down/320?cb=20261125085928",
    "width": 512,
    "height": 512,
@@ -4287,7 +4287,7 @@
   {
    "title": "Thank You And Keep Up The Good Work Cover 1",
    "file": "Thank_You_And_Keep_Up_The_Good_Work_Cover_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Thank_You_And_Keep_Up_The_Good_Work_Cover_1.png/revision/latest?cb=20250308020205",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Thank_You_And_Keep_Up_The_Good_Work_Cover_1.png/revision/latest?cb=20250308020205&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Thank_You_And_Keep_Up_The_Good_Work_Cover_1.png/revision/latest/scale-to-width-down/320?cb=20250308020205",
    "width": 885,
    "height": 885,
@@ -4330,7 +4330,7 @@
   {
    "title": "The Promise of Sunset Cover KR",
    "file": "The_Promise_of_Sunset_Cover_KR.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/The_Promise_of_Sunset_Cover_KR.png/revision/latest?cb=20261125083253",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/The_Promise_of_Sunset_Cover_KR.png/revision/latest?cb=20261125083253&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/The_Promise_of_Sunset_Cover_KR.png/revision/latest/scale-to-width-down/320?cb=20261125083253",
    "width": 512,
    "height": 512,
@@ -4355,7 +4355,7 @@
   {
    "title": "Tomodachi OneStep",
    "file": "Tomodachi_OneStep.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Tomodachi_OneStep.png/revision/latest?cb=20250312162518",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Tomodachi_OneStep.png/revision/latest?cb=20250312162518&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Tomodachi_OneStep.png/revision/latest/scale-to-width-down/320?cb=20250312162518",
    "width": 1280,
    "height": 1280,
@@ -4383,7 +4383,7 @@
   {
    "title": "Twinkle☆Magic",
    "file": "Twinkle☆Magic.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/07/Twinkle%E2%98%86Magic.png/revision/latest?cb=20250510081049",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/07/Twinkle%E2%98%86Magic.png/revision/latest?cb=20250510081049&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/07/Twinkle%E2%98%86Magic.png/revision/latest/scale-to-width-down/320?cb=20250510081049",
    "width": 512,
    "height": 512,
@@ -4407,7 +4407,7 @@
   {
    "title": "Warmth",
    "file": "Warmth.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Warmth.png/revision/latest?cb=20260109075015",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Warmth.png/revision/latest?cb=20260109075015&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/12/Warmth.png/revision/latest/scale-to-width-down/320?cb=20260109075015",
    "width": 1080,
    "height": 1080,
@@ -4431,7 +4431,7 @@
   {
    "title": "Wonder • Funny • Harmony",
    "file": "Wonder_•_Funny_•_Harmony.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e2/Wonder_%E2%80%A2_Funny_%E2%80%A2_Harmony.png/revision/latest?cb=20250310181134",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e2/Wonder_%E2%80%A2_Funny_%E2%80%A2_Harmony.png/revision/latest?cb=20250310181134&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e2/Wonder_%E2%80%A2_Funny_%E2%80%A2_Harmony.png/revision/latest/scale-to-width-down/320?cb=20250310181134",
    "width": 885,
    "height": 885,
@@ -4477,7 +4477,7 @@
   {
    "title": "PV 5 Illustration 1",
    "file": "PV_5_Illustration_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_1.png/revision/latest?cb=20240314140517",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_1.png/revision/latest?cb=20240314140517&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_1.png/revision/latest/scale-to-width-down/320?cb=20240314140517",
    "width": 3840,
    "height": 2160,
@@ -4498,7 +4498,7 @@
   {
    "title": "PV 5 Illustration 10",
    "file": "PV_5_Illustration_10.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/83/PV_5_Illustration_10.png/revision/latest?cb=20240314140614",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/83/PV_5_Illustration_10.png/revision/latest?cb=20240314140614&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/83/PV_5_Illustration_10.png/revision/latest/scale-to-width-down/320?cb=20240314140614",
    "width": 3840,
    "height": 2160,
@@ -4519,7 +4519,7 @@
   {
    "title": "PV 5 Illustration 11",
    "file": "PV_5_Illustration_11.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c4/PV_5_Illustration_11.png/revision/latest?cb=20240314140621",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c4/PV_5_Illustration_11.png/revision/latest?cb=20240314140621&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c4/PV_5_Illustration_11.png/revision/latest/scale-to-width-down/320?cb=20240314140621",
    "width": 3840,
    "height": 2160,
@@ -4540,7 +4540,7 @@
   {
    "title": "PV 5 Illustration 12",
    "file": "PV_5_Illustration_12.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_12.png/revision/latest?cb=20240314140627",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_12.png/revision/latest?cb=20240314140627&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_12.png/revision/latest/scale-to-width-down/320?cb=20240314140627",
    "width": 3840,
    "height": 2160,
@@ -4561,7 +4561,7 @@
   {
    "title": "PV 5 Illustration 13",
    "file": "PV_5_Illustration_13.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/PV_5_Illustration_13.png/revision/latest?cb=20240314140631",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/36/PV_5_Illustration_13.png/revision/latest?cb=20240314140631&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/36/PV_5_Illustration_13.png/revision/latest/scale-to-width-down/320?cb=20240314140631",
    "width": 3840,
    "height": 2160,
@@ -4582,7 +4582,7 @@
   {
    "title": "PV 5 Illustration 14",
    "file": "PV_5_Illustration_14.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_14.png/revision/latest?cb=20240314140637",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_14.png/revision/latest?cb=20240314140637&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/PV_5_Illustration_14.png/revision/latest/scale-to-width-down/320?cb=20240314140637",
    "width": 3840,
    "height": 2160,
@@ -4603,7 +4603,7 @@
   {
    "title": "PV 5 Illustration 15",
    "file": "PV_5_Illustration_15.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/90/PV_5_Illustration_15.png/revision/latest?cb=20240314140646",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/90/PV_5_Illustration_15.png/revision/latest?cb=20240314140646&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/90/PV_5_Illustration_15.png/revision/latest/scale-to-width-down/320?cb=20240314140646",
    "width": 3840,
    "height": 2160,
@@ -4624,7 +4624,7 @@
   {
    "title": "PV 5 Illustration 16",
    "file": "PV_5_Illustration_16.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_16.png/revision/latest?cb=20240314140651",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_16.png/revision/latest?cb=20240314140651&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_16.png/revision/latest/scale-to-width-down/320?cb=20240314140651",
    "width": 3840,
    "height": 2160,
@@ -4645,7 +4645,7 @@
   {
    "title": "PV 5 Illustration 17",
    "file": "PV_5_Illustration_17.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_17.png/revision/latest?cb=20240314140656",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_17.png/revision/latest?cb=20240314140656&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_17.png/revision/latest/scale-to-width-down/320?cb=20240314140656",
    "width": 3840,
    "height": 2160,
@@ -4666,7 +4666,7 @@
   {
    "title": "PV 5 Illustration 18",
    "file": "PV_5_Illustration_18.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/PV_5_Illustration_18.png/revision/latest?cb=20240314140659",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/20/PV_5_Illustration_18.png/revision/latest?cb=20240314140659&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/20/PV_5_Illustration_18.png/revision/latest/scale-to-width-down/320?cb=20240314140659",
    "width": 3840,
    "height": 2160,
@@ -4687,7 +4687,7 @@
   {
    "title": "PV 5 Illustration 19",
    "file": "PV_5_Illustration_19.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/PV_5_Illustration_19.png/revision/latest?cb=20240314140705",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/PV_5_Illustration_19.png/revision/latest?cb=20240314140705&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c5/PV_5_Illustration_19.png/revision/latest/scale-to-width-down/320?cb=20240314140705",
    "width": 2560,
    "height": 1440,
@@ -4708,7 +4708,7 @@
   {
    "title": "PV 5 Illustration 2",
    "file": "PV_5_Illustration_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/PV_5_Illustration_2.png/revision/latest?cb=20240314140525",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/PV_5_Illustration_2.png/revision/latest?cb=20240314140525&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/dc/PV_5_Illustration_2.png/revision/latest/scale-to-width-down/320?cb=20240314140525",
    "width": 3840,
    "height": 2160,
@@ -4729,7 +4729,7 @@
   {
    "title": "PV 5 Illustration 20",
    "file": "PV_5_Illustration_20.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_20.png/revision/latest?cb=20240314140712",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_20.png/revision/latest?cb=20240314140712&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_20.png/revision/latest/scale-to-width-down/320?cb=20240314140712",
    "width": 3840,
    "height": 2160,
@@ -4750,7 +4750,7 @@
   {
    "title": "PV 5 Illustration 21",
    "file": "PV_5_Illustration_21.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/PV_5_Illustration_21.png/revision/latest?cb=20240314140718",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/PV_5_Illustration_21.png/revision/latest?cb=20240314140718&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/6a/PV_5_Illustration_21.png/revision/latest/scale-to-width-down/320?cb=20240314140718",
    "width": 3840,
    "height": 2160,
@@ -4771,7 +4771,7 @@
   {
    "title": "PV 5 Illustration 22",
    "file": "PV_5_Illustration_22.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_22.png/revision/latest?cb=20240314140724",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_22.png/revision/latest?cb=20240314140724&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_22.png/revision/latest/scale-to-width-down/320?cb=20240314140724",
    "width": 3840,
    "height": 2160,
@@ -4792,7 +4792,7 @@
   {
    "title": "PV 5 Illustration 23",
    "file": "PV_5_Illustration_23.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/PV_5_Illustration_23.png/revision/latest?cb=20240314140730",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/PV_5_Illustration_23.png/revision/latest?cb=20240314140730&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/PV_5_Illustration_23.png/revision/latest/scale-to-width-down/320?cb=20240314140730",
    "width": 3840,
    "height": 2160,
@@ -4813,7 +4813,7 @@
   {
    "title": "PV 5 Illustration 24",
    "file": "PV_5_Illustration_24.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/PV_5_Illustration_24.png/revision/latest?cb=20240314140734",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/PV_5_Illustration_24.png/revision/latest?cb=20240314140734&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7f/PV_5_Illustration_24.png/revision/latest/scale-to-width-down/320?cb=20240314140734",
    "width": 3840,
    "height": 2160,
@@ -4834,7 +4834,7 @@
   {
    "title": "PV 5 Illustration 25",
    "file": "PV_5_Illustration_25.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e9/PV_5_Illustration_25.png/revision/latest?cb=20240314140738",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e9/PV_5_Illustration_25.png/revision/latest?cb=20240314140738&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e9/PV_5_Illustration_25.png/revision/latest/scale-to-width-down/320?cb=20240314140738",
    "width": 3840,
    "height": 2160,
@@ -4855,7 +4855,7 @@
   {
    "title": "PV 5 Illustration 26",
    "file": "PV_5_Illustration_26.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/PV_5_Illustration_26.png/revision/latest?cb=20240314140742",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/22/PV_5_Illustration_26.png/revision/latest?cb=20240314140742&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/22/PV_5_Illustration_26.png/revision/latest/scale-to-width-down/320?cb=20240314140742",
    "width": 3840,
    "height": 2160,
@@ -4876,7 +4876,7 @@
   {
    "title": "PV 5 Illustration 27",
    "file": "PV_5_Illustration_27.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_27.png/revision/latest?cb=20240314140746",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_27.png/revision/latest?cb=20240314140746&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/00/PV_5_Illustration_27.png/revision/latest/scale-to-width-down/320?cb=20240314140746",
    "width": 3840,
    "height": 2160,
@@ -4897,7 +4897,7 @@
   {
    "title": "PV 5 Illustration 28",
    "file": "PV_5_Illustration_28.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/63/PV_5_Illustration_28.png/revision/latest?cb=20240314140751",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/63/PV_5_Illustration_28.png/revision/latest?cb=20240314140751&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/63/PV_5_Illustration_28.png/revision/latest/scale-to-width-down/320?cb=20240314140751",
    "width": 3840,
    "height": 2160,
@@ -4918,7 +4918,7 @@
   {
    "title": "PV 5 Illustration 29",
    "file": "PV_5_Illustration_29.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/32/PV_5_Illustration_29.png/revision/latest?cb=20240314140756",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/32/PV_5_Illustration_29.png/revision/latest?cb=20240314140756&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/32/PV_5_Illustration_29.png/revision/latest/scale-to-width-down/320?cb=20240314140756",
    "width": 3840,
    "height": 2160,
@@ -4939,7 +4939,7 @@
   {
    "title": "PV 5 Illustration 3",
    "file": "PV_5_Illustration_3.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ca/PV_5_Illustration_3.png/revision/latest?cb=20240314140530",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ca/PV_5_Illustration_3.png/revision/latest?cb=20240314140530&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/ca/PV_5_Illustration_3.png/revision/latest/scale-to-width-down/320?cb=20240314140530",
    "width": 3840,
    "height": 2160,
@@ -4960,7 +4960,7 @@
   {
    "title": "PV 5 Illustration 30",
    "file": "PV_5_Illustration_30.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_30.png/revision/latest?cb=20240314140802",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_30.png/revision/latest?cb=20240314140802&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_30.png/revision/latest/scale-to-width-down/320?cb=20240314140802",
    "width": 3840,
    "height": 2160,
@@ -4981,7 +4981,7 @@
   {
    "title": "PV 5 Illustration 31",
    "file": "PV_5_Illustration_31.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ed/PV_5_Illustration_31.png/revision/latest?cb=20240314140807",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ed/PV_5_Illustration_31.png/revision/latest?cb=20240314140807&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/ed/PV_5_Illustration_31.png/revision/latest/scale-to-width-down/320?cb=20240314140807",
    "width": 3840,
    "height": 2160,
@@ -5002,7 +5002,7 @@
   {
    "title": "PV 5 Illustration 32",
    "file": "PV_5_Illustration_32.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f8/PV_5_Illustration_32.png/revision/latest?cb=20240314140812",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f8/PV_5_Illustration_32.png/revision/latest?cb=20240314140812&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f8/PV_5_Illustration_32.png/revision/latest/scale-to-width-down/320?cb=20240314140812",
    "width": 3840,
    "height": 2160,
@@ -5023,7 +5023,7 @@
   {
    "title": "PV 5 Illustration 33",
    "file": "PV_5_Illustration_33.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/eb/PV_5_Illustration_33.png/revision/latest?cb=20240314140818",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/eb/PV_5_Illustration_33.png/revision/latest?cb=20240314140818&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/eb/PV_5_Illustration_33.png/revision/latest/scale-to-width-down/320?cb=20240314140818",
    "width": 3840,
    "height": 2160,
@@ -5044,7 +5044,7 @@
   {
    "title": "PV 5 Illustration 34",
    "file": "PV_5_Illustration_34.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PV_5_Illustration_34.png/revision/latest?cb=20240314140822",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PV_5_Illustration_34.png/revision/latest?cb=20240314140822&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PV_5_Illustration_34.png/revision/latest/scale-to-width-down/320?cb=20240314140822",
    "width": 3840,
    "height": 2160,
@@ -5074,7 +5074,7 @@
   {
    "title": "PV 5 Illustration 35",
    "file": "PV_5_Illustration_35.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_35.png/revision/latest?cb=20240314140829",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_35.png/revision/latest?cb=20240314140829&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_35.png/revision/latest/scale-to-width-down/320?cb=20240314140829",
    "width": 3840,
    "height": 2160,
@@ -5095,7 +5095,7 @@
   {
    "title": "PV 5 Illustration 36",
    "file": "PV_5_Illustration_36.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c8/PV_5_Illustration_36.png/revision/latest?cb=20240314140836",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c8/PV_5_Illustration_36.png/revision/latest?cb=20240314140836&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c8/PV_5_Illustration_36.png/revision/latest/scale-to-width-down/320?cb=20240314140836",
    "width": 3840,
    "height": 2160,
@@ -5116,7 +5116,7 @@
   {
    "title": "PV 5 Illustration 37",
    "file": "PV_5_Illustration_37.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_37.png/revision/latest?cb=20240314140843",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_37.png/revision/latest?cb=20240314140843&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3e/PV_5_Illustration_37.png/revision/latest/scale-to-width-down/320?cb=20240314140843",
    "width": 3840,
    "height": 2160,
@@ -5140,7 +5140,7 @@
   {
    "title": "PV 5 Illustration 38",
    "file": "PV_5_Illustration_38.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/33/PV_5_Illustration_38.png/revision/latest?cb=20240314140850",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/33/PV_5_Illustration_38.png/revision/latest?cb=20240314140850&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/33/PV_5_Illustration_38.png/revision/latest/scale-to-width-down/320?cb=20240314140850",
    "width": 3840,
    "height": 2160,
@@ -5161,7 +5161,7 @@
   {
    "title": "PV 5 Illustration 39",
    "file": "PV_5_Illustration_39.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/PV_5_Illustration_39.png/revision/latest?cb=20240314140856",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/PV_5_Illustration_39.png/revision/latest?cb=20240314140856&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/ce/PV_5_Illustration_39.png/revision/latest/scale-to-width-down/320?cb=20240314140856",
    "width": 3840,
    "height": 2160,
@@ -5187,7 +5187,7 @@
   {
    "title": "PV 5 Illustration 4",
    "file": "PV_5_Illustration_4.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3c/PV_5_Illustration_4.png/revision/latest?cb=20240314140536",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3c/PV_5_Illustration_4.png/revision/latest?cb=20240314140536&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3c/PV_5_Illustration_4.png/revision/latest/scale-to-width-down/320?cb=20240314140536",
    "width": 3840,
    "height": 2160,
@@ -5208,7 +5208,7 @@
   {
    "title": "PV 5 Illustration 40",
    "file": "PV_5_Illustration_40.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_40.png/revision/latest?cb=20240314140902",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_40.png/revision/latest?cb=20240314140902&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_40.png/revision/latest/scale-to-width-down/320?cb=20240314140902",
    "width": 3840,
    "height": 2160,
@@ -5229,7 +5229,7 @@
   {
    "title": "PV 5 Illustration 41",
    "file": "PV_5_Illustration_41.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/PV_5_Illustration_41.png/revision/latest?cb=20240314140905",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/PV_5_Illustration_41.png/revision/latest?cb=20240314140905&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9d/PV_5_Illustration_41.png/revision/latest/scale-to-width-down/320?cb=20240314140905",
    "width": 3840,
    "height": 2160,
@@ -5253,7 +5253,7 @@
   {
    "title": "PV 5 Illustration 42",
    "file": "PV_5_Illustration_42.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/PV_5_Illustration_42.png/revision/latest?cb=20240314140912",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/PV_5_Illustration_42.png/revision/latest?cb=20240314140912&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b4/PV_5_Illustration_42.png/revision/latest/scale-to-width-down/320?cb=20240314140912",
    "width": 3840,
    "height": 2160,
@@ -5277,7 +5277,7 @@
   {
    "title": "PV 5 Illustration 43",
    "file": "PV_5_Illustration_43.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/PV_5_Illustration_43.png/revision/latest?cb=20240314140917",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/PV_5_Illustration_43.png/revision/latest?cb=20240314140917&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7a/PV_5_Illustration_43.png/revision/latest/scale-to-width-down/320?cb=20240314140917",
    "width": 3840,
    "height": 2160,
@@ -5298,7 +5298,7 @@
   {
    "title": "PV 5 Illustration 44",
    "file": "PV_5_Illustration_44.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bd/PV_5_Illustration_44.png/revision/latest?cb=20240314140924",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bd/PV_5_Illustration_44.png/revision/latest?cb=20240314140924&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bd/PV_5_Illustration_44.png/revision/latest/scale-to-width-down/320?cb=20240314140924",
    "width": 3840,
    "height": 2160,
@@ -5322,7 +5322,7 @@
   {
    "title": "PV 5 Illustration 45",
    "file": "PV_5_Illustration_45.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4c/PV_5_Illustration_45.png/revision/latest?cb=20240314140931",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4c/PV_5_Illustration_45.png/revision/latest?cb=20240314140931&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4c/PV_5_Illustration_45.png/revision/latest/scale-to-width-down/320?cb=20240314140931",
    "width": 3840,
    "height": 2160,
@@ -5346,7 +5346,7 @@
   {
    "title": "PV 5 Illustration 46",
    "file": "PV_5_Illustration_46.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/37/PV_5_Illustration_46.png/revision/latest?cb=20240314140934",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/37/PV_5_Illustration_46.png/revision/latest?cb=20240314140934&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/37/PV_5_Illustration_46.png/revision/latest/scale-to-width-down/320?cb=20240314140934",
    "width": 3840,
    "height": 2160,
@@ -5372,7 +5372,7 @@
   {
    "title": "PV 5 Illustration 47",
    "file": "PV_5_Illustration_47.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/PV_5_Illustration_47.png/revision/latest?cb=20240314140937",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/PV_5_Illustration_47.png/revision/latest?cb=20240314140937&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/PV_5_Illustration_47.png/revision/latest/scale-to-width-down/320?cb=20240314140937",
    "width": 3840,
    "height": 2160,
@@ -5396,7 +5396,7 @@
   {
    "title": "PV 5 Illustration 48",
    "file": "PV_5_Illustration_48.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/21/PV_5_Illustration_48.png/revision/latest?cb=20240314140940",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/21/PV_5_Illustration_48.png/revision/latest?cb=20240314140940&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/21/PV_5_Illustration_48.png/revision/latest/scale-to-width-down/320?cb=20240314140940",
    "width": 3840,
    "height": 2160,
@@ -5420,7 +5420,7 @@
   {
    "title": "PV 5 Illustration 49",
    "file": "PV_5_Illustration_49.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/PV_5_Illustration_49.png/revision/latest?cb=20240314140942",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/PV_5_Illustration_49.png/revision/latest?cb=20240314140942&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ab/PV_5_Illustration_49.png/revision/latest/scale-to-width-down/320?cb=20240314140942",
    "width": 3840,
    "height": 2160,
@@ -5444,7 +5444,7 @@
   {
    "title": "PV 5 Illustration 5",
    "file": "PV_5_Illustration_5.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_5.png/revision/latest?cb=20240314140542",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_5.png/revision/latest?cb=20240314140542&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ad/PV_5_Illustration_5.png/revision/latest/scale-to-width-down/320?cb=20240314140542",
    "width": 3840,
    "height": 2160,
@@ -5465,7 +5465,7 @@
   {
    "title": "PV 5 Illustration 50",
    "file": "PV_5_Illustration_50.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/92/PV_5_Illustration_50.png/revision/latest?cb=20240314140944",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/92/PV_5_Illustration_50.png/revision/latest?cb=20240314140944&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/92/PV_5_Illustration_50.png/revision/latest/scale-to-width-down/320?cb=20240314140944",
    "width": 3840,
    "height": 2160,
@@ -5489,7 +5489,7 @@
   {
    "title": "PV 5 Illustration 51",
    "file": "PV_5_Illustration_51.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_51.png/revision/latest?cb=20240314140946",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_51.png/revision/latest?cb=20240314140946&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7e/PV_5_Illustration_51.png/revision/latest/scale-to-width-down/320?cb=20240314140946",
    "width": 3840,
    "height": 2160,
@@ -5513,7 +5513,7 @@
   {
    "title": "PV 5 Illustration 52",
    "file": "PV_5_Illustration_52.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/PV_5_Illustration_52.png/revision/latest?cb=20240314140949",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/PV_5_Illustration_52.png/revision/latest?cb=20240314140949&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/8e/PV_5_Illustration_52.png/revision/latest/scale-to-width-down/320?cb=20240314140949",
    "width": 3840,
    "height": 2160,
@@ -5534,7 +5534,7 @@
   {
    "title": "PV 5 Illustration 53",
    "file": "PV_5_Illustration_53.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/PV_5_Illustration_53.png/revision/latest?cb=20240314140951",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/PV_5_Illustration_53.png/revision/latest?cb=20240314140951&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4f/PV_5_Illustration_53.png/revision/latest/scale-to-width-down/320?cb=20240314140951",
    "width": 3840,
    "height": 2160,
@@ -5555,7 +5555,7 @@
   {
    "title": "PV 5 Illustration 54",
    "file": "PV_5_Illustration_54.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_54.png/revision/latest?cb=20240314140954",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_54.png/revision/latest?cb=20240314140954&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_54.png/revision/latest/scale-to-width-down/320?cb=20240314140954",
    "width": 3840,
    "height": 2160,
@@ -5576,7 +5576,7 @@
   {
    "title": "PV 5 Illustration 55",
    "file": "PV_5_Illustration_55.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/PV_5_Illustration_55.png/revision/latest?cb=20240314140959",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/PV_5_Illustration_55.png/revision/latest?cb=20240314140959&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d7/PV_5_Illustration_55.png/revision/latest/scale-to-width-down/320?cb=20240314140959",
    "width": 3840,
    "height": 2160,
@@ -5597,7 +5597,7 @@
   {
    "title": "PV 5 Illustration 56",
    "file": "PV_5_Illustration_56.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_56.png/revision/latest?cb=20240314141001",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_56.png/revision/latest?cb=20240314141001&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/ae/PV_5_Illustration_56.png/revision/latest/scale-to-width-down/320?cb=20240314141001",
    "width": 3840,
    "height": 2160,
@@ -5621,7 +5621,7 @@
   {
    "title": "PV 5 Illustration 57",
    "file": "PV_5_Illustration_57.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/PV_5_Illustration_57.png/revision/latest?cb=20240314141003",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/PV_5_Illustration_57.png/revision/latest?cb=20240314141003&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/26/PV_5_Illustration_57.png/revision/latest/scale-to-width-down/320?cb=20240314141003",
    "width": 3840,
    "height": 2160,
@@ -5642,7 +5642,7 @@
   {
    "title": "PV 5 Illustration 58",
    "file": "PV_5_Illustration_58.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_58.png/revision/latest?cb=20240314141012",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_58.png/revision/latest?cb=20240314141012&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_58.png/revision/latest/scale-to-width-down/320?cb=20240314141012",
    "width": 3840,
    "height": 2160,
@@ -5672,7 +5672,7 @@
   {
    "title": "PV 5 Illustration 59",
    "file": "PV_5_Illustration_59.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/18/PV_5_Illustration_59.png/revision/latest?cb=20240314141037",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/18/PV_5_Illustration_59.png/revision/latest?cb=20240314141037&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/18/PV_5_Illustration_59.png/revision/latest/scale-to-width-down/320?cb=20240314141037",
    "width": 3840,
    "height": 2160,
@@ -5702,7 +5702,7 @@
   {
    "title": "PV 5 Illustration 6",
    "file": "PV_5_Illustration_6.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_6.png/revision/latest?cb=20240314140547",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_6.png/revision/latest?cb=20240314140547&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_6.png/revision/latest/scale-to-width-down/320?cb=20240314140547",
    "width": 3840,
    "height": 2160,
@@ -5723,7 +5723,7 @@
   {
    "title": "PV 5 Illustration 60",
    "file": "PV_5_Illustration_60.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/PV_5_Illustration_60.png/revision/latest?cb=20240314141045",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/PV_5_Illustration_60.png/revision/latest?cb=20240314141045&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3f/PV_5_Illustration_60.png/revision/latest/scale-to-width-down/320?cb=20240314141045",
    "width": 3840,
    "height": 2160,
@@ -5753,7 +5753,7 @@
   {
    "title": "PV 5 Illustration 61",
    "file": "PV_5_Illustration_61.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_61.png/revision/latest?cb=20240314141051",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_61.png/revision/latest?cb=20240314141051&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_61.png/revision/latest/scale-to-width-down/320?cb=20240314141051",
    "width": 3840,
    "height": 2160,
@@ -5777,7 +5777,7 @@
   {
    "title": "PV 5 Illustration 62",
    "file": "PV_5_Illustration_62.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_62.png/revision/latest?cb=20240314141101",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_62.png/revision/latest?cb=20240314141101&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/PV_5_Illustration_62.png/revision/latest/scale-to-width-down/320?cb=20240314141101",
    "width": 3840,
    "height": 2160,
@@ -5805,7 +5805,7 @@
   {
    "title": "PV 5 Illustration 63",
    "file": "PV_5_Illustration_63.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/PV_5_Illustration_63.png/revision/latest?cb=20240314141108",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/70/PV_5_Illustration_63.png/revision/latest?cb=20240314141108&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/70/PV_5_Illustration_63.png/revision/latest/scale-to-width-down/320?cb=20240314141108",
    "width": 3840,
    "height": 2160,
@@ -5835,7 +5835,7 @@
   {
    "title": "PV 5 Illustration 64",
    "file": "PV_5_Illustration_64.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/PV_5_Illustration_64.png/revision/latest?cb=20240314141122",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/PV_5_Illustration_64.png/revision/latest?cb=20240314141122&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/PV_5_Illustration_64.png/revision/latest/scale-to-width-down/320?cb=20240314141122",
    "width": 3840,
    "height": 2160,
@@ -5861,7 +5861,7 @@
   {
    "title": "PV 5 Illustration 65",
    "file": "PV_5_Illustration_65.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7d/PV_5_Illustration_65.png/revision/latest?cb=20240314141146",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/7d/PV_5_Illustration_65.png/revision/latest?cb=20240314141146&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/7d/PV_5_Illustration_65.png/revision/latest/scale-to-width-down/320?cb=20240314141146",
    "width": 3840,
    "height": 2160,
@@ -5891,7 +5891,7 @@
   {
    "title": "PV 5 Illustration 66",
    "file": "PV_5_Illustration_66.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/PV_5_Illustration_66.png/revision/latest?cb=20240314141201",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/PV_5_Illustration_66.png/revision/latest?cb=20240314141201&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/PV_5_Illustration_66.png/revision/latest/scale-to-width-down/320?cb=20240314141201",
    "width": 3840,
    "height": 2160,
@@ -5917,7 +5917,7 @@
   {
    "title": "PV 5 Illustration 67",
    "file": "PV_5_Illustration_67.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/PV_5_Illustration_67.png/revision/latest?cb=20240314141207",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/54/PV_5_Illustration_67.png/revision/latest?cb=20240314141207&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/54/PV_5_Illustration_67.png/revision/latest/scale-to-width-down/320?cb=20240314141207",
    "width": 3840,
    "height": 2160,
@@ -5943,7 +5943,7 @@
   {
    "title": "PV 5 Illustration 68",
    "file": "PV_5_Illustration_68.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_68.png/revision/latest?cb=20240314141215",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_68.png/revision/latest?cb=20240314141215&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_68.png/revision/latest/scale-to-width-down/320?cb=20240314141215",
    "width": 3840,
    "height": 2160,
@@ -5971,7 +5971,7 @@
   {
    "title": "PV 5 Illustration 69",
    "file": "PV_5_Illustration_69.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/74/PV_5_Illustration_69.png/revision/latest?cb=20240314141225",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/7/74/PV_5_Illustration_69.png/revision/latest?cb=20240314141225&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/7/74/PV_5_Illustration_69.png/revision/latest/scale-to-width-down/320?cb=20240314141225",
    "width": 3840,
    "height": 2160,
@@ -6003,7 +6003,7 @@
   {
    "title": "PV 5 Illustration 7",
    "file": "PV_5_Illustration_7.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_7.png/revision/latest?cb=20240314140554",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_7.png/revision/latest?cb=20240314140554&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b3/PV_5_Illustration_7.png/revision/latest/scale-to-width-down/320?cb=20240314140554",
    "width": 2560,
    "height": 1440,
@@ -6024,7 +6024,7 @@
   {
    "title": "PV 5 Illustration 70",
    "file": "PV_5_Illustration_70.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/PV_5_Illustration_70.png/revision/latest?cb=20240314141230",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/PV_5_Illustration_70.png/revision/latest?cb=20240314141230&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b7/PV_5_Illustration_70.png/revision/latest/scale-to-width-down/320?cb=20240314141230",
    "width": 3840,
    "height": 2160,
@@ -6052,7 +6052,7 @@
   {
    "title": "PV 5 Illustration 71",
    "file": "PV_5_Illustration_71.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b6/PV_5_Illustration_71.png/revision/latest?cb=20240314141237",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b6/PV_5_Illustration_71.png/revision/latest?cb=20240314141237&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b6/PV_5_Illustration_71.png/revision/latest/scale-to-width-down/320?cb=20240314141237",
    "width": 3840,
    "height": 2160,
@@ -6073,7 +6073,7 @@
   {
    "title": "PV 5 Illustration 72",
    "file": "PV_5_Illustration_72.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a7/PV_5_Illustration_72.png/revision/latest?cb=20240314141243",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a7/PV_5_Illustration_72.png/revision/latest?cb=20240314141243&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a7/PV_5_Illustration_72.png/revision/latest/scale-to-width-down/320?cb=20240314141243",
    "width": 3840,
    "height": 2160,
@@ -6099,7 +6099,7 @@
   {
    "title": "PV 5 Illustration 73",
    "file": "PV_5_Illustration_73.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f1/PV_5_Illustration_73.png/revision/latest?cb=20240314141249",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/f1/PV_5_Illustration_73.png/revision/latest?cb=20240314141249&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/f1/PV_5_Illustration_73.png/revision/latest/scale-to-width-down/320?cb=20240314141249",
    "width": 3840,
    "height": 2160,
@@ -6133,7 +6133,7 @@
   {
    "title": "PV 5 Illustration 74",
    "file": "PV_5_Illustration_74.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e1/PV_5_Illustration_74.png/revision/latest?cb=20240314141254",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e1/PV_5_Illustration_74.png/revision/latest?cb=20240314141254&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e1/PV_5_Illustration_74.png/revision/latest/scale-to-width-down/320?cb=20240314141254",
    "width": 3840,
    "height": 2160,
@@ -6157,7 +6157,7 @@
   {
    "title": "PV 5 Illustration 75",
    "file": "PV_5_Illustration_75.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_75.png/revision/latest?cb=20240314141300",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_75.png/revision/latest?cb=20240314141300&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/28/PV_5_Illustration_75.png/revision/latest/scale-to-width-down/320?cb=20240314141300",
    "width": 3840,
    "height": 2160,
@@ -6183,7 +6183,7 @@
   {
    "title": "PV 5 Illustration 76",
    "file": "PV_5_Illustration_76.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/PV_5_Illustration_76.png/revision/latest?cb=20240314141305",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/PV_5_Illustration_76.png/revision/latest?cb=20240314141305&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e0/PV_5_Illustration_76.png/revision/latest/scale-to-width-down/320?cb=20240314141305",
    "width": 3840,
    "height": 2160,
@@ -6207,7 +6207,7 @@
   {
    "title": "PV 5 Illustration 77",
    "file": "PV_5_Illustration_77.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/PV_5_Illustration_77.png/revision/latest?cb=20240314141309",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/PV_5_Illustration_77.png/revision/latest?cb=20240314141309&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b0/PV_5_Illustration_77.png/revision/latest/scale-to-width-down/320?cb=20240314141309",
    "width": 3840,
    "height": 2160,
@@ -6233,7 +6233,7 @@
   {
    "title": "PV 5 Illustration 78",
    "file": "PV_5_Illustration_78.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/13/PV_5_Illustration_78.png/revision/latest?cb=20240314141314",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/13/PV_5_Illustration_78.png/revision/latest?cb=20240314141314&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/13/PV_5_Illustration_78.png/revision/latest/scale-to-width-down/320?cb=20240314141314",
    "width": 3840,
    "height": 2160,
@@ -6259,7 +6259,7 @@
   {
    "title": "PV 5 Illustration 79",
    "file": "PV_5_Illustration_79.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/PV_5_Illustration_79.png/revision/latest?cb=20240314141319",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/23/PV_5_Illustration_79.png/revision/latest?cb=20240314141319&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/23/PV_5_Illustration_79.png/revision/latest/scale-to-width-down/320?cb=20240314141319",
    "width": 3840,
    "height": 2160,
@@ -6291,7 +6291,7 @@
   {
    "title": "PV 5 Illustration 8",
    "file": "PV_5_Illustration_8.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/PV_5_Illustration_8.png/revision/latest?cb=20240314140600",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/PV_5_Illustration_8.png/revision/latest?cb=20240314140600&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c0/PV_5_Illustration_8.png/revision/latest/scale-to-width-down/320?cb=20240314140600",
    "width": 3840,
    "height": 2160,
@@ -6312,7 +6312,7 @@
   {
    "title": "PV 5 Illustration 80",
    "file": "PV_5_Illustration_80.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_80.png/revision/latest?cb=20240314141324",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_80.png/revision/latest?cb=20240314141324&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/80/PV_5_Illustration_80.png/revision/latest/scale-to-width-down/320?cb=20240314141324",
    "width": 3840,
    "height": 2160,
@@ -6333,7 +6333,7 @@
   {
    "title": "PV 5 Illustration 81",
    "file": "PV_5_Illustration_81.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/PV_5_Illustration_81.png/revision/latest?cb=20240314141331",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/PV_5_Illustration_81.png/revision/latest?cb=20240314141331&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/PV_5_Illustration_81.png/revision/latest/scale-to-width-down/320?cb=20240314141331",
    "width": 3840,
    "height": 2160,
@@ -6354,7 +6354,7 @@
   {
    "title": "PV 5 Illustration 82",
    "file": "PV_5_Illustration_82.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/df/PV_5_Illustration_82.png/revision/latest?cb=20240314141336",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/df/PV_5_Illustration_82.png/revision/latest?cb=20240314141336&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/df/PV_5_Illustration_82.png/revision/latest/scale-to-width-down/320?cb=20240314141336",
    "width": 3840,
    "height": 2160,
@@ -6375,7 +6375,7 @@
   {
    "title": "PV 5 Illustration 83",
    "file": "PV_5_Illustration_83.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/PV_5_Illustration_83.png/revision/latest?cb=20240314141341",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/PV_5_Illustration_83.png/revision/latest?cb=20240314141341&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/1/1d/PV_5_Illustration_83.png/revision/latest/scale-to-width-down/320?cb=20240314141341",
    "width": 3840,
    "height": 2160,
@@ -6396,7 +6396,7 @@
   {
    "title": "PV 5 Illustration 84",
    "file": "PV_5_Illustration_84.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_84.png/revision/latest?cb=20240314141346",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_84.png/revision/latest?cb=20240314141346&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_84.png/revision/latest/scale-to-width-down/320?cb=20240314141346",
    "width": 3840,
    "height": 2160,
@@ -6417,7 +6417,7 @@
   {
    "title": "PV 5 Illustration 85",
    "file": "PV_5_Illustration_85.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_85.png/revision/latest?cb=20240314141350",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_85.png/revision/latest?cb=20240314141350&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2c/PV_5_Illustration_85.png/revision/latest/scale-to-width-down/320?cb=20240314141350",
    "width": 3840,
    "height": 2160,
@@ -6438,7 +6438,7 @@
   {
    "title": "PV 5 Illustration 86",
    "file": "PV_5_Illustration_86.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/PV_5_Illustration_86.png/revision/latest?cb=20240314141355",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/PV_5_Illustration_86.png/revision/latest?cb=20240314141355&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/3/3a/PV_5_Illustration_86.png/revision/latest/scale-to-width-down/320?cb=20240314141355",
    "width": 3840,
    "height": 2160,
@@ -6459,7 +6459,7 @@
   {
    "title": "PV 5 Illustration 87",
    "file": "PV_5_Illustration_87.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_87.png/revision/latest?cb=20240314141359",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_87.png/revision/latest?cb=20240314141359&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/PV_5_Illustration_87.png/revision/latest/scale-to-width-down/320?cb=20240314141359",
    "width": 3840,
    "height": 2160,
@@ -6480,7 +6480,7 @@
   {
    "title": "PV 5 Illustration 88",
    "file": "PV_5_Illustration_88.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/PV_5_Illustration_88.png/revision/latest?cb=20240314141402",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/PV_5_Illustration_88.png/revision/latest?cb=20240314141402&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/ee/PV_5_Illustration_88.png/revision/latest/scale-to-width-down/320?cb=20240314141402",
    "width": 3840,
    "height": 2160,
@@ -6503,7 +6503,7 @@
   {
    "title": "PV 5 Illustration 89",
    "file": "PV_5_Illustration_89.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/PV_5_Illustration_89.png/revision/latest?cb=20240314141408",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/PV_5_Illustration_89.png/revision/latest?cb=20240314141408&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5d/PV_5_Illustration_89.png/revision/latest/scale-to-width-down/320?cb=20240314141408",
    "width": 3840,
    "height": 2160,
@@ -6526,7 +6526,7 @@
   {
    "title": "PV 5 Illustration 9",
    "file": "PV_5_Illustration_9.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_9.png/revision/latest?cb=20240314140608",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_9.png/revision/latest?cb=20240314140608&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4b/PV_5_Illustration_9.png/revision/latest/scale-to-width-down/320?cb=20240314140608",
    "width": 3840,
    "height": 2160,
@@ -6547,7 +6547,7 @@
   {
    "title": "PV 5 Illustration 91",
    "file": "PV_5_Illustration_91.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_91.png/revision/latest?cb=20240314141411",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_91.png/revision/latest?cb=20240314141411&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/PV_5_Illustration_91.png/revision/latest/scale-to-width-down/320?cb=20240314141411",
    "width": 3840,
    "height": 2160,
@@ -6568,7 +6568,7 @@
   {
    "title": "Arius Squad 1",
    "file": "Arius_Squad_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Arius_Squad_1.png/revision/latest?cb=20221002202234",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Arius_Squad_1.png/revision/latest?cb=20221002202234&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/85/Arius_Squad_1.png/revision/latest/scale-to-width-down/320?cb=20221002202234",
    "width": 1280,
    "height": 720,
@@ -6600,7 +6600,7 @@
   {
    "title": "BA Visual 1",
    "file": "BA_Visual_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/44/BA_Visual_1.png/revision/latest?cb=20210410071347",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/44/BA_Visual_1.png/revision/latest?cb=20210410071347&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/44/BA_Visual_1.png/revision/latest/scale-to-width-down/320?cb=20210410071347",
    "width": 1200,
    "height": 1788,
@@ -6627,7 +6627,7 @@
   {
    "title": "Beatrice 1",
    "file": "Beatrice_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Beatrice_1.png/revision/latest?cb=20221026114401",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Beatrice_1.png/revision/latest?cb=20221026114401&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Beatrice_1.png/revision/latest/scale-to-width-down/320?cb=20221026114401",
    "width": 2048,
    "height": 1399,
@@ -6648,7 +6648,7 @@
   {
    "title": "C&C 2",
    "file": "C&C_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/C%26C_2.png/revision/latest?cb=20211211033347",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/C%26C_2.png/revision/latest?cb=20211211033347&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/e/e4/C%26C_2.png/revision/latest/scale-to-width-down/320?cb=20211211033347",
    "width": 1280,
    "height": 720,
@@ -6677,7 +6677,7 @@
   {
    "title": "Clear Blue Skies, Budding Hearts",
    "file": "Clear_Blue_Skies,_Budding_Hearts.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/Clear_Blue_Skies%2C_Budding_Hearts.png/revision/latest?cb=20240804074458",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/00/Clear_Blue_Skies%2C_Budding_Hearts.png/revision/latest?cb=20240804074458&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/00/Clear_Blue_Skies%2C_Budding_Hearts.png/revision/latest/scale-to-width-down/320?cb=20240804074458",
    "width": 1920,
    "height": 1080,
@@ -6708,7 +6708,7 @@
   {
    "title": "Clear Morning",
    "file": "Clear_Morning.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/Clear_Morning.png/revision/latest?cb=20240810053448",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/Clear_Morning.png/revision/latest?cb=20240810053448&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/a/a1/Clear_Morning.png/revision/latest/scale-to-width-down/320?cb=20240810053448",
    "width": 1366,
    "height": 768,
@@ -6731,7 +6731,7 @@
   {
    "title": "Console",
    "file": "Console.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6e/Console.png/revision/latest?cb=20230619083336",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/6e/Console.png/revision/latest?cb=20230619083336&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/6e/Console.png/revision/latest/scale-to-width-down/320?cb=20230619083336",
    "width": 1120,
    "height": 1600,
@@ -6754,7 +6754,7 @@
   {
    "title": "Countermeasure 1",
    "file": "Countermeasure_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/Countermeasure_1.png/revision/latest?cb=20210213065817",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/Countermeasure_1.png/revision/latest?cb=20210213065817&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/d/d4/Countermeasure_1.png/revision/latest/scale-to-width-down/320?cb=20210213065817",
    "width": 1280,
    "height": 720,
@@ -6786,7 +6786,7 @@
   {
    "title": "Cute Catch-Up Method",
    "file": "Cute_Catch-Up_Method.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/Cute_Catch-Up_Method.png/revision/latest?cb=20240803154459",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/Cute_Catch-Up_Method.png/revision/latest?cb=20240803154459&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2a/Cute_Catch-Up_Method.png/revision/latest/scale-to-width-down/320?cb=20240803154459",
    "width": 1366,
    "height": 768,
@@ -6816,7 +6816,7 @@
   {
    "title": "Disciplinary 1",
    "file": "Disciplinary_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Disciplinary_1.png/revision/latest?cb=20210213065818",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Disciplinary_1.png/revision/latest?cb=20210213065818&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Disciplinary_1.png/revision/latest/scale-to-width-down/320?cb=20210213065818",
    "width": 1280,
    "height": 720,
@@ -6848,7 +6848,7 @@
   {
    "title": "FOX Platoon surrenders",
    "file": "FOX_Platoon_surrenders.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/FOX_Platoon_surrenders.png/revision/latest?cb=20250824173957",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/FOX_Platoon_surrenders.png/revision/latest?cb=20250824173957&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/4e/FOX_Platoon_surrenders.png/revision/latest/scale-to-width-down/320?cb=20250824173957",
    "width": 2560,
    "height": 1440,
@@ -6879,7 +6879,7 @@
   {
    "title": "GSC President Prologue",
    "file": "GSC_President_Prologue.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/GSC_President_Prologue.png/revision/latest?cb=20220422045317",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/GSC_President_Prologue.png/revision/latest?cb=20220422045317&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cd/GSC_President_Prologue.png/revision/latest/scale-to-width-down/320?cb=20220422045317",
    "width": 2048,
    "height": 1093,
@@ -6900,7 +6900,7 @@
   {
    "title": "Game Dev 1",
    "file": "Game_Dev_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/02/Game_Dev_1.png/revision/latest?cb=20211124132725",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/02/Game_Dev_1.png/revision/latest?cb=20211124132725&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/02/Game_Dev_1.png/revision/latest/scale-to-width-down/320?cb=20211124132725",
    "width": 1931,
    "height": 1080,
@@ -6932,7 +6932,7 @@
   {
    "title": "Gourmet 2",
    "file": "Gourmet_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fe/Gourmet_2.png/revision/latest?cb=20211123122013",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/f/fe/Gourmet_2.png/revision/latest?cb=20211123122013&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/f/fe/Gourmet_2.png/revision/latest/scale-to-width-down/320?cb=20211123122013",
    "width": 1926,
    "height": 1080,
@@ -6966,7 +6966,7 @@
   {
    "title": "Hanako Swimsuit Web Event",
    "file": "Hanako_Swimsuit_Web_Event.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Hanako_Swimsuit_Web_Event.png/revision/latest?cb=20240206121935",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Hanako_Swimsuit_Web_Event.png/revision/latest?cb=20240206121935&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/2e/Hanako_Swimsuit_Web_Event.png/revision/latest/scale-to-width-down/320?cb=20240206121935",
    "width": 1000,
    "height": 564,
@@ -6989,7 +6989,7 @@
   {
    "title": "Handyman 1",
    "file": "Handyman_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/Handyman_1.png/revision/latest?cb=20210213065816",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/Handyman_1.png/revision/latest?cb=20210213065816&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/8/8f/Handyman_1.png/revision/latest/scale-to-width-down/320?cb=20210213065816",
    "width": 1280,
    "height": 720,
@@ -7021,7 +7021,7 @@
   {
    "title": "Hina Injured",
    "file": "Hina_Injured.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Hina_Injured.png/revision/latest?cb=20220317012753",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Hina_Injured.png/revision/latest?cb=20220317012753&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Hina_Injured.png/revision/latest/scale-to-width-down/320?cb=20220317012753",
    "width": 1920,
    "height": 1080,
@@ -7047,7 +7047,7 @@
   {
    "title": "Hyakkaryouran 1",
    "file": "Hyakkaryouran_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Hyakkaryouran_1.png/revision/latest?cb=20231124161138",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Hyakkaryouran_1.png/revision/latest?cb=20231124161138&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Hyakkaryouran_1.png/revision/latest/scale-to-width-down/320?cb=20231124161138",
    "width": 2048,
    "height": 1152,
@@ -7076,7 +7076,7 @@
   {
    "title": "Justice 1",
    "file": "Justice_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Justice_1.png/revision/latest?cb=20211211040345",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Justice_1.png/revision/latest?cb=20211211040345&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/5/5a/Justice_1.png/revision/latest/scale-to-width-down/320?cb=20211211040345",
    "width": 1800,
    "height": 900,
@@ -7103,7 +7103,7 @@
   {
    "title": "Kikyou Intro 2",
    "file": "Kikyou_Intro_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/44/Kikyou_Intro_2.png/revision/latest?cb=20240524104946",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/4/44/Kikyou_Intro_2.png/revision/latest?cb=20240524104946&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/4/44/Kikyou_Intro_2.png/revision/latest/scale-to-width-down/320?cb=20240524104946",
    "width": 1500,
    "height": 2660,
@@ -7127,7 +7127,7 @@
   {
    "title": "Mischievous☆Straight",
    "file": "Mischievous☆Straight.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Mischievous%E2%98%86Straight.png/revision/latest?cb=20220401145541",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Mischievous%E2%98%86Straight.png/revision/latest?cb=20220401145541&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/cb/Mischievous%E2%98%86Straight.png/revision/latest/scale-to-width-down/320?cb=20220401145541",
    "width": 1500,
    "height": 500,
@@ -7156,7 +7156,7 @@
   {
    "title": "PAINT IT NOW MV Illustration",
    "file": "PAINT_IT_NOW_MV_Illustration.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PAINT_IT_NOW_MV_Illustration.png/revision/latest?cb=20240802145759",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PAINT_IT_NOW_MV_Illustration.png/revision/latest?cb=20240802145759&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/61/PAINT_IT_NOW_MV_Illustration.png/revision/latest/scale-to-width-down/320?cb=20240802145759",
    "width": 1920,
    "height": 1080,
@@ -7179,7 +7179,7 @@
   {
    "title": "RABBIT Platoon Equipment",
    "file": "RABBIT_Platoon_Equipment.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/24/RABBIT_Platoon_Equipment.png/revision/latest?cb=20220320054502",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/24/RABBIT_Platoon_Equipment.png/revision/latest?cb=20220320054502&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/24/RABBIT_Platoon_Equipment.png/revision/latest/scale-to-width-down/320?cb=20220320054502",
    "width": 3418,
    "height": 1908,
@@ -7202,7 +7202,7 @@
   {
    "title": "Railway Gun Shemata",
    "file": "Railway_Gun_Shemata.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Railway_Gun_Shemata.png/revision/latest?cb=20240624090751",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Railway_Gun_Shemata.png/revision/latest?cb=20240624090751&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Railway_Gun_Shemata.png/revision/latest/scale-to-width-down/320?cb=20240624090751",
    "width": 1920,
    "height": 1080,
@@ -7226,7 +7226,7 @@
   {
    "title": "Renge Intro 2",
    "file": "Renge_Intro_2.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/03/Renge_Intro_2.png/revision/latest?cb=20240524104301",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/03/Renge_Intro_2.png/revision/latest?cb=20240524104301&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/03/Renge_Intro_2.png/revision/latest/scale-to-width-down/320?cb=20240524104301",
    "width": 677,
    "height": 1200,
@@ -7250,7 +7250,7 @@
   {
    "title": "Seminar 1",
    "file": "Seminar_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/Seminar_1.png/revision/latest?cb=20211123185914",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/Seminar_1.png/revision/latest?cb=20211123185914&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c9/Seminar_1.png/revision/latest/scale-to-width-down/320?cb=20211123185914",
    "width": 850,
    "height": 480,
@@ -7278,7 +7278,7 @@
   {
    "title": "Sweet Club 1",
    "file": "Sweet_Club_1.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Sweet_Club_1.png/revision/latest?cb=20211123122707",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Sweet_Club_1.png/revision/latest?cb=20211123122707&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/99/Sweet_Club_1.png/revision/latest/scale-to-width-down/320?cb=20211123122707",
    "width": 1280,
    "height": 720,
@@ -7306,7 +7306,7 @@
   {
    "title": "Target For Love",
    "file": "Target_For_Love.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/Target_For_Love.png/revision/latest?cb=20240810053429",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/Target_For_Love.png/revision/latest?cb=20240810053429&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c2/Target_For_Love.png/revision/latest/scale-to-width-down/320?cb=20240810053429",
    "width": 1366,
    "height": 768,
@@ -7329,7 +7329,7 @@
   {
    "title": "Tea Party Officers",
    "file": "Tea_Party_Officers.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Tea_Party_Officers.png/revision/latest?cb=20220308001758",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Tea_Party_Officers.png/revision/latest?cb=20220308001758&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/b/bc/Tea_Party_Officers.png/revision/latest/scale-to-width-down/320?cb=20220308001758",
    "width": 3456,
    "height": 1916,
@@ -7352,7 +7352,7 @@
   {
    "title": "Towards A Dawn of Hope",
    "file": "Towards_A_Dawn_of_Hope.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Towards_A_Dawn_of_Hope.png/revision/latest?cb=20240803124910",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Towards_A_Dawn_of_Hope.png/revision/latest?cb=20240803124910&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/2/26/Towards_A_Dawn_of_Hope.png/revision/latest/scale-to-width-down/320?cb=20240803124910",
    "width": 625,
    "height": 625,
@@ -7375,7 +7375,7 @@
   {
    "title": "Treaty of Eden",
    "file": "Treaty_of_Eden.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Treaty_of_Eden.png/revision/latest?cb=20220326022038",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Treaty_of_Eden.png/revision/latest?cb=20220326022038&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/c/c7/Treaty_of_Eden.png/revision/latest/scale-to-width-down/320?cb=20220326022038",
    "width": 1920,
    "height": 1080,
@@ -7400,7 +7400,7 @@
   {
    "title": "Treaty of Eden Signing",
    "file": "Treaty_of_Eden_Signing.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/68/Treaty_of_Eden_Signing.png/revision/latest?cb=20220327074933",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/6/68/Treaty_of_Eden_Signing.png/revision/latest?cb=20220327074933&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/6/68/Treaty_of_Eden_Signing.png/revision/latest/scale-to-width-down/320?cb=20220327074933",
    "width": 1920,
    "height": 1080,
@@ -7425,7 +7425,7 @@
   {
    "title": "Under a Shining Moon, Crimson shade of Hide and Seek",
    "file": "Under_a_Shining_Moon,_Crimson_shade_of_Hide_and_Seek.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/92/Under_a_Shining_Moon%2C_Crimson_shade_of_Hide_and_Seek.png/revision/latest?cb=20220919060734",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/92/Under_a_Shining_Moon%2C_Crimson_shade_of_Hide_and_Seek.png/revision/latest?cb=20220919060734&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/92/Under_a_Shining_Moon%2C_Crimson_shade_of_Hide_and_Seek.png/revision/latest/scale-to-width-down/320?cb=20220919060734",
    "width": 2015,
    "height": 1164,
@@ -7448,7 +7448,7 @@
   {
    "title": "World Overview Introduction 001",
    "file": "World_Overview_Introduction_001.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/World_Overview_Introduction_001.png/revision/latest?cb=20220701045054",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/World_Overview_Introduction_001.png/revision/latest?cb=20220701045054&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/9/9a/World_Overview_Introduction_001.png/revision/latest/scale-to-width-down/320?cb=20220701045054",
    "width": 1920,
    "height": 1080,
@@ -7473,7 +7473,7 @@
   {
    "title": "Zenryoku Zettai Come True",
    "file": "Zenryoku_Zettai_Come_True.png",
-   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/Zenryoku_Zettai_Come_True.png/revision/latest?cb=20240804062749",
+   "url": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/Zenryoku_Zettai_Come_True.png/revision/latest?cb=20240804062749&format=webp",
    "thumbUrl": "https://static.wikia.nocookie.net/blue-archive/images/0/0b/Zenryoku_Zettai_Come_True.png/revision/latest/scale-to-width-down/320?cb=20240804062749",
    "width": 680,
    "height": 680,
