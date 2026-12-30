@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T20:31:49+09:00",
+  "asOfDate": "2026-12-30",
+  "source": "user item-screen screenshots 2026-12-30 (9 images, default order; odyssey BD gold absent from owned list = 0)",
+  "schools": {
+    "trinity": {
+      "bd": {
+        "purple": 185,
+        "gold": 292,
+        "blue": 207,
+        "white": 1062
+      },
+      "note": {
+        "purple": 213,
+        "gold": 427,
+        "blue": 917,
+        "white": 2599
+      }
+    },
+    "gehenna": {
+      "bd": {
+        "purple": 181,
+        "gold": 234,
+        "blue": 278,
+        "white": 1045
+      },
+      "note": {
+        "purple": 269,
+        "gold": 518,
+        "blue": 949,
+        "white": 2907
+      }
+    },
+    "millennium": {
+      "bd": {
+        "purple": 189,
+        "gold": 107,
+        "blue": 159,
+        "white": 990
+      },
+      "note": {
+        "purple": 198,
+        "gold": 165,
+        "blue": 378,
+        "white": 2187
+      }
+    },
+    "hyakkiyako": {
+      "bd": {
+        "purple": 42,
+        "gold": 48,
+        "blue": 251,
+        "white": 1057
+      },
+      "note": {
+        "purple": 27,
+        "gold": 263,
+        "blue": 868,
+        "white": 2681
+      }
+    },
+    "redwinter": {
+      "bd": {
+        "purple": 82,
+        "gold": 277,
+        "blue": 474,
+        "white": 1486
+      },
+      "note": {
+        "purple": 311,
+        "gold": 1071,
+        "blue": 1715,
+        "white": 4001
+      }
+    },
+    "abydos": {
+      "bd": {
+        "purple": 85,
+        "gold": 356,
+        "blue": 476,
+        "white": 1253
+      },
+      "note": {
+        "purple": 193,
+        "gold": 852,
+        "blue": 1573,
+        "white": 3422
+      }
+    },
+    "arius": {
+      "bd": {
+        "purple": 67,
+        "gold": 298,
+        "blue": 436,
+        "white": 1227
+      },
+      "note": {
+        "purple": 253,
+        "gold": 834,
+        "blue": 1297,
+        "white": 3327
+      }
+    },
+    "shanhaijing": {
+      "bd": {
+        "purple": 91,
+        "gold": 328,
+        "blue": 519,
+        "white": 1481
+      },
+      "note": {
+        "purple": 369,
+        "gold": 992,
+        "blue": 1669,
+        "white": 4040
+      }
+    },
+    "valkyrie": {
+      "bd": {
+        "purple": 93,
+        "gold": 250,
+        "blue": 360,
+        "white": 1594
+      },
+      "note": {
+        "purple": 213,
+        "gold": 544,
+        "blue": 1179,
+        "white": 3786
+      }
+    },
+    "highlander": {
+      "bd": {
+        "purple": 62,
+        "gold": 206,
+        "blue": 284,
+        "white": 730
+      },
+      "note": {
+        "purple": 192,
+        "gold": 464,
+        "blue": 920,
+        "white": 2017
+      }
+    },
+    "wildhunt": {
+      "bd": {
+        "purple": 47,
+        "gold": 76,
+        "blue": 191,
+        "white": 553
+      },
+      "note": {
+        "purple": 75,
+        "gold": 246,
+        "blue": 590,
+        "white": 1524
+      }
+    },
+    "odyssey": {
+      "bd": {
+        "purple": 18,
+        "gold": 0,
+        "blue": 38,
+        "white": 155
+      },
+      "note": {
+        "purple": 48,
+        "gold": 5,
+        "blue": 103,
+        "white": 302
+      }
+    }
+  },
+  "ooparts": {
+    "nebra": {
+      "purple": 101,
+      "gold": 807,
+      "blue": 705,
+      "white": 3767
+    },
+    "phaistos": {
+      "purple": 183,
+      "gold": 1245,
+      "blue": 1833,
+      "white": 3622
+    },
+    "wolfsegg": {
+      "purple": 184,
+      "gold": 1192,
+      "blue": 1508,
+      "white": 3653
+    },
+    "nimrud": {
+      "purple": 117,
+      "gold": 574,
+      "blue": 1156,
+      "white": 4490
+    },
+    "mandragora": {
+      "purple": 237,
+      "gold": 1073,
+      "blue": 2408,
+      "white": 4714
+    },
+    "rohonc": {
+      "purple": 291,
+      "gold": 919,
+      "blue": 1671,
+      "white": 5104
+    },
+    "ether": {
+      "purple": 306,
+      "gold": 1789,
+      "blue": 3523,
+      "white": 5265
+    },
+    "antikythera": {
+      "purple": 205,
+      "gold": 748,
+      "blue": 1316,
+      "white": 3968
+    },
+    "voynich": {
+      "purple": 161,
+      "gold": 976,
+      "blue": 1505,
+      "white": 4580
+    },
+    "crystalhaniwa": {
+      "purple": 261,
+      "gold": 1124,
+      "blue": 2067,
+      "white": 5784
+    },
+    "totempole": {
+      "purple": 201,
+      "gold": 595,
+      "blue": 1330,
+      "white": 2077
+    },
+    "baghdad": {
+      "purple": 278,
+      "gold": 1112,
+      "blue": 2320,
+      "white": 1321
+    },
+    "goldenfleece": {
+      "purple": 132,
+      "gold": 206,
+      "blue": 416,
+      "white": 1459
+    },
+    "kikuko": {
+      "purple": 256,
+      "gold": 683,
+      "blue": 1202,
+      "white": 2358
+    },
+    "discocolgante": {
+      "purple": 193,
+      "gold": 354,
+      "blue": 293,
+      "white": 363
+    },
+    "atlantismedal": {
+      "purple": 170,
+      "gold": 452,
+      "blue": 1434,
+      "white": 1411
+    },
+    "romandice": {
+      "purple": 211,
+      "gold": 795,
+      "blue": 1195,
+      "white": 2068
+    },
+    "quimbaya": {
+      "purple": 118,
+      "gold": 181,
+      "blue": 104,
+      "white": 303
+    },
+    "rocket": {
+      "purple": 146,
+      "gold": 258,
+      "blue": 271,
+      "white": 718
+    },
+    "winnistone": {
+      "purple": 121,
+      "gold": 179,
+      "blue": 158,
+      "white": 840
+    }
+  }
+}
