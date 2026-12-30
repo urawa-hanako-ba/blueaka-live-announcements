@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T23:25:00+09:00",
- "sourceCommit": "eb41e623b35a5cd3a6adae9a3087ca32372af771",
+ "updatedAt": "2026-12-30T12:45:48+09:00",
+ "sourceCommit": "2c441585c4aec4c7933dc87c9f59505a6fda0e00",
  "note": "models.jsonに無い補完情報。name/fileNameで突き合わせ、extras/mergedInto/category/生徒対応を補う。",
  "models": [
   {
@@ -1159,6 +1159,17 @@
    "category": "student"
   },
   {
+   "name": "Ikumi",
+   "fileName": "Ikumi.glb",
+   "studentId": 10156,
+   "studentNameJp": "イクミ",
+   "studentNameEn": "Ikumi",
+   "icon": 10156,
+   "extras": null,
+   "mergedInto": null,
+   "category": "student"
+  },
+  {
    "name": "Iori",
    "fileName": "Iori.glb",
    "studentId": 10006,
@@ -1860,6 +1871,17 @@
    "extras": null,
    "mergedInto": null,
    "category": "npc_or_unmatched"
+  },
+  {
+   "name": "Mami",
+   "fileName": "Mami.glb",
+   "studentId": 20065,
+   "studentNameJp": "マミ",
+   "studentNameEn": "Mami",
+   "icon": 20065,
+   "extras": null,
+   "mergedInto": null,
+   "category": "student"
   },
   {
    "name": "Manami",

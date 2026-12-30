@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:23:45+09:00",
+ "generatedAt": "2026-12-30T12:45:28+09:00",
  "catalogHash": "r99_avtjge578dl8bhnacer3",
  "source": {
   "catalog": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/Catalog/MediaCatalog.bytes",
@@ -3949,7 +3949,7 @@
   {
    "themeNo": 388,
    "title": null,
-   "composer": null,
+   "composer": "EmoCosine",
    "note": null,
    "file": "Theme_388.ogg",
    "url": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3/MediaResources/GameData/Audio/BGM/Theme_388.ogg",
