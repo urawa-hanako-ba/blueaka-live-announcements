@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:31:49+09:00",
-  "asOfDate": "2026-12-30",
-  "source": "user item-screen screenshots 2026-12-30 (9 images, default order; odyssey BD gold absent from owned list = 0)",
+  "updatedAt": "2026-12-31T09:26:58+09:00",
+  "asOfDate": "2026-12-31",
+  "source": "user item-screen screenshots 2026-12-31 (7 images: ooparts 80 + notes 48 updated; BD 48 retained from 2026-12-30)",
   "schools": {
     "trinity": {
       "bd": {
@@ -15,7 +15,7 @@
         "purple": 213,
         "gold": 427,
         "blue": 917,
-        "white": 2599
+        "white": 2600
       }
     },
     "gehenna": {
@@ -26,10 +26,10 @@
         "white": 1045
       },
       "note": {
-        "purple": 269,
-        "gold": 518,
-        "blue": 949,
-        "white": 2907
+        "purple": 318,
+        "gold": 521,
+        "blue": 956,
+        "white": 2917
       }
     },
     "millennium": {
@@ -40,10 +40,10 @@
         "white": 990
       },
       "note": {
-        "purple": 198,
-        "gold": 165,
+        "purple": 204,
+        "gold": 205,
         "blue": 378,
-        "white": 2187
+        "white": 2188
       }
     },
     "hyakkiyako": {
@@ -55,9 +55,9 @@
       },
       "note": {
         "purple": 27,
-        "gold": 263,
+        "gold": 264,
         "blue": 868,
-        "white": 2681
+        "white": 2684
       }
     },
     "redwinter": {
@@ -113,7 +113,7 @@
         "purple": 369,
         "gold": 992,
         "blue": 1669,
-        "white": 4040
+        "white": 4041
       }
     },
     "valkyrie": {
@@ -138,10 +138,10 @@
         "white": 730
       },
       "note": {
-        "purple": 192,
-        "gold": 464,
-        "blue": 920,
-        "white": 2017
+        "purple": 194,
+        "gold": 471,
+        "blue": 926,
+        "white": 2031
       }
     },
     "wildhunt": {
@@ -155,7 +155,7 @@
         "purple": 75,
         "gold": 246,
         "blue": 590,
-        "white": 1524
+        "white": 1525
       }
     },
     "odyssey": {
@@ -166,10 +166,10 @@
         "white": 155
       },
       "note": {
-        "purple": 48,
-        "gold": 5,
-        "blue": 103,
-        "white": 302
+        "purple": 60,
+        "gold": 25,
+        "blue": 127,
+        "white": 303
       }
     }
   },
@@ -182,9 +182,9 @@
     },
     "phaistos": {
       "purple": 183,
-      "gold": 1245,
-      "blue": 1833,
-      "white": 3622
+      "gold": 1249,
+      "blue": 1836,
+      "white": 3636
     },
     "wolfsegg": {
       "purple": 184,
@@ -199,10 +199,10 @@
       "white": 4490
     },
     "mandragora": {
-      "purple": 237,
-      "gold": 1073,
-      "blue": 2408,
-      "white": 4714
+      "purple": 241,
+      "gold": 1077,
+      "blue": 2413,
+      "white": 4730
     },
     "rohonc": {
       "purple": 291,
@@ -235,57 +235,57 @@
       "white": 5784
     },
     "totempole": {
-      "purple": 201,
+      "purple": 211,
       "gold": 595,
       "blue": 1330,
       "white": 2077
     },
     "baghdad": {
-      "purple": 278,
+      "purple": 288,
       "gold": 1112,
       "blue": 2320,
-      "white": 1321
+      "white": 1322
     },
     "goldenfleece": {
       "purple": 132,
-      "gold": 206,
-      "blue": 416,
+      "gold": 226,
+      "blue": 446,
       "white": 1459
     },
     "kikuko": {
-      "purple": 256,
+      "purple": 266,
       "gold": 683,
       "blue": 1202,
       "white": 2358
     },
     "discocolgante": {
       "purple": 193,
-      "gold": 354,
-      "blue": 293,
-      "white": 363
+      "gold": 374,
+      "blue": 323,
+      "white": 404
     },
     "atlantismedal": {
-      "purple": 170,
+      "purple": 180,
       "gold": 452,
       "blue": 1434,
       "white": 1411
     },
     "romandice": {
-      "purple": 211,
+      "purple": 221,
       "gold": 795,
       "blue": 1195,
       "white": 2068
     },
     "quimbaya": {
       "purple": 118,
-      "gold": 181,
-      "blue": 104,
+      "gold": 201,
+      "blue": 134,
       "white": 303
     },
     "rocket": {
       "purple": 146,
-      "gold": 258,
-      "blue": 271,
+      "gold": 278,
+      "blue": 301,
       "white": 718
     },
     "winnistone": {
