@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:26:58+09:00",
+  "updatedAt": "2026-12-31T09:28:59+09:00",
   "asOfDate": "2026-12-31",
-  "source": "user item-screen screenshots 2026-12-31 (7 images: ooparts 80 + notes 48 updated; BD 48 retained from 2026-12-30)",
+  "source": "user item-screen screenshots 2026-12-31 (10 images: ooparts 80 + notes 48 + BD 48 updated)",
   "schools": {
     "trinity": {
       "bd": {
-        "purple": 185,
+        "purple": 191,
         "gold": 292,
         "blue": 207,
         "white": 1062
@@ -22,8 +22,8 @@
       "bd": {
         "purple": 181,
         "gold": 234,
-        "blue": 278,
-        "white": 1045
+        "blue": 280,
+        "white": 1049
       },
       "note": {
         "purple": 318,
@@ -35,7 +35,7 @@
     "millennium": {
       "bd": {
         "purple": 189,
-        "gold": 107,
+        "gold": 157,
         "blue": 159,
         "white": 990
       },
@@ -133,9 +133,9 @@
     "highlander": {
       "bd": {
         "purple": 62,
-        "gold": 206,
-        "blue": 284,
-        "white": 730
+        "gold": 207,
+        "blue": 285,
+        "white": 735
       },
       "note": {
         "purple": 194,
@@ -160,9 +160,9 @@
     },
     "odyssey": {
       "bd": {
-        "purple": 18,
-        "gold": 0,
-        "blue": 38,
+        "purple": 28,
+        "gold": 41,
+        "blue": 88,
         "white": 155
       },
       "note": {
